@@ -1,0 +1,19 @@
+# Local test and coverage artifacts
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Reinstallable dependencies and generated logs
+node_modules/
+logs/
+runtime_logs/
+*.log
+
+# Local Codex/test scratch outputs
+.codex_tmp/
+.codex_runtime_evidence/
+_crosscheck_runtime_artifacts/
+
+# OS metadata
+.DS_Store
