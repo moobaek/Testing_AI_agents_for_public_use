@@ -1,22 +1,128 @@
-# 연구 대기열 현황 (2026-11-28 10:15 KST)
+# 연구 대기열 현황 (2026-11-28 10:33 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
+| C101 | ready | 압축기 부하·무부하 사이클의 비에너지 |  |  |  |
+| C102 | ready | 순환 냉각기의 부분 부하 성능과 전력 |  |  |  |
+| C103 | ready | 배기 세정기의 제거율과 압력손실 |  |  |  |
+| C104 | ready | 청정실 평균값을 국소 온습도 대신 쓸 수 있는 조건 |  |  |  |
+| C105 | ready | 공장 맵의 공조 에너지와 청정도 절충 |  |  |  |
+| D101 | ready | 유지보수 변경에서 다시 검토할 개발 단계 고르기 |  |  |  |
+| D102 | ready | 시험 통과와 채택 결정이 분리된 기록의 감사 |  |  |  |
+| D103 | ready | 지식 그래프 적재 영수증과 종단 질의의 검증력 |  |  |  |
+| D104 | ready | 호출 경로가 누락된 개발 도구의 사용률 추정 |  |  |  |
+| E101 | ready | 원인별 균등 표본을 운영 분포로 환산하기 |  |  |  |
+| E102 | ready | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  |  |
+| E103 | ready | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  |  |
+| E104 | ready | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  |  |
 | F01 | submitted | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bf8-cf84-83ee-8cc7-61f4c1e82a78 |  |
 | F02 | submitted | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c07-21c8-83ee-9766-3f9910e55ce3 |  |
 | F03 | submitted | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c15-79b0-83ee-bda6-1b913c79655f |  |
 | F04 | submitted | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c24-1d3c-83ee-93b8-b55121c8a9ad |  |
 | F05 | submitted | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c3a-62c8-83e8-90ef-b40e2016372b |  |
 | F06 | submitted | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c48-a6c8-83ee-ad11-1621f6a950d4 |  |
+| F101 | ready | 유사 공정 파형의 정렬과 패턴 구별 |  |  |  |
+| F102 | ready | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  |  |
+| F103 | ready | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  |  |
+| F104 | ready | 원인 확률 트리의 교정과 복수 고장 |  |  |  |
+| F105 | ready | 관리값 권고의 비용과 공정 편차 |  |  |  |
+| F106 | ready | 간접 정비 레버가 영향을 주기까지의 시차 |  |  |  |
+| G101 | ready | 난이도별 계약 성공률과 별점의 교정 |  |  |  |
+| G102 | ready | 경제 제재가 플레이를 막는 임계점 |  |  |  |
+| G103 | ready | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  |  |
+| G104 | ready | 보호구를 착용한 NPC의 확인·곤란 표정 식별 |  |  |  |
+| G105 | ready | 미션 도움말이 실제 가능한 다음 행동을 고르는지 평가 |  |  |  |
 | H1 | checked | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt.md |
 | H2 | checked | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt.md |
 | H3 | checked | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt.md |
+| K101 | ready | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  |  |
+| K102 | ready | 관측 누락을 지식 그래프에 기록하는 방법 |  |  |  |
+| K103 | ready | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  |  |
+| K104 | ready | 문장별 인용이 실제 주장을 뒷받침하는지 평가 |  |  |  |
+| K105 | ready | 옛 용어의 단방향 검색 확장이 정밀도에 미치는 영향 |  |  |  |
+| L101 | ready | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  |  |  |
+| L102 | ready | 출발을 미루는 혼적 정책의 채움·납기 절충 |  |  |  |
+| L103 | ready | 고박에 필요한 마찰·가속도 가정 |  |  |  |
+| L104 | ready | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  |  |  |
+| M101 | ready | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  |  |
+| M102 | ready | 최종 조립의 체결 작업량과 재작업 |  |  |  |
+| M103 | ready | 구동계 탑재의 정렬 오차와 조립 시간 |  |  |  |
+| M104 | ready | 전극 슬러리 혼합 동력과 균질화 시간 |  |  |  |
+| M105 | ready | 전지 권취 장력과 층 정렬 오차 |  |  |  |
+| M106 | ready | 선삭의 절삭 동력과 재료 제거율 |  |  |  |
+| M107 | ready | 자용로의 정광 물질수지와 열수지 |  |  |  |
+| M108 | ready | 전극 코팅의 건조 부하와 잔류 용매 |  |  |  |
+| M109 | ready | 4단 압연의 패스별 하중과 두께 |  |  |  |
+| M110 | ready | 기어 호빙의 절삭 시간과 칩 부하 |  |  |  |
+| M111 | ready | 부품 키트 누락과 조립 완료 시간 |  |  |  |
+| M112 | ready | 금속 열처리의 냉각 곡선과 경도 |  |  |  |
+| M113 | ready | 프레스 스트로크의 성형력과 유압 에너지 |  |  |  |
+| M114 | ready | 사출 성형의 냉각 시간과 잔류 변형 |  |  |  |
+| M115 | ready | 고로 축소 모델의 쇳물·슬래그·가스 수지 |  |  |  |
+| M116 | ready | 레이저 절단 속도와 절폭·보조 가스 소모 |  |  |  |
+| M117 | ready | 정량 충전의 차단 지연과 충전량 분산 |  |  |  |
+| M118 | ready | 팔레트 직선 이송의 이동 시간과 정지 오차 |  |  |  |
+| M119 | ready | 갠트리 동시축 이동과 정착 시간 |  |  |  |
+| M120 | ready | 픽앤플레이스의 흡착 유지와 이송 성공률 |  |  |  |
+| M121 | ready | 로봇 아크 용접의 입열과 비드 단면 |  |  |  |
+| M122 | ready | 다단 신선의 단면 감소와 다이별 동력 |  |  |  |
+| M123 | ready | 스크루 압출의 토출량과 다이 압력 |  |  |  |
+| M124 | ready | 표면실장의 부품 위치 오차와 후속 공정 경계 |  |  |  |
+| M125 | ready | 분사 도장의 층별 전착 효율과 습도막 두께 |  |  |  |
+| M126 | ready | 부품 표면 세정 후 잔류 오염과 부착력 |  |  |  |
+| M127 | ready | 부품 제전의 전위 감쇠와 이온 균형 |  |  |  |
+| M128 | ready | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  |  |
+| M129 | ready | 임시 건조와 본 건조의 경화도 판정 |  |  |  |
+| M130 | ready | 도장품 냉각의 재도장·취급 가능 온도 |  |  |  |
 | P01 | submitted | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c57-3efc-83ec-9c29-267d7c269764 |  |
 | P02 | submitted | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c6d-b2f0-83ee-a4a9-27cba900891f |  |
 | P03 | submitted | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c7c-0f68-83ee-b6e4-9518df01f491 |  |
 | P04 | submitted | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c8a-3c70-83e8-9c86-57ac5a2ff6e3 |  |
 | P05 | submitted | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c9e-b7f0-83ee-bb89-ac3676cda273 |  |
+| P101 | ready | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  |  |
+| P102 | ready | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  |  |
+| P103 | ready | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  |  |
+| P104 | ready | 석고 가습 뒤 탈착 시 수분 이력의 복원 |  |  |  |
+| P105 | ready | 중간 저장 뒤 연성 해석기의 상태 복원 |  |  |  |
+| P106 | ready | 재순환 건조의 시간 가변 급기 조건 시험 |  |  |  |
 | Q01 | collected | 차가 하차지에 머물 때 상하차 자리 혼잡 — 빈 복귀를 없애도 가용 차가 안 느는 이유 | 20261128004828-3zo8 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1b78-0918-83ec-83c8-7a78f7f28ca1 | grok.md · webgpt.md |
 | Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt.md |
 | Q03 | submitted | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bbb-537c-83ec-b33c-30bea7fdd892 | grok.md |
 | Q04 | submitted | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bca-9c78-83ec-af8c-fa72ffac2e56 | grok.md |
+| Q101 | ready | 수요 사전 통보와 예측 오차의 분리 |  |  |  |
+| Q102 | ready | 주문 배치가 상류 변동을 키우는 조건 |  |  |  |
+| Q103 | ready | 이중 공급처의 리드타임과 주문 분할 |  |  |  |
+| Q104 | ready | 순회 검토와 연속 검토의 재고 기준 |  |  |  |
+| Q105 | ready | 공용기 회수 실패와 순환 재고 |  |  |  |
+| Q106 | ready | JIS 순서 변경에 대비한 라인사이드 버퍼 |  |  |  |
+| Q107 | ready | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  |  |  |
+| S101 | ready | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  |  |  |
+| S102 | ready | 회전 도포의 최종 막 두께와 감광액 손실 |  |  |  |
+| S103 | ready | 노광량과 초점 오차에 따른 선폭 허용창 |  |  |  |
+| S104 | ready | 현상 속도와 패턴 잔막 두께 |  |  |  |
+| S105 | ready | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  |  |
+| S106 | ready | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  |  |
+| S107 | ready | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  |  |
+| S108 | ready | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  |  |
+| S109 | ready | 이온 주입의 누적 선량과 깊이 분포 |  |  |  |
+| S110 | ready | 열처리 이력에 따른 불순물 확산 깊이 |  |  |  |
+| S111 | ready | 평탄화 제거율과 슬러리 소모량 |  |  |  |
+| S112 | ready | 뒷면 연삭의 두께 편차와 냉각수 부하 |  |  |  |
+| S113 | ready | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  |  |
+| S114 | ready | 다이 접착층의 두께와 빈 공간 |  |  |  |
+| S115 | ready | 와이어 본딩의 접합 강도와 공정창 |  |  |  |
+| S116 | ready | 봉지재 충전과 경화 중 유동 정지 |  |  |  |
+| S117 | ready | 패키지 개별 분리의 절단 손실과 박리 |  |  |  |
+| S118 | ready | 웨이퍼 면내 계측의 표본 위치와 결함 누락 |  |  |  |
+| S119 | ready | 웨이퍼 프로빙의 접촉 불량과 재검 판정 |  |  |  |
+| S120 | ready | 최종 전기검사의 온도·접촉 오차와 오분류 |  |  |  |
+| S121 | ready | 패키지 마킹 가독률과 트레이 추적 누락 |  |  |  |
+| T101 | ready | 레이저 단차 측정의 표면 기울기 오차 |  |  |  |
+| T102 | ready | 영상 치수 검사의 배율·왜곡 보정 |  |  |  |
+| T103 | ready | 접촉식 길이 검사의 측정력과 변형 |  |  |  |
+| T104 | ready | 비접촉 외경 측정의 정렬·형상 오차 |  |  |  |
+| T105 | ready | 표면·도장 외관 검사의 결함 크기별 검출률 |  |  |  |
+| T106 | ready | 도막 두께 측정의 바탕재·곡률 보정 |  |  |  |
+| T107 | ready | 도장 색차의 기준 시편과 허용 오차 |  |  |  |
+| T108 | ready | 정비 주문이 줄어도 생산량이 감소하는 원인 |  |  |  |
+| T109 | ready | 배치 간 피드백의 지연과 과보정 |  |  |  |

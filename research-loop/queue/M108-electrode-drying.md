@@ -1,0 +1,11 @@
+id: M108
+title: 전극 코팅의 건조 부하와 잔류 용매
+status: ready
+common: manufacturing-processes
+domain: manufacturing-processes
+targets: astra, webgpt
+origin: platform_all/factory_automation_mvp_web/docs/factory_scene/COMMON_ENGINE_PROCESS_AUDIT_20261123.md — ELECTRODE_COATING 행의 공정 모델·실측 연결 한계
+ready_at: 2026-11-28 10:31
+note: 11-28 Claude 가 제목을 훑어 올림
+---
+Question: Which compact model can a discrete-time manufacturing simulator use for solvent removal per metre of coated electrode? Cover (a) the process boundary and how to measure wet coat weight, web speed, drying temperature and airflow, (b) standard references and the governing equations for constant-rate and diffusion-limited intervals, with symbols and units, (c) published coefficient ranges, their measurement conditions and the operating envelope beyond which the model fails, (d) publicly accessible residual-solvent profiles along a measured drying line, including instrument uncertainty and the location of the raw table or figure, and (e) a held-out validation case that specifies the input history, predicted observable, error units and how to choose an acceptance tolerance before viewing the result.

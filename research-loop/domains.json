@@ -1,0 +1,15 @@
+{
+  "H": "logistics",
+  "Q": "logistics",
+  "F": "factory-sim",
+  "P": "common-engine",
+  "S": "semiconductor-processes",
+  "M": "manufacturing-processes",
+  "L": "dispatch-loading",
+  "T": "quality-metrology-maintenance",
+  "C": "environment-energy",
+  "K": "knowledge-retrieval",
+  "D": "development-management",
+  "G": "game-design",
+  "E": "simulation-evaluation"
+}
