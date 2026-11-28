@@ -1,0 +1,332 @@
+[
+  {
+    "title_ko": "대화에서 검증 가능한 요구사항 도출",
+    "common": "requirements-engineering",
+    "question": "Question: How should requirements engineers convert informal stakeholder interviews and chat utterances into explicit, independently verifiable requirements without silently inventing intent? Address (1) definitions of stakeholder need, request, requirement, assumption, rationale and source provenance; (2) empirical evidence on interview techniques, questioning, clarification, and the accuracy or completeness of elicited results, including sample sizes; (3) practical procedures for splitting compound requests, paraphrasing, recording quotations and confirming interpretations; (4) failure modes such as leading questions, premature solution commitment, implicit assumptions and contradictory recollections; and (5) a chat-to-requirement graph schema with source spans, candidate/confirmed states, clarification triggers and an example that a weaker agent can follow.",
+    "why": "채팅 원문과 해석·확정된 요구사항을 분리해 출처가 살아 있는 요구사항 도출 절차를 마련한다.",
+    "seeds": [
+      "https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-elicitation-syllabus/a411224bf5-1733311665/cpre_elicitation_syllabus_en_3.2.pdf",
+      "https://link.springer.com/article/10.1007/s00766-022-00383-7",
+      "https://www.nasa.gov/reference/4-2-technical-requirements-definition/"
+    ]
+  },
+  {
+    "title_ko": "암묵 요구와 빠진 질문 찾기",
+    "common": "requirements-engineering",
+    "question": "Question: How can classical requirements elicitation uncover tacit knowledge and overlooked situations when a single stakeholder does not know everything that must be specified? Address (1) definitions of tacit, implicit and undiscovered requirements, stakeholder coverage and elicitation saturation, with measurable proxies and denominators; (2) evidence and quantitative comparisons for topic guides, contextual inquiry, observation, scenarios and systematic questioning; (3) practical ways to elicit exceptional flows, actors, interfaces, constraints and negative cases; (4) limits of saturation, checklist bias, unavailable expertise and over-questioning; and (5) a graph-backed unknowns register and next-question algorithm that distinguishes missing known information from genuinely undecided matters.",
+    "why": "알려진 사실을 빠뜨리는 문제와 아직 결정되지 않은 문제를 구분해 약한 에이전트도 질문을 보충할 수 있게 한다.",
+    "seeds": [
+      "https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-elicitation-syllabus/a411224bf5-1733311665/cpre_elicitation_syllabus_en_3.2.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S0306437914000908",
+      "https://link.springer.com/article/10.1007/s10664-019-09693-x"
+    ]
+  },
+  {
+    "title_ko": "요구사항 문장 품질 규칙",
+    "common": "requirements-engineering",
+    "question": "Question: Which individual requirement and requirement-set quality characteristics should be enforced when translating informal requests into specifications? Address (1) the exact ISO/IEC/IEEE 29148 characteristics, INCOSE Guide to Writing Requirements rules and distinctions between individual and set-level properties; (2) empirical support, inter-rater agreement, defect rates and any documented trade-offs for these rules; (3) practical rewriting examples for atomicity, necessity, singularity, feasibility, quantification and solution independence; (4) cases where a well-formed sentence is nevertheless incorrect or where splitting requirements changes their meaning; and (5) a versioned quality-rule catalogue, deterministic lint checklist and human-review exceptions for our graph-recorded design pipeline.",
+    "why": "에이전트가 작성하는 요구사항을 문장 길이가 아니라 검증 가능한 품질 규칙으로 검사하게 한다.",
+    "seeds": [
+      "https://www.iso.org/standard/72089.html",
+      "https://portal.incose.org/Web/iCore/Store/StoreLayouts/Item_Detail.aspx?Category=EBOOKS&iProductCode=GUIDEWRITEREQ",
+      "https://link.springer.com/article/10.1007/s00766-021-00367-z"
+    ]
+  },
+  {
+    "title_ko": "EARS 요구사항 문형과 조건 논리",
+    "common": "requirements-engineering",
+    "question": "Question: When does the Easy Approach to Requirements Syntax (EARS) improve requirement clarity compared with free-form natural language or other controlled templates? Address (1) the original EARS patterns, their exact syntax and event, state, feature, unwanted-behavior and combined-condition semantics; (2) published evaluations with requirement counts, defect measures and baselines; (3) practical transformations of temporal, conditional, negative and exceptional behaviors into templates and explicit predicates; (4) failure modes involving overlapping conditions, unspecified ordering, quantifier scope and expressive limits; and (5) a small parser-ready requirement template library with condition nodes, examples and escalation rules for statements that cannot safely be templated.",
+    "why": "조건과 사건이 들어간 요구사항을 일정한 문형과 기계 판독 가능한 조건 노드로 표현하게 한다.",
+    "seeds": [
+      "https://research.manchester.ac.uk/en/publications/easy-approach-to-requirements-syntax-ears/",
+      "https://arxiv.org/abs/2109.02063",
+      "https://portal.incose.org/Web/iCore/Store/StoreLayouts/Item_Detail.aspx?Category=EBOOKS&iProductCode=GUIDEWRITEREQ"
+    ]
+  },
+  {
+    "title_ko": "요구사항 모호성·스멜 탐지",
+    "common": "requirements-engineering",
+    "question": "Question: How reliable are classical natural-language requirements smells and ambiguity detectors at identifying defects that materially change interpretation? Address (1) definitions and taxonomies of lexical, syntactic, semantic and pragmatic ambiguity and requirement smells, with precision, recall and false-positive formulas; (2) empirical performance, datasets, annotation agreement and error analysis for rule-based or statistical detectors; (3) practical use of vague-word lists, pronoun/coreference checks, comparatives and domain dictionaries; (4) false alarms, domain dependence, harmless versus nocuous ambiguity and defects not detectable from text alone; and (5) a severity-ranked linting and clarification workflow with annotated evidence and human override rather than automatic rewriting of approved requirements.",
+    "why": "문장 스멜을 확정 결함과 구분하고 근거가 있는 수정 후보만 개발 에이전트에 전달한다.",
+    "seeds": [
+      "https://arxiv.org/abs/1611.08847",
+      "https://eprints.whiterose.ac.uk/108938/8/2011_Yang.pdf",
+      "https://link.springer.com/article/10.1007/s00766-021-00367-z"
+    ]
+  },
+  {
+    "title_ko": "인수 기준과 예제로 명세하기",
+    "common": "requirements-engineering",
+    "question": "Question: How can specification by example and Gherkin turn a requirement into meaningful acceptance criteria rather than merely executable prose? Address (1) definitions of acceptance criteria, scenarios, Given/When/Then, scenario outlines and example-based specifications; (2) published empirical evidence on comprehension, collaboration, defect detection and maintenance costs, with numerical outcomes where available; (3) practical selection of normal, boundary, failure and counterexamples and conversion to observable expected outcomes; (4) failure modes including overfitting to examples, brittle steps, hidden assumptions and confusing examples with exhaustive specifications; and (5) a requirement-to-acceptance-criterion-to-scenario graph contract with a worked example and rules for missing cases.",
+    "why": "요구사항과 인수 기준 및 실행 사례를 별도 노드로 연결해 무엇을 만족해야 하는지 명확히 한다.",
+    "seeds": [
+      "https://cucumber.io/docs/gherkin/reference/",
+      "https://www.oreilly.com/library/view/specification-by-example/9781617290084/",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    ]
+  },
+  {
+    "title_ko": "요구사항 검증 가능성과 타당성 확인",
+    "common": "requirements-engineering",
+    "question": "Question: How should a team establish that a requirement is both verifiable and valid before design, while distinguishing verification and validation of requirements from later verification and validation of the implemented product? Address (1) standard definitions, verification methods, measurable success criteria, observables, tolerances and denominators for verifiability measures; (2) evidence on early requirement validation and verifiability assessment, including reported outcomes and limitations; (3) practical derivation of an observation method, oracle, threshold, operating conditions and stakeholder confirmation for each requirement; (4) failure modes such as unobservable outcomes, proxy metrics, infeasible thresholds and circular acceptance criteria; and (5) a pre-design requirement V&V card with explicit unknown fields, method selection and blocking conditions for our agents.",
+    "why": "제품 시험 결과와 별개로 설계에 들어가기 전 요구사항이 올바르고 검증 가능한지 판단하는 카드를 정의한다.",
+    "seeds": [
+      "https://www.iso.org/standard/72089.html",
+      "https://www.nasa.gov/reference/4-2-technical-requirements-definition/",
+      "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 리뷰와 독립 인스펙션",
+    "common": "requirements-engineering",
+    "question": "Question: What classical inspection and review procedures best uncover requirement defects without relying on the author's own approval? Address (1) distinctions among walkthroughs, technical reviews, formal inspections, checklist-based reading and perspective-based reading, with defect detection rate, yield and effort formulas; (2) controlled experiments and field studies including reviewer counts, effectiveness, effort and uncertainty; (3) practical preparation, role separation, stakeholder perspectives, individual findings, adjudication and reinspection; (4) failure modes including correlated reviewers, checklist blindness, inflated defect counts and superficial independence; and (5) a lightweight requirement-only review protocol with independent reviewer identity, defect evidence, disposition records and escalation appropriate to a one-human multi-agent team.",
+    "why": "작성 에이전트의 자체 승인을 배제하고 요구사항 검토에서 발견한 결함과 처리 근거를 독립적으로 기록하게 한다.",
+    "seeds": [
+      "https://ieeexplore.ieee.org/abstract/document/869376",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads",
+      "https://www.nasa.gov/reference/4-2-technical-requirements-definition/"
+    ]
+  },
+  {
+    "title_ko": "알려진 사실 기준 요구사항 완전성",
+    "common": "requirements-engineering",
+    "question": "Question: How can requirements completeness be measured against known domain facts rather than document length or the number of written statements? Address (1) semantic versus syntactic completeness, coverage of a reference domain model, missing-fact ratios and the treatment of unknown denominators; (2) empirical studies of domain-model-based completeness assessment and omission detection, with recall, effort and sample sizes; (3) practical construction of a scoped fact inventory for actors, states, interfaces, constraints, actions and exceptions, with explicit known/unknown categories; (4) circular reference sets, open-world knowledge, redundant facts and unjustified claims of absolute completeness; and (5) a named-graph completeness checklist that identifies specific known facts lacking a requirement and allows weaker agents to fill only evidenced gaps.",
+    "why": "이미 알고 있는 사실의 명세 누락률을 계산하고 분모를 알 수 없는 경우까지 명시하도록 한다.",
+    "seeds": [
+      "https://link.springer.com/article/10.1007/s10664-019-09693-x",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0950584903001009",
+      "https://portal.incose.org/Web/iCore/Store/StoreLayouts/Item_Detail.aspx?Category=EBOOKS&iProductCode=GUIDEWRITEREQ"
+    ]
+  },
+  {
+    "title_ko": "요구사항 충돌과 일관성 판정",
+    "common": "requirements-engineering",
+    "question": "Question: How can conflicts and inconsistencies among requirements be detected, measured and negotiated before they propagate into design? Address (1) definitions of logical inconsistency, redundancy, incompatibility, stakeholder conflict, satisfiability and conflict-density measures with explicit denominators; (2) evaluations of rule-based, model-based and solver-assisted detection with precision, recall, example datasets and reported costs; (3) practical normalization of quantities, conditions, time scopes and priorities, construction of minimal conflicting subsets, and negotiation of trade-offs; (4) false positives from mutually exclusive contexts, incomplete domain assumptions, combinatorial growth and limits of resolving value conflicts by logic alone; and (5) a graph conflict record with affected requirement versions, conditions, counterexample, disposition and authority required to resolve it.",
+    "why": "조건·단위·범위가 다른 요구사항을 섣불리 충돌로 판단하지 않으면서 실제 모순을 드러내는 규칙을 마련한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0950584903001009",
+      "https://link.springer.com/article/10.1007/s10515-024-00452-x",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    ]
+  },
+  {
+    "title_ko": "요구사항 추적 정보 모델",
+    "common": "requirements-engineering",
+    "question": "Question: Which classical requirements traceability information model should define the semantics of links among stakeholder needs, requirement versions, goals, rationale, design elements, implementation and verification artifacts? Address (1) pre- and post-requirements traceability, forward/backward links, typed relationships, cardinalities and coverage or orphan ratios; (2) empirical evidence on traceability information models, benefits, maintenance effort and measured adoption; (3) practical design of relation semantics, allowed directions, endpoint types, version identity and transitive path rules; (4) failure modes involving untyped links, unjustified transitivity, many-to-many ambiguity and stale relations; and (5) a minimal ontology fragment and graph path examples that distinguish a justified trace from textual similarity and specify required evidence at each endpoint.",
+    "why": "요구사항에서 결정·설계 조각·구현·시험으로 이어지는 간선의 의미와 허용 경로를 정한다.",
+    "seeds": [
+      "https://discovery.ucl.ac.uk/id/eprint/749/",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0164121208002033",
+      "https://www.nasa.gov/reference/6-2-requirements-management/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 추적 링크 복원 평가",
+    "common": "requirements-engineering",
+    "question": "Question: How well do classical information-retrieval and supervised trace-link recovery methods recover missing requirements-to-design, requirements-to-code and requirements-to-test links, and how should their candidates be validated? Address (1) candidate versus confirmed links, TF-IDF, vector space or latent semantic methods, precision, recall, F1, MAP and top-k measures; (2) results on public CoEST or comparable datasets and modern replication studies, with artifact pairs, true-link counts and baseline scores; (3) practical preprocessing, ranking, analyst feedback and link adjudication; (4) class imbalance, incomplete gold links, cross-project transfer, leakage and limits of text similarity as evidence; and (5) an offline recovery benchmark and candidate-edge queue in our graph that never promotes a suggested link without corroboration.",
+    "why": "기존 기록에서 빠진 추적 링크를 후보로 복원하되 실제 그래프 경로의 근거를 확인한 뒤에만 확정한다.",
+    "seeds": [
+      "https://digitalcommons.calpoly.edu/csse_fac/97/",
+      "https://zenodo.org/records/7867846",
+      "https://github.com/ardoco/Replication-Package-REFSQ25_Requirements-TLR-via-RAG"
+    ]
+  },
+  {
+    "title_ko": "공개 요구공학 데이터셋 적합성",
+    "common": "requirements-engineering",
+    "question": "Question: Which public requirements-engineering datasets can validly benchmark different classical tasks, including trace-link recovery, requirement extraction, quality classification and omission detection? Address (1) the task-specific definitions of a corpus, labeled example, gold trace matrix, negative example and annotation agreement; (2) inventory of CoEST, PURE, PROMISE NFR and any additional accessible datasets with actual artifact counts, label distributions, provenance, licenses and known gaps; (3) practical acquisition, version pinning, deduplication, document/project-disjoint splits and metrics for each task; (4) missing negatives, circular labels, train-test leakage, outdated categories and the impossibility of evaluating true trace recovery on unlinked prose alone; and (5) a reproducible dataset registry and benchmark selection matrix for the agent requirements pipeline.",
+    "why": "CoEST·PURE·PROMISE처럼 목적이 다른 자료를 구별해 적합한 평가 데이터와 잘못된 평가 분모를 식별한다.",
+    "seeds": [
+      "https://zenodo.org/records/7867846",
+      "https://zenodo.org/records/7118517",
+      "https://zenodo.org/records/268542"
+    ]
+  },
+  {
+    "title_ko": "요구사항 간 변경 영향 분석",
+    "common": "requirements-engineering",
+    "question": "Question: How can a proposed requirement revision be evaluated for its semantic effects on other requirements, rather than for which development stages or regression tests to rerun? Address (1) dependency semantics such as requires, refines, constrains, conflicts and allocates, direct versus indirect impact, and precision/recall for affected requirements; (2) empirical studies of requirements-level change propagation and dependency analysis with ground-truth impact sizes and comparative results; (3) practical version differencing, condition-aware graph traversal, dependency typing and analyst confirmation; (4) false propagation through weak links, cycles, alternative variants, missing dependencies and non-monotonic constraints; and (5) a requirement-only impact report that identifies which requirement statements, assumptions and thresholds must be reconsidered with the reason for each.",
+    "why": "개발 단계 재검토와 별개로 요구사항 변경이 다른 요구사항의 의미·조건·수치에 미치는 영향을 추적한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0950584914000615",
+      "https://www.sciencedirect.com/science/article/abs/pii/S095058491300147X",
+      "https://www.sciencedirect.com/science/article/pii/S0164121219301724"
+    ]
+  },
+  {
+    "title_ko": "요구사항 변동성과 범위 팽창 지표",
+    "common": "requirements-engineering",
+    "question": "Question: How should a project quantify requirements volatility and scope creep without treating legitimate learning or corrections as uncontrolled growth? Address (1) competing definitions and formulas for additions, deletions, modifications, gross churn, net growth, baseline-relative volatility and time-window denominators; (2) empirical relationships with rework, schedule or cost, including populations, effect sizes and conflicting findings; (3) practical classification of change reasons, scope approvals, splitting/merging and version events; (4) gaming via artificial requirement granularity, unstable denominators, survivor bias and conflation of refinement with new scope; and (5) a graph-derived change ledger and dashboard that separately reports approved expansion, correction, clarification and unapproved scope movement.",
+    "why": "수정·구체화·신규 범위를 구분한 변동성 지표로 개발 범위가 실제로 커지는지 확인한다.",
+    "seeds": [
+      "https://borneojournal.um.edu.my/index.php/MJCS/article/view/7033",
+      "https://link.springer.com/article/10.1007/s00766-012-0149-0",
+      "https://www.sciencedirect.com/science/article/pii/S0164121209000557"
+    ]
+  },
+  {
+    "title_ko": "요구사항 우선순위 결정 방법",
+    "common": "requirements-engineering",
+    "question": "Question: Which classical requirements prioritization methods are suitable for a small project with one final decision maker, competing goals and limited implementation effort? Address (1) definitions, algorithms and formulas for pairwise comparison/AHP, cost-value prioritization, cumulative voting, MoSCoW and dependency-aware ranking; (2) empirical comparisons of accuracy, scalability, consistency, decision effort and stakeholder satisfaction, with sample sizes; (3) practical elicitation of value, effort, risk, mandatory constraints and dependencies with sensitivity analysis; (4) rank reversal, anchoring, subjective estimates, false precision and mandatory requirements that must not be traded away; and (5) a decision-ready prioritization record with alternatives, inputs, score explanations and human tie-breaks stored in the graph.",
+    "why": "요구사항 우선순위를 단순 점수 하나가 아니라 비용·가치·필수 제약·의존성의 근거와 함께 결정하게 한다.",
+    "seeds": [
+      "https://ieeexplore.ieee.org/document/605933/",
+      "https://www.lunduniversity.lu.se/publication/5876962c-9247-4cce-a838-39a02a783e77",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    ]
+  },
+  {
+    "title_ko": "비기능 요구사항 분류와 품질 모델",
+    "common": "requirements-engineering",
+    "question": "Question: How should non-functional or quality requirements be distinguished from functional requirements, design constraints and cross-cutting concerns using ISO/IEC 25010 and classical NFR engineering? Address (1) definitions and exact edition-specific quality characteristics and subcharacteristics, including distinctions from quality in use; (2) empirical findings on NFR omission and classification, including PROMISE NFR dataset label counts, performance and uncertainty; (3) practical classification of mixed or multi-label requirements and decomposition of high-level quality goals; (4) limitations of binary functional/non-functional distinctions, stale labels, taxonomy revisions and hidden quality requirements; and (5) a versioned quality-requirement classification vocabulary and coverage matrix for our requirements graph.",
+    "why": "기능·품질·설계 제약을 구분하고 품질 모델 버전에 맞춰 누락된 요구사항 유형을 점검한다.",
+    "seeds": [
+      "https://www.iso.org/standard/78176.html",
+      "https://zenodo.org/records/268542",
+      "https://link.springer.com/article/10.1007/s00766-026-00479-4"
+    ]
+  },
+  {
+    "title_ko": "품질 속성 시나리오와 측정 기준",
+    "common": "requirements-engineering",
+    "question": "Question: How can classical quality attribute scenarios turn vague demands such as fast, reliable, maintainable or secure into measurable requirements? Address (1) SEI scenario elements including source, stimulus, environment, artifact, response and response measure, and formulas for representative latency, availability and capacity metrics; (2) published Quality Attribute Workshop or architecture evaluation experience with scenario counts, prioritization results and measured outcomes; (3) practical scenario refinement, threshold elicitation, workload and measurement-window specification and handling of trade-offs; (4) percentile misuse, unrealistic workload assumptions, conflicting quality attributes and metrics without stakeholder meaning; and (5) a machine-readable quality scenario template with explicit units, population, measurement method and acceptance limits for our agent-built tools.",
+    "why": "막연한 품질 표현을 측정 환경·단위·분모·허용치가 있는 요구사항으로 구체화한다.",
+    "seeds": [
+      "https://www.sei.cmu.edu/library/quality-attribute-workshops-qaws-third-edition/",
+      "https://www.iso.org/standard/78176.html",
+      "https://www.nasa.gov/reference/4-2-technical-requirements-definition/"
+    ]
+  },
+  {
+    "title_ko": "KAOS 목표 분해와 장애물 분석",
+    "common": "requirements-engineering",
+    "question": "Question: How can KAOS goal-oriented requirements engineering derive concrete requirements from higher-level objectives while preserving why each requirement exists? Address (1) exact goal, requirement, expectation, domain assumption, agent responsibility, AND/OR refinement and obstacle semantics; (2) published KAOS case studies and evaluations reporting model size, detected omissions or obstacles, and effort where available; (3) practical construction of goal trees, alternative refinements, operationalization and obstacle resolution; (4) invalid refinements, unrealistic domain assumptions, goal conflicts and excessive modeling detail; and (5) a goal-refinement graph fragment with proof or review obligations and a worked example linking a stakeholder objective to agent-actionable leaf requirements.",
+    "why": "상위 목적에서 하위 요구사항이 왜 필요해졌는지 목표 분해와 장애물의 근거로 남긴다.",
+    "seeds": [
+      "https://webperso.info.ucl.ac.be/~avl/gore.php",
+      "https://qa.store.wiley.com/en-us/requirements-engineering-from-system-goals-to-uml-models-to-software-specifications-1st-edition-p-9780470012703",
+      "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics"
+    ]
+  },
+  {
+    "title_ko": "i*·GRL 행위자 의존성과 목표 절충",
+    "common": "requirements-engineering",
+    "question": "Question: When should iStar (i*) and the Goal-oriented Requirement Language (GRL) be used to model intentional dependencies and softgoal trade-offs rather than only decomposing functional requirements? Address (1) precise definitions of actors, roles, goals, qualities or softgoals, tasks, resources, dependency and contribution links, including the evaluation semantics of each notation; (2) empirical evidence on modeling comprehension, scalability, conflict discovery or decision support with reported study sizes; (3) practical actor-dependency modeling and qualitative or quantitative GRL contribution evaluation; (4) subjective contribution weights, cycles, overloaded diagrams and unsupported conversion of goal satisfaction into probabilities; and (5) a compact actor-and-goal graph model for responsibilities, competing objectives and explicit rationale behind requirement choices.",
+    "why": "인간과 에이전트의 역할 의존성 및 서로 충돌하는 품질 목표를 요구사항의 선택 근거에 연결한다.",
+    "seeds": [
+      "https://sites.google.com/site/istarlanguage/",
+      "https://www.itu.int/rec/T-REC-Z.151-201810-I/en",
+      "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics"
+    ]
+  },
+  {
+    "title_ko": "STPA 위험에서 안전 요구사항 도출",
+    "common": "requirements-engineering",
+    "question": "Question: How can Systems-Theoretic Process Analysis (STPA) derive safety-related requirements from hazards and unsafe control actions for software that makes or recommends operational decisions? Address (1) definitions of loss, hazard, control structure, unsafe control action, safety constraint and loss scenario and their mappings; (2) comparative case studies and empirical evidence on hazards or causal scenarios found, analyst effort and study limitations; (3) practical execution of the STPA steps, transformation into verifiable constraints, and traceability of assumptions; (4) incomplete control models, combinatorial scenarios, analyst subjectivity and the distinction between hazard identification and quantitative risk prediction; and (5) a hazard-to-constraint-to-requirement graph template with safety-specific examples and mandatory human review.",
+    "why": "위험과 제어 실패에서 도출된 안전 제약을 일반 기능 요구사항과 구분해 근거부터 추적하게 한다.",
+    "seeds": [
+      "https://psas.mit.edu/handbooks",
+      "https://www.iso.org/standard/72089.html",
+      "https://www.nasa.gov/reference/4-2-technical-requirements-definition/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 변이와 재사용",
+    "common": "requirements-engineering",
+    "question": "Question: How should classical software product-line requirements engineering represent commonality, variability and reusable requirement patterns across related products and configurations? Address (1) feature-model semantics, mandatory/optional/alternative features, requires/excludes constraints, variation points, binding time and reusable requirement instances; (2) industrial case studies with reuse rates, modeling costs, consistency results and context; (3) practical parameterization, configuration validation, variant-specific requirements and versioned derivation; (4) invalid feature combinations, hidden contextual assumptions, clone-and-own drift and reuse of outdated obligations; and (5) a reusable requirement-pattern and variant graph schema with explicit applicability predicates and rules for safe instantiation by agents.",
+    "why": "공통 요구사항을 복제해 분기하는 대신 적용 조건과 변이 제약을 붙여 검증 가능한 재사용을 가능하게 한다.",
+    "seeds": [
+      "https://sei.cmu.edu/library/variability-in-software-product-lines/",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0164121208001830",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    ]
+  },
+  {
+    "title_ko": "유지보수 코드에서 요구사항 복원",
+    "common": "requirements-engineering",
+    "question": "Question: How can requirements engineering recover missing or obsolete requirements from existing code, tests, manuals and observed legacy behavior during maintenance? Address (1) definitions of reverse engineering, requirement reconstruction, as-is behavior, intended behavior and evidence confidence; (2) empirical studies with recovered artifact counts, correctness, coverage and human effort; (3) practical extraction of observable behaviors, interfaces, invariants, business rules and their source locations using multiple artifact types; (4) mistaking bugs for requirements, unexecuted paths, missing stakeholder intent and implementation-specific choices; and (5) a graph workflow that records recovered claims as provisional as-is statements, preserves evidence and obtains authorization before they become normative requirements.",
+    "why": "현행 코드에 구현된 동작을 원래 의도나 승인된 요구사항으로 혼동하지 않고 근거와 상태를 구분해 복원한다.",
+    "seeds": [
+      "https://pure.kaist.ac.kr/en/publications/software-reverse-engineering-to-requirements/",
+      "https://incose.onlinelibrary.wiley.com/doi/10.1002/sys.21788",
+      "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics"
+    ]
+  },
+  {
+    "title_ko": "요구사항 용어집과 통제 어휘",
+    "common": "requirements-engineering",
+    "question": "Question: How can requirements engineers establish a controlled glossary that prevents inconsistent terminology and identifier usage while retaining legitimate synonyms and domain meanings? Address (1) definitions of term, concept, preferred term, synonym, homonym, identifier and controlled vocabulary, with term coverage and inconsistency measures; (2) empirical evidence on glossary extraction and review, including precision, recall, reviewer agreement and maintenance effort; (3) practical extraction of candidate terms, definition writing, stakeholder confirmation, disambiguation and versioning; (4) false synonym merges, polysemy, translation ambiguity, obsolete meanings and conflicts between glossary entries and requirements; and (5) a concept-ID and term-alias schema with requirement-level references, linter checks and change procedures for our ontology.",
+    "why": "동일 개념의 명칭과 식별자를 통일하되 의미가 다른 유사 용어를 무리하게 합치지 않도록 한다.",
+    "seeds": [
+      "https://cpre.ireb.org/en/downloads-and-resources/glossary",
+      "https://orbilu.uni.lu/handle/10993/28943",
+      "https://portal.incose.org/Web/iCore/Store/StoreLayouts/Item_Detail.aspx?Category=EBOOKS&iProductCode=GUIDEWRITEREQ"
+    ]
+  },
+  {
+    "title_ko": "ReqIF·OSLC RM·SysML v2 데이터 모델",
+    "common": "requirements-engineering",
+    "question": "Question: What requirement data models and interoperability guarantees are provided by ReqIF, OSLC Requirements Management and SysML v2, and which should inform our native requirements ontology? Address (1) normative classes, attributes, identity, typed relations, version or configuration semantics and exchange versus linked-resource versus modeling roles; (2) documented interoperability demonstrations, conformance results, observed round-trip losses and quantitative evidence where available; (3) practical mapping of requirement text, type, status, hierarchy, rationale and trace relations into and out of each format; (4) unsupported extensions, identity loss, mismatched semantics and vendor-specific behavior; and (5) a standards crosswalk and minimal graph schema with a round-trip fixture and explicit loss rules instead of assuming all three specifications are interchangeable.",
+    "why": "표준별 목적과 표현 한계를 분리해 자체 요구사항 온톨로지와 외부 도구 간 교환 규약을 설계한다.",
+    "seeds": [
+      "https://www.omg.org/spec/ReqIF/1.2/About-ReqIF",
+      "https://docs.oasis-open-projects.org/oslc-op/rm/v2.1/requirements-management-spec.html",
+      "https://www.omg.org/spec/SysML/2.0/Language/PDF"
+    ]
+  },
+  {
+    "title_ko": "문서형 요구관리 도구 비교",
+    "common": "requirements-engineering",
+    "question": "Question: How do Doorstop, Sphinx-Needs and StrictDoc implement requirements-as-code and traceability, and what can be reused in a Git-based agent workflow? Address (1) documented artifact formats, stable identifiers, link types, hierarchy, metadata and validation semantics; (2) publicly observable self-hosted requirement examples, test fixtures, capabilities and any credible quantitative comparisons of effort or scale; (3) practical execution of a common miniature project with requirements, design and test links, version changes, checks and export; (4) missing enforcement, ambiguous links, stale references, integration friction and limits of static documentation builds; and (5) a reproducible tool-comparison matrix and minimal adapter plan that preserves our ontology as the semantic authority while borrowing useful validators.",
+    "why": "오픈소스 요구관리 도구의 실제 파일 구조와 검사 기능을 비교해 자체 그래프 기반 관리에 재사용할 부분을 찾는다.",
+    "seeds": [
+      "https://doorstop.readthedocs.io/en/latest/index.html",
+      "https://sphinx-needs.readthedocs.io/en/stable/v_model.html",
+      "https://strictdoc.readthedocs.io/en/stable/stable/docs/strictdoc_01_user_guide.html"
+    ]
+  },
+  {
+    "title_ko": "요구사항 결함 분류와 원인",
+    "common": "requirements-engineering",
+    "question": "Question: Which empirically grounded taxonomies distinguish requirement defects from their causes and downstream symptoms, and how should a project measure them consistently? Address (1) definitions of omission, ambiguity, inconsistency, incorrect fact, infeasibility, redundancy and lack of verifiability, distinguishing defect type, cause and severity, with density and escape-rate formulas; (2) industrial surveys and empirical studies including NaPiRE, defect distributions, sample sizes and uncertainty; (3) practical defect coding, severity assignment, independent annotation and agreement measurement; (4) inconsistent taxonomies, reporting bias, double counting, denominator instability and causal over-attribution; and (5) a defect classification schema and labeled review sample design for agent-written requirements.",
+    "why": "요구사항 결함의 유형·원인·심각도를 구분하여 반복되는 오류를 같은 기준으로 계측한다.",
+    "seeds": [
+      "https://napire.github.io/",
+      "https://doi.org/10.1007%2Fs10664-016-9451-7",
+      "https://link.springer.com/article/10.1007/s00766-021-00367-z"
+    ]
+  },
+  {
+    "title_ko": "요구사항 오류 비용의 근거와 반론",
+    "common": "requirements-engineering",
+    "question": "Question: What credible empirical evidence supports or disputes claims that requirements errors become dramatically more expensive when discovered late in development? Address (1) definitions of requirements error, detection phase, correction effort, rework, escaped defect and relative cost multiplier with denominators; (2) original historical studies and modern replications or contrary findings, reporting actual samples, distributions, effect sizes and confidence intervals where available; (3) practical attribution of investigation, redesign, implementation and downstream coordination costs without double counting; (4) confounding by defect severity, project domain, survivorship, lifecycle definitions and unsupported universal multiplier claims; and (5) an evidence-based local measurement design and decision rule for whether extra requirement review is worth its cost in our agent-built project.",
+    "why": "널리 인용되는 초기 결함 비용 배수를 그대로 채택하지 않고 실제 요구사항 수정 비용을 검증할 계측 기준을 마련한다.",
+    "seeds": [
+      "https://selab.netlab.uky.edu/homepage/boehm-sw-eng-paper.pdf",
+      "https://arxiv.org/abs/1609.04886",
+      "https://napire.github.io/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 부채와 상환 판단",
+    "common": "requirements-engineering",
+    "question": "Question: How can requirements debt be defined, identified and managed separately from code-level technical debt and normal unresolved elicitation? Address (1) published requirements-debt definitions, debt types, principal, interest, risk, age and possible measurement formulas with units; (2) empirical evidence on prevalence, consequences and repayment, including study methods and reported quantities; (3) practical identification of deliberately deferred specification work, provisional assumptions, missing validation and outdated requirements, with ownership and repayment triggers; (4) conflation of all incompleteness with debt, unobservable interest, speculative monetary values and incentives to hide debt; and (5) a requirements-debt register linked to requirement versions, deferral decisions, missing evidence and review dates, with an explicit repayment-priority policy.",
+    "why": "의도적으로 미뤄 둔 명세 작업과 아직 알 수 없는 사실을 구분하고 요구사항 부채의 상환 조건을 기록한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0950584923000551",
+      "https://www.sciencedirect.com/science/article/pii/S0164121222001650",
+      "https://kblincoe.github.io/publications/2023_RE_debt.pdf"
+    ]
+  },
+  {
+    "title_ko": "요구사항 승인과 기준선 관리",
+    "common": "requirements-engineering",
+    "question": "Question: How should requirements sign-off and baselining work in an iterative project without confusing approval of a requirement specification with acceptance of implemented software? Address (1) definitions of requirement baseline, approval authority, version, change request, waiver, conditional approval and supersession; (2) authoritative process guidance and empirical evidence on baseline effectiveness, change frequency, approval burden and reported limitations; (3) practical agreement on baseline membership, version-pinned review scope, unresolved items, explicit exclusions, amendments and stakeholder approval; (4) rubber-stamp sign-off, freezing poorly understood requirements, silent modification, conflicting baselines and process overhead; and (5) a requirement-only baseline state machine with immutable membership, delegated review, final human authority, exception records and a minimal change request form.",
+    "why": "구현물 채택과 구별되는 요구사항 승인 기준선을 만들어 승인된 내용과 이후 변경을 버전 단위로 관리한다.",
+    "seeds": [
+      "https://www.nasa.gov/reference/6-2-requirements-management/",
+      "https://www.iso.org/standard/72089.html",
+      "https://cpre.ireb.org/en/downloads-and-resources/downloads"
+    ]
+  }
+]
