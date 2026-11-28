@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-29 08:11 KST)
+# 연구 대기열 현황 (2026-11-29 08:41 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -127,6 +127,66 @@
 | Q136 | collected | 보완성이 있는 온라인 자원 배분 — 원쌍대 알고리즘과 공정성 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | Q137 | collected | 매트릭스 · 유연 생산의 부품 공급 동기화(2019 – 2026) |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | Q138 | collected | 우선순위 스케줄링의 기아 방지 — 에이징 · 최대 대기 보장 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| R001 | ready | 대화에서 검증 가능한 요구사항 도출 |  |  |  |
+| R002 | ready | 암묵 요구와 빠진 질문 찾기 |  |  |  |
+| R003 | ready | 요구사항 문장 품질 규칙 |  |  |  |
+| R004 | ready | EARS 요구사항 문형과 조건 논리 |  |  |  |
+| R005 | ready | 요구사항 모호성·스멜 탐지 |  |  |  |
+| R006 | ready | 인수 기준과 예제로 명세하기 |  |  |  |
+| R007 | ready | 요구사항 검증 가능성과 타당성 확인 |  |  |  |
+| R008 | ready | 요구사항 리뷰와 독립 인스펙션 |  |  |  |
+| R009 | ready | 알려진 사실 기준 요구사항 완전성 |  |  |  |
+| R010 | ready | 요구사항 충돌과 일관성 판정 |  |  |  |
+| R011 | ready | 요구사항 추적 정보 모델 |  |  |  |
+| R012 | ready | 요구사항 추적 링크 복원 평가 |  |  |  |
+| R013 | ready | 공개 요구공학 데이터셋 적합성 |  |  |  |
+| R014 | ready | 요구사항 간 변경 영향 분석 |  |  |  |
+| R015 | ready | 요구사항 변동성과 범위 팽창 지표 |  |  |  |
+| R016 | ready | 요구사항 우선순위 결정 방법 |  |  |  |
+| R017 | ready | 비기능 요구사항 분류와 품질 모델 |  |  |  |
+| R018 | ready | 품질 속성 시나리오와 측정 기준 |  |  |  |
+| R019 | ready | KAOS 목표 분해와 장애물 분석 |  |  |  |
+| R020 | ready | i*·GRL 행위자 의존성과 목표 절충 |  |  |  |
+| R021 | ready | STPA 위험에서 안전 요구사항 도출 |  |  |  |
+| R022 | ready | 요구사항 변이와 재사용 |  |  |  |
+| R023 | ready | 유지보수 코드에서 요구사항 복원 |  |  |  |
+| R024 | ready | 요구사항 용어집과 통제 어휘 |  |  |  |
+| R025 | ready | ReqIF·OSLC RM·SysML v2 데이터 모델 |  |  |  |
+| R026 | ready | 문서형 요구관리 도구 비교 |  |  |  |
+| R027 | ready | 요구사항 결함 분류와 원인 |  |  |  |
+| R028 | ready | 요구사항 오류 비용의 근거와 반론 |  |  |  |
+| R029 | ready | 요구사항 부채와 상환 판단 |  |  |  |
+| R030 | ready | 요구사항 승인과 기준선 관리 |  |  |  |
+| R031 | ready | 대화 발화에서 요구사항 추출 |  |  |  |
+| R032 | ready | 다중 대화의 의도 변경과 확정 |  |  |  |
+| R033 | ready | 요구사항 도출 면담과 후속 질문 |  |  |  |
+| R034 | ready | 질문할지 가정할지 결정하는 기준 |  |  |  |
+| R035 | ready | 요구사항 유형 자동 분류 |  |  |  |
+| R036 | ready | 검증 가능한 명세 문장 작성 |  |  |  |
+| R037 | ready | 모호성과 요구사항 악취 검출 |  |  |  |
+| R038 | ready | LLM 요구사항 품질 심사의 신뢰도 |  |  |  |
+| R039 | ready | 환각 요구사항과 근거 검증 |  |  |  |
+| R040 | ready | 명세 주도 개발 도구의 산출물 비교 |  |  |  |
+| R041 | ready | 명세가 코딩 에이전트 성과를 개선하는 조건 |  |  |  |
+| R042 | ready | 저장소 지시와 작업 명세의 경계 |  |  |  |
+| R043 | ready | 요구사항에서 실행 가능한 인수시험 생성 |  |  |  |
+| R044 | ready | 요구사항 시험의 결함 검출력 |  |  |  |
+| R045 | ready | FRET 기반 시간 요구사항 명세 |  |  |  |
+| R046 | ready | 자연어에서 형식 명세로의 번역 검증 |  |  |  |
+| R047 | ready | 요구사항 온톨로지와 추적 관계 설계 |  |  |  |
+| R048 | ready | 역량 질문으로 요구사항 범위 정의 |  |  |  |
+| R049 | ready | 요구사항 집합의 누락과 논리 충돌 |  |  |  |
+| R050 | ready | 누락된 요구사항 추적 링크 복원 |  |  |  |
+| R051 | ready | 요구사항·설계·코드의 의미 불일치 |  |  |  |
+| R052 | ready | 요구사항에 연결된 설계 근거와 대안 |  |  |  |
+| R053 | ready | 다중 에이전트 요구사항 분업 |  |  |  |
+| R054 | ready | 작성자와 심사자의 실질적 독립성 |  |  |  |
+| R055 | ready | 사람의 최종 승인 부담과 위험 기반 위임 |  |  |  |
+| R056 | ready | 기계가 검사하는 착수·완료 조건 |  |  |  |
+| R057 | ready | 요구사항 충족의 보증 사례 |  |  |  |
+| R058 | ready | 규제 산업의 추적 규율 경량 적용 |  |  |  |
+| R059 | ready | 요구사항 커버리지 지표의 분모와 단계 |  |  |  |
+| R060 | ready | 설계 문서의 알려진 사실 충족률 |  |  |  |
 | S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
@@ -220,3 +280,51 @@
 | X061 | collected | 불안정한 회귀시험과 재실행 판정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X062 | collected | 독립 재빌드와 산출물 출처 검증 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X063 | collected | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X064 | ready | 공급 중단의 생존시간과 복구시간 |  |  |  |
+| X065 | ready | 승인 대체 부품과 BOM 할당 |  |  |  |
+| X066 | ready | 재고 유효기간과 FEFO 출고 |  |  |  |
+| X067 | ready | 납입 메시지와 수령 확인 불일치 |  |  |  |
+| X068 | ready | 차량 제원별 도로 통행 가능성 |  |  |  |
+| X069 | ready | 적재량·경사별 연료 소모 |  |  |  |
+| X070 | ready | 차종 혼합과 시설 적합 배차 |  |  |  |
+| X071 | ready | 혼적 품목 격리와 구획 제약 |  |  |  |
+| X072 | ready | 입력 추정 불확실성과 시드 분산 |  |  |  |
+| X073 | ready | 초기 재고·대기열 상태의 불확실성 |  |  |  |
+| X074 | ready | 레버 상호작용의 전역 민감도 |  |  |  |
+| X075 | ready | 다중 충실도 실험과 순위 보존 |  |  |  |
+| X076 | ready | 레시피 전환 준비시간과 배치 호환 |  |  |  |
+| X077 | ready | 팹 내부 OHT·FOUP 이송 병목 |  |  |  |
+| X078 | ready | 재작업 루프의 부하 증폭 |  |  |  |
+| X079 | ready | 작업자 숙련 자격과 이중 자원 제약 |  |  |  |
+| X080 | ready | 자동 조립 DAE의 구조적 특이성 |  |  |  |
+| X081 | ready | 물리 축소모델의 안정성과 오차 한계 |  |  |  |
+| X082 | ready | 모델 보정 전 일반 매개변수 식별성 |  |  |  |
+| X083 | ready | 비정합 격자 경계의 물리량 매핑 |  |  |  |
+| X084 | ready | 감광막 소프트베이크 용매 구배 |  |  |  |
+| X085 | ready | 정전척 후면 헬륨 열전달 |  |  |  |
+| X086 | ready | 구리 전해도금의 비아 바닥 충전 |  |  |  |
+| X087 | ready | 플라즈마 대전과 게이트 산화막 손상 |  |  |  |
+| X088 | ready | 전지 전극 캘린더링과 공극률 |  |  |  |
+| X089 | ready | 고압 다이캐스팅 기공과 응고 |  |  |  |
+| X090 | ready | 밀링 채터 안정성 창 |  |  |  |
+| X091 | ready | 분말 소결의 치밀화와 수축 |  |  |  |
+| X092 | ready | 외관검사 조명 변화의 도메인 이동 |  |  |  |
+| X093 | ready | 비정규 공정의 능력지수와 불량률 |  |  |  |
+| X094 | ready | 불완전 정비와 설비 가상 연령 |  |  |  |
+| X095 | ready | 센서 드리프트와 재교정 주기 |  |  |  |
+| X096 | ready | 폐열 회수의 온도 등급과 핀치 |  |  |  |
+| X097 | ready | 반도체 공정 불소계 온실가스 장부 |  |  |  |
+| X098 | ready | 냉각탑 농축배수와 보충수 |  |  |  |
+| X099 | ready | 산업 축열의 유효 공급온도와 운전 |  |  |  |
+| X100 | ready | 사실의 유효시간과 기록시간 검색 |  |  |  |
+| X101 | ready | 표·수식 추출의 구조 보존 검증 |  |  |  |
+| X102 | ready | 복잡한 SQL 생성과 결과 의미 검증 |  |  |  |
+| X103 | ready | 근거 부재시 답변 보류 교정 |  |  |  |
+| X104 | ready | 시간 배속·정지와 의사결정 부하 |  |  |  |
+| X105 | ready | 절차 생성 맵의 다양성과 조절성 |  |  |  |
+| X106 | ready | 플레이 중단과 완료자 편향 |  |  |  |
+| X107 | ready | 입력 재배치와 키보드 단독 조작 |  |  |  |
+| X108 | ready | 동시 에이전트 수정의 의미 충돌 |  |  |  |
+| X109 | ready | 변이시험으로 회귀시험 검출력 측정 |  |  |  |
+| X110 | ready | 설계도와 코드 의존성의 구조 이탈 |  |  |  |
+| X111 | ready | 의존성 취약점의 실제 도달 가능성 |  |  |  |
