@@ -203,7 +203,7 @@ Omor Sharif, Nathan Huynh & Jose M. Vidal (2011), “Application of El Farol mod
 
 ### 2.5 지연·노쇼를 고려한 예측-반응형 재예약
 
-2022년 *Mathematics*에 게재된 “Dynamic Appointment Rescheduling of Trucks under Uncertainty of Arrival Time” 연구는 도착시간 불확실성 아래에서 예약을 재조정하는 시뮬레이션 모델을 제시한다. 이 모델은 30분 전 재확인, 시간창별 허용량, 조기·지각 트럭의 재배정 규칙을 다루지만, 저자들은 **예약했으나 아예 도착하지 않는 트럭(no-show)은 모델링하지 않았다**고 한계를 밝힌다. 또한 첫 번째·마지막 시간창의 조기·지각 처리에는 경계 제약이 있다. [논문 원문](https://www.mdpi.com/2227-7390/10/3/451)
+Bowei Xu, Xiaoyan Liu, Junjun Li, Yongsheng Yang, Junfeng Wu, Yi Shen & Ye Zhou (2022), “Dynamic Appointment Rescheduling of Trucks under Uncertainty of Arrival Time”, *Journal of Marine Science and Engineering*, 10(5), 695, DOI: https://doi.org/10.3390/jmse10050695. 이 연구는 도착시간 불확실성 아래에서 예약을 재조정하는 시뮬레이션 모델을 제시한다. 이 모델은 30분 전 재확인, 시간창별 허용량, 조기·지각 트럭의 재배정 규칙을 다루지만, 저자들은 **예약했으나 아예 도착하지 않는 트럭(no-show)은 모델링하지 않았다**고 한계를 밝힌다. 또한 첫 번째·마지막 시간창의 조기·지각 처리에는 경계 제약이 있다. [논문 원문](https://www.mdpi.com/2077-1312/10/5/695)
 
 이는 중요한 실패 경계다. 지각한 차량을 다른 슬롯으로 옮기는 문제와 끝내 나타나지 않는 차량을 처리하는 문제는 다르다. 노쇼를 지각의 극단값으로만 모델링하면 슬롯 용량을 과대·과소 배정할 수 있다. 재예약 규칙은 노쇼, 취소, 워크인, 마지막 시간창, 작업자 교대, 도크 장애를 별도 사건으로 모델링해야 한다.
 
@@ -324,7 +324,7 @@ Chen et al. (2013)은 밴쿠버 예약 시스템의 성공 사례와 LA/LB의 �
 | INFORM 북미 자동차 제조사 | 대기·혼잡이 크게 줄었다는 정성 서술 | 공급업체 사례 | 전후 분·%, 표본, 기간, 기준선, 통제군 not found. |
 | INFORM Coca-Cola HBC Austria | 게이트-투-게이트 시간 45% 단축, 정시 완료율 85% | 공급업체 사례 PDF | 기준선 절대분, 측정기간, 표본, 분산, 독립 검증 not found. 음료 제조·물류 사례이며 자동차 라인 커버리지의 증거가 아님. [사례 PDF](https://www.inform-software.com/fileadmin/user_upload/INFORM_software_brochures/Case_Study_Coca-Cola_HBC.pdf) |
 | LA/LB 예약제 조사 | 회사별 예약 이용률 1~90%, 평균 약 42%; 예약 사용률 평균 약 63%, 범위 6~100% | 현장 설문·운영자료 | 예약 이용과 슬롯 준수 자체가 낮거나 편차가 큼. 예약제가 게이트 대기열을 줄였다는 증거를 찾지 못함. [Giuliano & O’Brien (2007)](https://doi.org/10.1016/j.trd.2007.06.004) |
-| Vancouver 예약 시스템 관련 조사 | 예약 준수율 85~95%로 보고된 자료가 있으나 취소 포함; 실제 예약 이행은 약 50~70%로 보고 | 공개 컨퍼런스 보고서의 2차 인용 | 예약 준수·예약 완료·정시 도착을 같은 지표로 보면 안 됨. [Davies, Container Terminal Reservation Systems](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-Web.pdf) |
+| Vancouver 예약 시스템 관련 조사 | 예약 준수율 85~95%로 보고된 자료가 있으나 취소 포함; 실제 예약 이행은 약 50~70%로 보고 | 공개 컨퍼런스 보고서의 2차 인용 | 예약 준수·예약 완료·정시 도착을 같은 지표로 보면 안 됨. [Davies (2013), Container Terminal Reservation Systems: Design and Performance](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-2013-Davies-Final.pdf) |
 | Port Botany PBLIS | 2011년 32.1분 → 2021년 30.6분, 약 4.7% 개선 | 장기 정부 CBA | 2011~2021 장기 비교. 슬롯 예약량과 TTT의 관계는 통계적으로 유의하지 않음. 도로 혼잡 편익과 터미널 TTT 편익을 분리해야 함. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf) |
 | Huynh (2009) 개별 예약 | 내부 야드 회전시간 약 44% 개선 | 시뮬레이션 | 적절한 간격·특정 터미널 모델. 실제 자동차 공장 실증이 아님. [Huynh (2009)](https://doi.org/10.3141/2100-06) |
 | Huynh & Walton (2005) | 노쇼 5/15/25% 시나리오에 따라 최적 슬롯 상한이 달라짐 | 항만 시뮬레이션·최적화 | 특정 Barbours Cut 자료·구역·용량 조건에 한정. 보편적 예약 상한이 아님. [보고서](https://rosap.ntl.bts.gov/view/dot/29635) |
@@ -344,7 +344,7 @@ Chen et al. (2013)은 밴쿠버 예약 시스템의 성공 사례와 LA/LB의 �
 2. **양쪽 당사자에게 책임이 있음:** Port Botany는 운송회사뿐 아니라 터미널 운영자에게도 서비스 지연·슬롯 취소·미서비스 책임을 부과했다. LA/LB의 단순 예약제와 달리 슬롯을 실제 운영 약속으로 만드는 장치가 있었다. 다만 장기 TTT 개선과 슬롯 예약량 사이의 유의한 관계는 확인되지 않았다. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf)
 3. **화물 준비 완료와 예약을 연결함:** 컨테이너·트레일러가 실제 준비된 뒤 픽업·하역 예약을 할 수 있으면, 준비되지 않은 화물을 위해 트럭이 일찍 오는 문제를 줄일 수 있다. [Ramezani & Carr (2022)](https://www.researchgate.net/publication/362545136_Integrating_Terminal_Gate_Appointment_Systems_at_the_Port_of_Los_Angeles_Report_Prepared_for_USDA-AMS_USDA_Cooperative_Agreement_No_21-TMTSD-CA-0004_August_5_2022)
 4. **시간대별 도착·서비스 분포가 맞음:** 비정상 도착률, 실제 서비스시간 분포, 교대·휴무·문서 예외를 모델에 넣어야 한다. [Chen et al. (2013)](https://doi.org/10.1016/j.ijpe.2013.09.001), [Lam et al. (2007)](https://www.metrans.org/assets/research/AR%2005-01%20Final%20Report.pdf)
-5. **동적 재예약이 노쇼·워크인·마지막 슬롯을 처리함:** 지각만 처리하는 모델은 노쇼와 취소를 제대로 처리하지 못한다. [Xu et al. (2022)](https://www.mdpi.com/2227-7390/10/3/451)
+5. **동적 재예약이 노쇼·워크인·마지막 슬롯을 처리함:** 지각만 처리하는 모델은 노쇼와 취소를 제대로 처리하지 못한다. [Xu et al. (2022)](https://www.mdpi.com/2077-1312/10/5/695)
 6. **성과지표가 시스템 경계를 포함함:** 항만 바깥 대기, 내부 대기, 재취급, 실제 하역, 자재 사용 가능시각까지 함께 측정해야 한다. PBLIS처럼 공공도로 혼잡을 줄인 정책이 터미널 내부 회전시간 개선과는 다른 편익을 낼 수 있다. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf)
 
 Port Botany의 초기 성과와 장기 평가가 다른 이유를 단일 알고리즘의 성능 저하로 단정할 수는 없다. 도입 초기의 기준선, 교통량, 24/7 운영 전환, TMA, 벌칙·서비스 기준, 상업적 인센티브가 함께 바뀌었기 때문이다. 장기 CBA는 단순 전후 비교만으로 인과를 주장하기 어렵다고 명시한다. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf)
@@ -360,7 +360,7 @@ Port Botany의 초기 성과와 장기 평가가 다른 이유를 단일 알고�
 | METRANS AR 05-01, Lam et al. (2007) | 공개 PDF, 관측 방법과 게이트 대기·흐름·회전시간 분포 | 원본 이미지·트럭별 원자료 CSV는 not found. 한 항만·한정된 관측시간. | 도착 간격·서비스시간 분포의 지수분포 가정 반증, P50/P90 기준선. [PDF](https://www.metrans.org/assets/research/AR%2005-01%20Final%20Report.pdf) |
 | METRANS AR 04-06, Giuliano & O’Brien | 공개 PDF, 예약 이용률·운송회사 설문·현장 운영 비교 | 트럭별 원시 이벤트 데이터 not found. 조사·표본 범위 제한. | 예약 이용·준수와 효과가 별개라는 스트레스 시나리오. [PDF](https://www.metrans.org/assets/research/04-06_Giuliano_final_0_0.pdf) |
 | Huynh & Walton (2005), SWUTC 보고서 | 공개 보고서, Barbours Cut 터미널 사례와 시뮬레이션 입력·시나리오 | 원시 개별 트럭 CSV는 not found. 2003년 특정 터미널 조건. | 노쇼 5/15/25% 민감도 시나리오, 슬롯 상한과 크레인 이용률의 상충관계. [보고서](https://rosap.ntl.bts.gov/view/dot/29635) |
-| Davies, *Container Terminal Reservation Systems* | 공개 PDF, 여러 항만의 예약 창·준수·운영자 설문·사례 비교 | 보고서의 원자료·라이선스 조건 not found. 일부 수치는 다른 기관 보고서의 2차 인용. | 슬롯 준수·취소·실제 이행의 구분, 외부 대기시간 측정. [PDF](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-Web.pdf) |
+| Philip Davies (2013), *Container Terminal Reservation Systems: Design and Performance*, 5th International Urban Freight Conference, Long Beach, California | 공개 PDF, 여러 항만의 예약 창·준수·운영자 설문·사례 비교 | 보고서의 원자료·라이선스 조건 not found. 일부 수치는 다른 기관 보고서의 2차 인용. | 슬롯 준수·취소·실제 이행의 구분, 외부 대기시간 측정. [PDF](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-2013-Davies-Final.pdf) |
 | Castalia/TfNSW PBLIS CBA (2022) | 공개 PDF, 2011~2021 성과 시계열·슬롯·TTT·벌칙·정책 구성 | 원시 OPS/CEOS 데이터 다운로드 not found. 보고서 내 장기 집계·평가. | 슬롯 수와 회전시간의 관계가 유의하지 않을 수 있는 장기 holdout 참고. [PDF](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf) |
 | Port of Los Angeles Port Optimizer / Daily Performance | 일별 예약 booked/fulfilled 성과를 터미널별·전체로 공개; Control Tower 등록은 일반 사용자에게 열려 있다고 안내 | 예약 fulfilled는 정시 도착과 동일하지 않음. 상세 트럭 회전시간은 등록이 필요하며, 트럭별 공개 원자료·재사용 라이선스는 not found. | 예약 완료율과 실제 정시 도착을 분리하는 데이터 모델. [Port Optimizer](https://www.portoflosangeles.org/business/supply-chain/port-optimizer) |
 
@@ -492,7 +492,7 @@ d_s=C_{policy,s}-C_{B0,s}
 
 ### 확립된 사실
 
-- 슬롯 예약과 슬롯 준수는 서로 다른 상태이며, 예약 완료·정시 도착·하역 시작·하역 완료를 구분해야 한다. Port Botany와 Vancouver 자료에서 각기 다른 시간창·취소·노쇼 정의가 사용된다. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf), [Davies](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-Web.pdf)
+- 슬롯 예약과 슬롯 준수는 서로 다른 상태이며, 예약 완료·정시 도착·하역 시작·하역 완료를 구분해야 한다. Port Botany와 Vancouver 자료에서 각기 다른 시간창·취소·노쇼 정의가 사용된다. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf), [Davies (2013)](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-2013-Davies-Final.pdf)
 - 예약제 성과는 현장별로 다르다. LA/LB는 게이트 대기 감소 증거를 찾지 못했고, Port Botany는 정책 패키지로 도로 혼잡을 줄였지만 장기 TTT 개선은 4.7%였으며 슬롯 예약량과 TTT 관계는 유의하지 않았다. [Giuliano & O’Brien (2007)](https://doi.org/10.1016/j.trd.2007.06.004), [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf)
 - 도착·서비스 분포, 예외 거래, 작업시간, 운영시간, 장비 용량이 대기열에 영향을 준다. [Lam et al. (2007)](https://www.metrans.org/assets/research/AR%2005-01%20Final%20Report.pdf), [Huynh et al. (2011)](https://doi.org/10.3141/2222-07), [Motono et al. (2016)](https://doi.org/10.1016/j.rtbm.2016.04.001)
 
@@ -519,7 +519,7 @@ d_s=C_{policy,s}-C_{B0,s}
 
 | 권고 | 우리 사례에서 바꿀 점 | 근거 출처 |
 |---|---|---|
-| 예약 준수와 도착시간을 분리 | 예약 슬롯, ETA, 실제 게이트 도착, 도크 하역 시작·완료를 별도 필드로 기록한다. 슬롯 준수율을 하역 성과로 사용하지 않는다. | [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf), [Davies](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-Web.pdf) |
+| 예약 준수와 도착시간을 분리 | 예약 슬롯, ETA, 실제 게이트 도착, 도크 하역 시작·완료를 별도 필드로 기록한다. 슬롯 준수율을 하역 성과로 사용하지 않는다. | [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf), [Davies](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-2013-Davies-Final.pdf) |
 | 트럭·트레일러·도크 결정을 분리 | 트럭 게이트 진입, 야드 트레일러 이동, 도크 하역 시작을 별도 이벤트로 모델링한다. | [INFORM 북미 자동차 사례](https://www.inform-software.com/en/news/syncrosupply/SYNCROSUPPLY-at-automotive-manufacturer-in-North-America) |
 | 라인 커버리지를 검증 가설로 취급 | INFORM의 공개 산식이라고 주장하지 않는다. TAKT에서 부족 임박 시간과 배치 완성 가능성을 별도 변수로 시험한다. | [INFORM 제품 설명](https://www.inform-software.com/en/software/syncrosupply), [Lange et al. (2022)](https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/dfd68ebf-95c2-48b0-8aa4-ef804b7001aa/content) |
 | 슬롯 상한을 고정값으로 만들지 않음 | 노쇼·지각 시나리오와 도크·작업자 이용률을 함께 스윕한다. 너무 낮은 상한이 장비를 놀게 하는지 확인한다. | [Huynh & Walton (2005)](https://rosap.ntl.bts.gov/view/dot/29635) |
