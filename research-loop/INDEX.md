@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 17:20 KST)
+# 연구 대기열 현황 (2026-11-28 18:12 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | G103 | collected | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  | astra.md · webgpt.md |
 | G104 | collected | 보호구를 착용한 NPC의 확인·곤란 표정 식별 |  |  | astra.md · webgpt.md |
 | G105 | collected | 미션 도움말이 실제 가능한 다음 행동을 고르는지 평가 |  |  | astra.md · webgpt.md |
-| H1 | collected | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt.md |
+| H1 | collected | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt-critic.md · webgpt-practice.md · webgpt.md |
 | H2 | collected | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt.md |
 | H3 | collected | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt.md |
 | K101 | collected | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  | astra.md · webgpt.md |
@@ -97,22 +97,36 @@
 | Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt.md |
 | Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt.md |
 | Q108 | collected | 세트 완성 점수를 켰더니 쏠림은 풀리는데 조립 정지 총량이 안 주는 까닭과 다음 처방 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a78d6-979c-83ec-8da9-a2e9554afbfb | webgpt.md |
-| Q109 | ready | 상류 보충에 값을 매기는 재고 보호(커버리지) 점수 |  |  |  |
-| Q110 | ready | 트럭 시간 · 단계별 재고의 쌍대가격(유량 LP)으로 배차 점수 만들기 |  |  |  |
-| Q111 | ready | 공용 차량 물류 시뮬레이션의 교착 · 우선순위 기아 탐지와 예방 |  |  |  |
-| Q112 | ready | 지각 비용이 있는 확률적 차량 대수 결정과 한계 이득이 꺾이는 곳 |  |  |  |
-| Q113 | ready | 유한 지평 시뮬레이션의 끝 효과 — 열린 주문 · 재공 · 기말 재고를 장부에 넣는 법 |  |  |  |
-| Q114 | ready | 빈 차 재배치 — 머무름 · 차고 복귀 · 미리 옮기기 |  |  |  |
-| Q115 | ready | 정책이 사건 순서를 바꿀 때의 공통 난수 맞추기 |  |  |  |
-| Q116 | ready | 부품 보완성이 있는 동적 배차의 근사 동적계획 — 결정 뒤 상태와 가치 함수 |  |  |  |
-| Q117 | ready | 자동차 조달 물류 — 순회 집하 · 직송 · 환적이 각각 이기는 조건 |  |  |  |
-| Q118 | ready | 도크와 트럭 중 무엇이 병목인지 가리는 법과 도크 예약 |  |  |  |
-| Q119 | ready | 운전 시간 규정(EU 561/2006)이 배차 최적화와 실효 용량에 주는 영향 |  |  |  |
-| Q120 | ready | 조립 가능 수량(clear-to-build) · 짝 맞춘 세트 지표와 짝 안 맞는 재고 |  |  |  |
-| Q121 | ready | 생산 · 물류 시뮬레이션에서 옮겨 다니는 병목을 찾는 법 |  |  |  |
-| Q122 | ready | 정책 채택 판정의 보호 지표 — 비열등 한계와 「새 막힘」 규칙 |  |  |  |
-| Q123 | ready | 학습 기반 배차(강화학습)의 실제 근거 — 이기는 기준선과 실패 방식 |  |  |  |
-| Q124 | ready | 물류 시뮬레이션(디지털 트윈) 타당성 확인 — 현장이 받아들이는 오차 |  |  |  |
+| Q109 | collected | 상류 보충에 값을 매기는 재고 보호(커버리지) 점수 |  |  | webgpt.md |
+| Q110 | collected | 트럭 시간 · 단계별 재고의 쌍대가격(유량 LP)으로 배차 점수 만들기 |  |  | webgpt.md |
+| Q111 | collected | 공용 차량 물류 시뮬레이션의 교착 · 우선순위 기아 탐지와 예방 |  |  | webgpt.md |
+| Q112 | collected | 지각 비용이 있는 확률적 차량 대수 결정과 한계 이득이 꺾이는 곳 |  |  | webgpt.md |
+| Q113 | collected | 유한 지평 시뮬레이션의 끝 효과 — 열린 주문 · 재공 · 기말 재고를 장부에 넣는 법 |  |  | webgpt.md |
+| Q114 | collected | 빈 차 재배치 — 머무름 · 차고 복귀 · 미리 옮기기 |  |  | webgpt.md |
+| Q115 | collected | 정책이 사건 순서를 바꿀 때의 공통 난수 맞추기 |  |  | webgpt.md |
+| Q116 | collected | 부품 보완성이 있는 동적 배차의 근사 동적계획 — 결정 뒤 상태와 가치 함수 |  |  | webgpt.md |
+| Q117 | collected | 자동차 조달 물류 — 순회 집하 · 직송 · 환적이 각각 이기는 조건 |  |  | webgpt.md |
+| Q118 | collected | 도크와 트럭 중 무엇이 병목인지 가리는 법과 도크 예약 |  |  | webgpt.md |
+| Q119 | collected | 운전 시간 규정(EU 561/2006)이 배차 최적화와 실효 용량에 주는 영향 |  |  | webgpt.md |
+| Q120 | collected | 조립 가능 수량(clear-to-build) · 짝 맞춘 세트 지표와 짝 안 맞는 재고 |  |  | webgpt.md |
+| Q121 | collected | 생산 · 물류 시뮬레이션에서 옮겨 다니는 병목을 찾는 법 |  |  | webgpt.md |
+| Q122 | collected | 정책 채택 판정의 보호 지표 — 비열등 한계와 「새 막힘」 규칙 |  |  | webgpt.md |
+| Q123 | collected | 학습 기반 배차(강화학습)의 실제 근거 — 이기는 기준선과 실패 방식 |  |  | webgpt.md |
+| Q124 | collected | 물류 시뮬레이션(디지털 트윈) 타당성 확인 — 현장이 받아들이는 오차 |  |  | webgpt.md |
+| Q125 | collected | 순서 납입(JIS) 호출에서 세트 중 한 부품이 늦을 때 — 통째로 잠그나 쪼개나 |  |  | webgpt.md |
+| Q126 | collected | 납입 계획의 확정 구간과 예측 구간 — 운송 용량은 어느 수량으로 잡나 |  |  | webgpt.md |
+| Q127 | collected | 서플라이어 파크 — 라인 옆 버퍼의 하한 · 상한과 2시간마다 다시 짜는 배송 |  |  | webgpt.md |
+| Q128 | collected | 특송(프리미엄 프레이트) 승인 — 언제 쓰고 누가 내고 정지 비용의 몇 배까지인가 |  |  | webgpt.md |
+| Q129 | collected | 야드 · 도크 순서 시스템 — 슬롯 준수와 라인 커버 중 무엇이 먼저인가 |  |  | webgpt.md |
+| Q130 | collected | 컨트롤 타워의 예외 우선순위 — 생산 연속성과 운임이 같이 뜰 때 |  |  | webgpt.md |
+| Q131 | collected | MMOG/LE 의 용량 계획 · 위기 관리 문항과 보고된 효과의 근거 수준 |  |  | webgpt.md |
+| Q132 | collected | 커버 기간(Reichweite)이 가장 짧은 부품 먼저 — 세트 완성과 부딪칠 때 |  |  | webgpt.md |
+| Q133 | collected | 백프레셔 · MaxWeight 스케줄링 — 조립(동기화) 제약과 공용 차량이 있는 망에서 |  |  | webgpt.md |
+| Q134 | collected | 끌어당기기 통제(CONWIP · POLCA · 간반) — 운송 용량이 모자란 다단계 공급에서 |  |  | webgpt.md |
+| Q135 | collected | 확률적 재고 경로 문제 — 보완 품목과 차량 대수 한도 |  |  | webgpt.md |
+| Q136 | collected | 보완성이 있는 온라인 자원 배분 — 원쌍대 알고리즘과 공정성 |  |  | webgpt.md |
+| Q137 | collected | 매트릭스 · 유연 생산의 부품 공급 동기화(2019 – 2026) |  |  | webgpt.md |
+| Q138 | collected | 우선순위 스케줄링의 기아 방지 — 에이징 · 최대 대기 보장 |  |  | webgpt.md |
 | S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt.md |
 | S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt.md |
@@ -143,3 +157,66 @@
 | T107 | collected | 도장 색차의 기준 시편과 허용 오차 |  |  | astra.md · webgpt.md |
 | T108 | collected | 정비 주문이 줄어도 생산량이 감소하는 원인 |  |  | astra.md · webgpt.md |
 | T109 | collected | 배치 간 피드백의 지연과 과보정 |  |  | astra.md · webgpt.md |
+| X001 | ready | 다단계 코플로 배차 |  |  |  |
+| X002 | ready | 초그래프 매칭의 안정성 한계 |  |  |  |
+| X003 | ready | 예약 보장형 백필 배차 |  |  |  |
+| X004 | ready | 트럭 가용시간의 파편화 비용 |  |  |  |
+| X005 | ready | 배차 일괄 매칭 간격 |  |  |  |
+| X006 | ready | 재사용 자원의 온라인 매칭 한계 |  |  |  |
+| X007 | ready | 공용·전용·혼합 차량군 |  |  |  |
+| X008 | ready | 자가차량과 긴급 외부차량 혼합 |  |  |  |
+| X009 | ready | 응급 대응용 마지막 차량 보호 |  |  |  |
+| X010 | ready | 공통 운송 충격과 양방향 파급 |  |  |  |
+| X011 | ready | 생산 소로트와 이송 배치 분리 |  |  |  |
+| X012 | ready | 운송 부하를 반영한 작지 투입 제어 |  |  |  |
+| X013 | ready | 공유 부품 재고의 분리 역설 |  |  |  |
+| X014 | ready | 배차 계획 변경 비용과 동결 구간 |  |  |  |
+| X015 | ready | 의사결정 손실 중심 예측 교정 |  |  |  |
+| X016 | ready | 상관된 운행시간과 키트 도착 확률 |  |  |  |
+| X017 | ready | 운행 중 경로 전환의 손익 |  |  |  |
+| X018 | ready | 최악 지연 보장과 서비스 곡선 |  |  |  |
+| X019 | ready | 객체 중심 물류 사건 계측 |  |  |  |
+| X020 | ready | 동시 부족의 인과 기여 배분 |  |  |  |
+| X021 | ready | 과부하에서의 수락 약속과 납기 여유 |  |  |  |
+| X022 | ready | 동일 틱 사건 순서의 편향 |  |  |  |
+| X023 | ready | 부족 작지 건너뛰기와 재삽입 |  |  |  |
+| X024 | ready | 동시 배차의 군집 쏠림 억제 |  |  |  |
+| X025 | ready | 광역 운송시간의 상관과 꼬리 위험 |  |  |  |
+| X026 | ready | 도로 폐쇄와 복구의 정보 지연 |  |  |  |
+| X027 | ready | 장부 재고와 실물 재고의 불일치 |  |  |  |
+| X028 | ready | 긴급 외주운송의 계약과 가용성 |  |  |  |
+| X029 | ready | 혼적의 하차 접근성과 적층 강도 |  |  |  |
+| X030 | ready | 도크 안전 인터록과 조기 출발 방지 |  |  |  |
+| X031 | ready | 전기트럭 충전 대기와 잔량 제약 |  |  |  |
+| X032 | ready | 희귀 연쇄 정지의 확률 추정 |  |  |  |
+| X033 | ready | 다수 정책 비교의 승자 편향 |  |  |  |
+| X034 | ready | 재진입 팹의 공정 대기시간 제한 |  |  |  |
+| X035 | ready | 교대근무 피로와 작업 오류 |  |  |  |
+| X036 | ready | 알람 폭주와 작업자의 처리 한계 |  |  |  |
+| X037 | ready | 연성 해석의 에너지 누설 검출 |  |  |  |
+| X038 | ready | 단위는 맞지만 물리량이 틀린 연결 |  |  |  |
+| X039 | ready | 수치 해의 격자·시간 수렴 검증 |  |  |  |
+| X040 | ready | 물성치 외삽과 상변화 경계 |  |  |  |
+| X041 | ready | 세정 후 자연산화와 공정 지연 |  |  |  |
+| X042 | ready | 플라즈마 챔버 시즈닝과 첫 장 효과 |  |  |  |
+| X043 | ready | 웨이퍼·패키지 열변형 이력 |  |  |  |
+| X044 | ready | 최종검사 합격품의 잠재 수명 불량 |  |  |  |
+| X045 | ready | 금속 적층 제조의 잔류응력과 변형 |  |  |  |
+| X046 | ready | 식품 열처리 냉점과 누적 치사율 |  |  |  |
+| X047 | ready | 전지 초기 활성화와 후속 수명 |  |  |  |
+| X048 | ready | 측정 불확도와 합격 가드밴드 |  |  |  |
+| X049 | ready | 측정기·작업자 간 반복재현성 |  |  |  |
+| X050 | ready | 예방정비로 절단된 고장 데이터의 평가 |  |  |  |
+| X051 | ready | 자기상관이 있는 공정의 관리도 |  |  |  |
+| X052 | ready | 재이용수 오염 축적과 막 성능 |  |  |  |
+| X053 | ready | 전력 피크요금과 생산 스케줄 |  |  |  |
+| X054 | ready | 시간별 전력 탄소계수의 선택 |  |  |  |
+| X055 | ready | 온톨로지 제약 위반의 적재 전 차단 |  |  |  |
+| X056 | ready | 온톨로지 정렬의 논리 충돌과 버전 |  |  |  |
+| X057 | ready | 검색 자료의 비신뢰 지시 격리 |  |  |  |
+| X058 | ready | 게임 숙련의 실제 작업 전이 |  |  |  |
+| X059 | ready | 색상에 의존하지 않는 상태판 |  |  |  |
+| X060 | ready | 자동 권고에 대한 플레이어 과신 |  |  |  |
+| X061 | ready | 불안정한 회귀시험과 재실행 판정 |  |  |  |
+| X062 | ready | 독립 재빌드와 산출물 출처 검증 |  |  |  |
+| X063 | ready | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  |  |
