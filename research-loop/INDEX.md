@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 16:46 KST)
+# 연구 대기열 현황 (2026-11-28 17:20 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -97,6 +97,22 @@
 | Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt.md |
 | Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt.md |
 | Q108 | collected | 세트 완성 점수를 켰더니 쏠림은 풀리는데 조립 정지 총량이 안 주는 까닭과 다음 처방 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a78d6-979c-83ec-8da9-a2e9554afbfb | webgpt.md |
+| Q109 | ready | 상류 보충에 값을 매기는 재고 보호(커버리지) 점수 |  |  |  |
+| Q110 | ready | 트럭 시간 · 단계별 재고의 쌍대가격(유량 LP)으로 배차 점수 만들기 |  |  |  |
+| Q111 | ready | 공용 차량 물류 시뮬레이션의 교착 · 우선순위 기아 탐지와 예방 |  |  |  |
+| Q112 | ready | 지각 비용이 있는 확률적 차량 대수 결정과 한계 이득이 꺾이는 곳 |  |  |  |
+| Q113 | ready | 유한 지평 시뮬레이션의 끝 효과 — 열린 주문 · 재공 · 기말 재고를 장부에 넣는 법 |  |  |  |
+| Q114 | ready | 빈 차 재배치 — 머무름 · 차고 복귀 · 미리 옮기기 |  |  |  |
+| Q115 | ready | 정책이 사건 순서를 바꿀 때의 공통 난수 맞추기 |  |  |  |
+| Q116 | ready | 부품 보완성이 있는 동적 배차의 근사 동적계획 — 결정 뒤 상태와 가치 함수 |  |  |  |
+| Q117 | ready | 자동차 조달 물류 — 순회 집하 · 직송 · 환적이 각각 이기는 조건 |  |  |  |
+| Q118 | ready | 도크와 트럭 중 무엇이 병목인지 가리는 법과 도크 예약 |  |  |  |
+| Q119 | ready | 운전 시간 규정(EU 561/2006)이 배차 최적화와 실효 용량에 주는 영향 |  |  |  |
+| Q120 | ready | 조립 가능 수량(clear-to-build) · 짝 맞춘 세트 지표와 짝 안 맞는 재고 |  |  |  |
+| Q121 | ready | 생산 · 물류 시뮬레이션에서 옮겨 다니는 병목을 찾는 법 |  |  |  |
+| Q122 | ready | 정책 채택 판정의 보호 지표 — 비열등 한계와 「새 막힘」 규칙 |  |  |  |
+| Q123 | ready | 학습 기반 배차(강화학습)의 실제 근거 — 이기는 기준선과 실패 방식 |  |  |  |
+| Q124 | ready | 물류 시뮬레이션(디지털 트윈) 타당성 확인 — 현장이 받아들이는 오차 |  |  |  |
 | S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt.md |
 | S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt.md |

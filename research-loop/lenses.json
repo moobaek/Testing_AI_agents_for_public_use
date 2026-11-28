@@ -1,0 +1,22 @@
+[
+ {
+  "key": "critic",
+  "ko": "반대 증거 · 실패 사례",
+  "en": "the skeptic's side - where the standard methods fail, negative and null results, replication failures, known misuse, hidden assumptions, and the conditions under which the opposite conclusion holds."
+ },
+ {
+  "key": "practice",
+  "ko": "현장 실무 · 표준 · 벤더",
+  "en": "what practitioners actually do - industry standards and guidelines (ISO, IEC, SEMI, VDA, VDI, ASTM, SAE and similar), vendor documentation, industry reports and case studies, the numbers used in practice, and the gap between practice and academic methods."
+ },
+ {
+  "key": "data",
+  "ko": "공개 데이터 · 벤치마크 · 오픈소스",
+  "en": "reusable evidence - public datasets, benchmark instances, open-source code and tools, reproducibility packages and competitions; for each one how to obtain it, licence, size, what it can and cannot validate, and known defects."
+ },
+ {
+  "key": "adjacent",
+  "ko": "이웃 분야 · 최근 동향",
+  "en": "how adjacent fields and other industries solve the analogous problem (operations research, control, statistics, machine learning, economics, other sectors), the advances of 2021-2026, and which ideas transfer to our case and which do not."
+ }
+]
