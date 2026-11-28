@@ -246,8 +246,8 @@ $c_w,d_w$는 종료/납기 틱, $q_w$ 주문량, $r^{late}$ 단가[비용/(제�
 
 세 seed URL을 다시 확인했다. 일반 조사에 있는 증명을 반복하지 않고 실제 적용 경계만 남긴다.
 
-| 논문, 저자·연도·venue | 검증한 핵심 | 실무 경계 |
-|---|---|---|
+| 논문, 저자·연도·venue | 검증한 핵심 | 실무 경계 | 원문 URL |
+|---|---|---|---|
 | Youssef Rahme, Pascal Moyal (2021), Advances in Applied Probability 53(4), 951–980, A stochastic matching model on hypergraphs | 구조와 확률적 안정성 | 단일 조립 BOM은 복수 호환 매칭망이 아니다 | https://www.cambridge.org/core/journals/advances-in-applied-probability/article/abs/stochastic-matching-model-on-hypergraphs/4224343660486E48DE9489C729134439 ; https://arxiv.org/abs/1907.12711 |
 | Mohammadreza Nazari, Alexander L. Stolyar (2019), Queueing Systems 91, 143–170, Reward maximization in general dynamic matching systems | 부호 있는 가상 큐의 장기 보상과 물리 큐 제어 | 예약 가능성의 모델이지 실물 음수 재고나 확정되지 않은 생산 허용 아님 | https://ideas.repec.org/a/spr/queues/v91y2019i1d10.1007_s11134-018-9593-y.html ; https://doi.org/10.1007/s11134-018-9593-y |
 | Fabien Mathieu (2026), arXiv 2607.18935v2, Online Stochastic Matchings: Stability on Hypergraphs | 독립 Poisson 외생 도착 및 논문 정책 조건하 $\lambda\in\operatorname{int}\operatorname{cone}(A)$ iff 안정화 가능; VQML | 생산·운송 제어 및 유한 능력, 수요, 납기 조건은 별도 모형. 동료심사 완료 및 최신 v3 전문 직접 확인은 not found | https://arxiv.org/abs/2607.18935 ; https://arxiv.org/pdf/2607.18935 |
