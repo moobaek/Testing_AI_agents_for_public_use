@@ -483,7 +483,7 @@ P(p(z)\le\alpha)\le\alpha
 
 Sun과 Yu(2024)의 CopulaCPTS는 다변량·다단계 시계열 예측에서 copula 기반 conformal 접근을 제안했다. ICLR 2024: https://openreview.net/forum?id=K5X4u2ckzq
 
-Diallo et al. (2025)은 Tennessee Eastman 공정에서 PCA와 autoencoder 기반 고장 감지의 false alarm을 conformal prediction과 고전적 threshold 방식으로 비교했다. calibration 데이터가 작으면 marginal conformal과 고전적 threshold가 목표 false-alarm 수준을 넘을 수 있었고, conditional conformal 방식은 목표 false-alarm을 더 잘 지키는 대신 일부 검출률을 희생했다. IEEE Access 13: https://doi.org/10.1016/j.jprocont.2025.103495
+Diallo et al. (2025)은 Tennessee Eastman 공정에서 PCA와 autoencoder 기반 고장 감지의 false alarm을 conformal prediction과 고전적 threshold 방식으로 비교했다. calibration 데이터가 작으면 marginal conformal과 고전적 threshold가 목표 false-alarm 수준을 넘을 수 있었고, conditional conformal 방식은 목표 false-alarm을 더 잘 지키는 대신 일부 검출률을 희생했다. Journal of Process Control 152: https://doi.org/10.1016/j.jprocont.2025.103495
 
 따라서 AMS에서 conformal을 쓴다고 자동으로 false alarm이 해결되는 것은 아니다. 운전 상태별 calibration, 시간 블록 단위의 calibration, 충분한 calibration 표본 수, 새 상태로 전환할 때의 재보정이 필요하다.
 
@@ -889,9 +889,9 @@ S_C=1-\frac{C_{\mathrm{info}}}{C_{\mathrm{fixed}}}
 7. Manis, G., Platakis, D., & Sassi, R. (2024). “Sample Entropy Computation on Signals with Missing Values.” Entropy 26(8), 704. https://doi.org/10.3390/e26080704
 8. Purkayastha, S., & Song, P. X.-K. (2024). “fastMI: A Fast and Consistent Copula-Based Nonparametric Estimator of Mutual Information.” Journal of Multivariate Analysis 201, 105270. https://doi.org/10.1016/j.jmva.2023.105270
 9. Ince, R. A. A., et al. (2017). “A Statistical Framework for Neuroimaging Data Analysis Based on Mutual Information Estimators with Bias Correction.” PLOS Computational Biology 13(4), e1005668. https://doi.org/10.1371/journal.pcbi.1005668
-10. Gutiérrez-Rojas, D., et al. (2022). “Event-Driven Data Acquisition for Fault Detection in Nonlinear Industrial Process Monitoring.” IEEE Access 10, 80918–80931. https://doi.org/10.1109/ACCESS.2022.3194861
+10. Gutiérrez-Rojas, D., et al. (2022). “Improving Fault Detection in Industrial Processes by Event-Driven Data Acquisition.” IEEE Access 10, 80918–80931. https://doi.org/10.1109/ACCESS.2022.3194861
 11. Zhao, C., et al. (2022). “Perspectives on Nonstationary Process Monitoring in the Era of Industrial Artificial Intelligence.” Journal of Process Control 116, 255–267. https://doi.org/10.1016/j.jprocont.2022.06.011
-12. Li, et al. (2022). “Scheduling of Sensor Transmissions Based on Value of Information for Summary Statistics.” IEEE Networking Letters. https://doi.org/10.1109/LNET.2022.3172591
+12. Chiariotti, F., et al. (2022). “Scheduling of Sensor Transmissions Based on Value of Information for Summary Statistics.” IEEE Networking Letters. https://doi.org/10.1109/LNET.2022.3172591
 13. Maatouk, A., Assaad, M., & Ephremides, A. (2023). “The Age of Incorrect Information: An Enabler of Semantics-Empowered Communication.” IEEE Transactions on Wireless Communications 22(4), 2621–2635. https://doi.org/10.1109/TWC.2022.3213227
 14. Stamatakis, et al. (2024). “Semantics-Aware Active Fault Detection in Status Updating Systems.” IEEE Open Journal of the Communications Society. https://doi.org/10.1109/OJCOMS.2024.3363731
 15. Xu, C., & Xie, Y. (2023). “Conformal Prediction for Time Series.” Proceedings of ICML 2023. https://proceedings.mlr.press/v202/xu23r.html
@@ -921,9 +921,9 @@ S_C=1-\frac{C_{\mathrm{info}}}{C_{\mathrm{fixed}}}
 |---|---|
 | 샘플링 간격과 AMI 임베딩 지연을 분리하고, Nyquist·anti-alias·고장 지속시간을 먼저 만족시킨다 | Shannon(1949): https://doi.org/10.1109/JRPROC.1949.232969 ; Fraser & Swinney(1986): https://doi.org/10.1103/PhysRevA.33.1134 |
 | MSE는 여러 시간 척도의 특징으로 쓰고, 짧은 윈도·결측·scale bias를 보정한다 | Lu et al.(2021): https://doi.org/10.3390/e23060659 ; Manis et al.(2024): https://doi.org/10.3390/e26080704 |
-| 정보량만으로 샘플링·엔진 실행을 결정하지 말고, fault/decision loss와 연결한다 | Li et al.(2022): https://doi.org/10.1109/LNET.2022.3172591 ; Li & Parlikad(2026): https://doi.org/10.1109/TSMC.2026.3745855 |
+| 정보량만으로 샘플링·엔진 실행을 결정하지 말고, fault/decision loss와 연결한다 | Chiariotti et al.(2022): https://doi.org/10.1109/LNET.2022.3172591 ; Li & Parlikad(2026): https://doi.org/10.1109/TSMC.2026.3745855 |
 | 이벤트 기반 샘플링을 쓰더라도 stuck sensor와 짧은 이벤트를 위한 heartbeat·fast path를 유지한다 | Gutiérrez-Rojas et al.(2022): https://doi.org/10.1109/ACCESS.2022.3194861 ; Webert et al.(2026): https://doi.org/10.1007/s10845-026-02983-4 |
-| inside ratio는 독립 calibration과 시간 의존성 보정 없이 재학습 임계값으로 사용하지 않는다 | Lukats et al.(2025): https://doi.org/10.1007/s41060-024-00620-y ; Shin et al.(2023): https://doi.org/10.51387/23-NEJSDS51 |
+| inside ratio는 독립 calibration과 시간 의존성 보정 없이 재학습 임계값으로 사용하지 않는다 | Lukats et al.(2025): https://doi.org/10.1007/s41060-024-00620-y ; Shin et al.(2024): https://doi.org/10.51387/23-NEJSDS51 |
 | PSI·ADWIN·Page-Hinkley는 상태별 잔차·오류율에 적용하고, 여러 detector의 false alarm을 함께 보정한다 | Yurdakul & Naranjo(2021): https://doi.org/10.21314/JRMV.2020.227 ; Bifet & Gavaldà(2007): https://doi.org/10.1137/1.9781611972771.42 ; Page(1954): https://doi.org/10.1093/biomet/41.1-2.100 |
 | 정상 운전 모드 전환과 실제 concept drift를 분리하고, 반도체 공정의 단기·장기 drift를 별도로 감시한다 | Zhao et al.(2022): https://doi.org/10.1016/j.jprocont.2022.06.011 ; Lin et al.(2025): https://doi.org/10.3390/app15126500 |
 | expensive what-if는 실행 가능 레버와 이벤트 deadline을 먼저 확인한 뒤 EVSI/비용으로 선택한다 | Stamatakis et al.(2024): https://doi.org/10.1109/OJCOMS.2024.3363731 ; Gräfe & Trimpe(2025): https://doi.org/10.23919/ECC65951.2025.11187035 |
