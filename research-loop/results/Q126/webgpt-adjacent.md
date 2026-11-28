@@ -743,7 +743,7 @@ Dataset DOI: https://doi.org/10.21949/fhgm-g335
 **[S26] Eurostat. European Road Freight Transport Survey microdata and road freight statistics.** Microdata는 scientific-use files; aggregate data reuse policy는 출처 표시와 예외조건 확인.  
 URL: https://ec.europa.eu/eurostat/web/microdata/collections-research/european-road-freight-transport-survey  
 URL: https://ec.europa.eu/eurostat/web/transport/information-data/road-transport  
-URL: https://ec.europa.eu/eurostat/help/copyright-notice
+URL: https://ec.europa.eu/eurostat/about/policies/copyright
 
 **[S30] van der Haar et al. integrated forecasting/inventory-control implementation.**  
 URL: https://github.com/JFvdH/SL-for-Int-FC-and-IC  
