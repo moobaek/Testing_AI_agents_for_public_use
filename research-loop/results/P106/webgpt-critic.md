@@ -1028,7 +1028,7 @@ M_{wall}
 
 | 관문 | 통과 조건 | 실패 시 판정 |
 |---|---|---|
-| 공기 RTD | 빈 루프의 step 또는 tracer 시험에서 측정된 복귀 응답을 예측 | 단일 혼합체적 또는 plug-flow 지연의 적용 범위 축소 |
+| 공기 RTD | 빈 루프의 step 또는 tracer 시험에서 측정된 복귀 응답을 예측 | 단일 혼합체적 또는 plug-flow 지연의 적용 범위 축소. Fathieh et al. (2016)의 1차 응답 모델은 특정 실리카겔 휠 조건에서만 근거가 있음: https://doi.org/10.1016/j.ijheatmasstransfer.2016.07.046 |
 | 제품 수분 동역학 | 제품 질량과 입·출구 수분수지가 holdout step/ramp에서 닫힘 | 제품 수분 모델의 계수·구조 미검증 |
 | 독립 holdout | 학습에 사용하지 않은 ramp·하강 step·초기 수분 조건에서 phase lag와 mass balance가 불확실성 범위 내 | 시간변화 습도 전파의 일반화 주장 철회 |
 
@@ -1108,8 +1108,6 @@ PDF: https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e
 
 **[S10b]** Fathieh, Farhad; Rafati Nasr, M.; Sadeh, S.; Besant, R.W.; Evitts, R.W.; Müller, J.; Simonson, C.J., 2016. “Determination of air-to-air energy wheels latent effectiveness using humidity step test data.” *International Journal of Heat and Mass Transfer*, 103, 501–515.  
 https://doi.org/10.1016/j.ijheatmasstransfer.2016.07.046
-https://harvest.usask.ca/handle/10388/7381  
-PDF: https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e-2f58129bbd39/content
 
 **[S11]** Krishnan, Easwaran Nampoothiry, 2021. *Small-scale testing of fixed-bed regenerators*. PhD thesis, University of Saskatchewan.  
 https://harvest.usask.ca/items/ba5025f1-db8c-4420-bc40-4cc0f35996ea
