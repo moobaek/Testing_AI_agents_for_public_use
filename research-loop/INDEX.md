@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 12:56 KST)
+# 연구 대기열 현황 (2026-11-28 13:46 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -40,10 +40,10 @@
 | K103 | collected | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  | astra.md |
 | K104 | collected | 문장별 인용이 실제 주장을 뒷받침하는지 평가 |  |  | astra.md |
 | K105 | collected | 옛 용어의 단방향 검색 확장이 정밀도에 미치는 영향 |  |  | astra.md |
-| L101 | collected | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  |  | astra.md |
-| L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  |  | astra.md |
-| L103 | collected | 고박에 필요한 마찰·가속도 가정 |  |  | astra.md |
-| L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  |  | astra.md |
+| L101 | collected | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5625-72b8-83ee-86ac-939c57cfa18c | astra.md · webgpt.md |
+| L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5697-bb6c-83ec-9d18-8d4efd5a37f8 | astra.md · webgpt.md |
+| L103 | collected | 고박에 필요한 마찰·가속도 가정 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56b5-3bcc-83ec-aca0-82329e132174 | astra.md · webgpt.md |
+| L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56e6-fe2c-83ec-bedb-f3dc4bf75359 | astra.md · webgpt.md |
 | M101 | collected | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  | astra.md |
 | M102 | collected | 최종 조립의 체결 작업량과 재작업 |  |  | astra.md |
 | M103 | collected | 구동계 탑재의 정렬 오차와 조립 시간 |  |  | astra.md |
@@ -89,14 +89,14 @@
 | Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt.md |
 | Q03 | collected | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
 | Q04 | collected | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
-| Q101 | collected | 수요 사전 통보와 예측 오차의 분리 |  |  | astra.md |
-| Q102 | collected | 주문 배치가 상류 변동을 키우는 조건 |  |  | astra.md |
-| Q103 | collected | 이중 공급처의 리드타임과 주문 분할 |  |  | astra.md |
-| Q104 | collected | 순회 검토와 연속 검토의 재고 기준 |  |  | astra.md |
-| Q105 | collected | 공용기 회수 실패와 순환 재고 |  |  | astra.md |
-| Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  |  | astra.md |
-| Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  |  | astra.md |
-| S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  |  | astra.md |
+| Q101 | collected | 수요 사전 통보와 예측 오차의 분리 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a554d-1d40-83ee-a2a4-a320a5fa7229 | astra.md · webgpt.md |
+| Q102 | collected | 주문 배치가 상류 변동을 키우는 조건 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55b0-bb78-83ee-8fe0-1b766a547fef | astra.md · webgpt.md |
+| Q103 | collected | 이중 공급처의 리드타임과 주문 분할 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55be-23c4-83ee-91ee-710f80217aaf | astra.md · webgpt.md |
+| Q104 | collected | 순회 검토와 연속 검토의 재고 기준 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55f2-84b0-83ee-abb8-3d9aa3a5b4f9 | astra.md · webgpt.md |
+| Q105 | collected | 공용기 회수 실패와 순환 재고 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55ff-a9c0-83e8-8504-961ef079c59c | astra.md · webgpt.md |
+| Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt.md |
+| Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt.md |
+| S101 | submitted | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md |
 | S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  |  | astra.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md |
 | S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md |
