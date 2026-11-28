@@ -323,12 +323,12 @@ Chen et al. (2013)은 밴쿠버 예약 시스템의 성공 사례와 LA/LB의 �
 |---|---:|---|---|
 | INFORM 북미 자동차 제조사 | 대기·혼잡이 크게 줄었다는 정성 서술 | 공급업체 사례 | 전후 분·%, 표본, 기간, 기준선, 통제군 not found. |
 | INFORM Coca-Cola HBC Austria | 게이트-투-게이트 시간 45% 단축, 정시 완료율 85% | 공급업체 사례 PDF | 기준선 절대분, 측정기간, 표본, 분산, 독립 검증 not found. 음료 제조·물류 사례이며 자동차 라인 커버리지의 증거가 아님. [사례 PDF](https://www.inform-software.com/fileadmin/user_upload/INFORM_software_brochures/Case_Study_Coca-Cola_HBC.pdf) |
-| LA/LB 예약제 조사 | 회사별 예약 이용률 1~90%, 평균 약 42%; 예약 사용률 평균 약 63%, 범위 6~100% | 현장 설문·운영자료 | 예약 이용과 슬롯 준수 자체가 낮거나 편차가 큼. 예약제가 게이트 대기열을 줄였다는 증거를 찾지 못함. [Giuliano & O’Brien (2007)](https://doi.org/10.1016/j.trd.2007.06.004) |
+| LA/LB 예약제 조사 | 회사별 예약 이용률 1~90%, 평균 약 42%; 예약 이행률(예약을 실제 이용한 비율) 평균 약 63%, 범위 6~100% | 현장 설문·운영자료 | 예약 이용과 슬롯 준수 자체가 낮거나 편차가 큼. 예약제가 게이트 대기열을 줄였다는 증거를 찾지 못함. [Giuliano & O’Brien (2007)](https://doi.org/10.1016/j.trd.2007.06.004) |
 | Vancouver 예약 시스템 관련 조사 | 예약 준수율 85~95%로 보고된 자료가 있으나 취소 포함; 실제 예약 이행은 약 50~70%로 보고 | 공개 컨퍼런스 보고서의 2차 인용 | 예약 준수·예약 완료·정시 도착을 같은 지표로 보면 안 됨. [Davies (2013), Container Terminal Reservation Systems: Design and Performance](https://dtci.ca/wp-content/uploads/2011/10/Container-Reservation-Systems-2013-Davies-Final.pdf) |
 | Port Botany PBLIS | 2011년 32.1분 → 2021년 30.6분, 약 4.7% 개선 | 장기 정부 CBA | 2011~2021 장기 비교. 슬롯 예약량과 TTT의 관계는 통계적으로 유의하지 않음. 도로 혼잡 편익과 터미널 TTT 편익을 분리해야 함. [Castalia/TfNSW (2022)](https://www.transport.nsw.gov.au/system/files/media/documents/2023/Castalia_PBLIS_Cost_Benefit_Analysis_2022.pdf) |
 | Huynh (2009) 개별 예약 | 내부 야드 회전시간 약 44% 개선 | 시뮬레이션 | 적절한 간격·특정 터미널 모델. 실제 자동차 공장 실증이 아님. [Huynh (2009)](https://doi.org/10.3141/2100-06) |
 | Huynh & Walton (2005) | 노쇼 5/15/25% 시나리오에 따라 최적 슬롯 상한이 달라짐 | 항만 시뮬레이션·최적화 | 특정 Barbours Cut 자료·구역·용량 조건에 한정. 보편적 예약 상한이 아님. [보고서](https://rosap.ntl.bts.gov/view/dot/29635) |
-| Namboothiri & Erera (2008) | 접근 용량 30% 증가 시 차량 생산성 10~24% 개선; 나쁜 슬롯 선택은 처리 고객 수를 최대 4% 줄일 수 있음 | 정수계획 기반 수치 실험 | 용량·운송회사 경로계획의 수치 실험이지 현장 개입 효과가 아님. [TRID 서지·초록](https://trid.trb.org/View/849023) |
+| S. Namboothiri & A. L. Erera (2008), “Planning local container drayage operations given a port access appointment system”, *Transportation Research Part E: Logistics and Transportation Review*, 44(2), 185–202 | 접근 용량 30% 증가 시 차량 생산성 10~24% 개선; 나쁜 슬롯 선택은 처리 고객 수를 최대 4% 줄일 수 있음 | 정수계획 기반 수치 실험 | 용량·운송회사 경로계획의 수치 실험이지 현장 개입 효과가 아님. [TRID 서지·초록](https://trid.trb.org/View/849023) |
 | Port of LA 우선 스택 | 높은 우선순위 컨테이너의 대기는 제거될 수 있으나 낮은 우선순위 컨테이너 대기는 증가 | 정부 보고서의 운영 사례 | 총대기·총비용의 개선 수치는 not found. 우선순위는 대기 분배를 바꿀 수 있음. [Ramezani & Carr (2022)](https://www.researchgate.net/publication/362545136_Integrating_Terminal_Gate_Appointment_Systems_at_the_Port_of_Los_Angeles_Report_Prepared_for_USDA-AMS_USDA_Cooperative_Agreement_No_21-TMTSD-CA-0004_August_5_2022) |
 | Nagoya 항만 서류 예외 | IDT 약 12.7%; 처리시간 204.5초 대 165.4초 | 현장 연구 | 문서 예외가 서비스시간을 늘리는 사례. 예약·라인 긴급도만으로 설명할 수 없음. [Motono et al. (2016)](https://doi.org/10.1016/j.rtbm.2016.04.001) |
 
