@@ -11,19 +11,19 @@
 
 ## 0. 요약 결론
 
-이 문서는 같은 Q131의 일반 조사본인 \`research-loop/results/Q131/webgpt.md\`를 GitHub 플러그인으로 읽은 뒤 작성했다. 그 문서의 학술·일반 조사 내용을 반복하지 않고, 이번에는 자동차 OEM·Tier-1 공급업체의 실제 공급업체 지침, 산업 표준·감사 기준, ERP/TMS 벤더 문서, 기업 사례와 공개 벤치마크를 중심으로 보완한다. [S01–S04]
+같은 Q131의 일반 조사본인 research-loop/results/Q131/webgpt.md를 GitHub 플러그인으로 읽었다. 그 문서의 일반 조사·학술 개요를 반복하지 않고, 이번에는 자동차 OEM·Tier-1 공급업체의 실제 공급업체 지침, 산업 표준·감사 기준, ERP/TMS 벤더 문서, 기업 사례와 공개 벤치마크를 중심으로 보완한다. [S01–S04]
 
 핵심 결론은 다음과 같다.
 
 1. **MMOG/LE는 배차 최적화 알고리즘이나 재고정책 공식이 아니다.** 수요예측과 출하계획을 생산·물류·창고·용기·공급업체 능력과 지속적으로 대조하고, 한계 초과 시 고객에게 통보하며, 위기 발생 시 책임·연락·복구·재발방지 체계를 실제로 작동시키는지를 평가하는 운영관리 지침이다. V6의 생산능력 기준 3.2.2.1과 3.2.2.2는 F3 중요 기준이다. [S03]
 
-2. **위기관리의 요구는 ‘계획서 보유’에서 끝나지 않는다.** MMOG/LE V6는 위기관리 책임·자원, 고객 통보, 공급망 통보, 안정적 조건에서의 정상복귀, 사후 교훈을 요구한다. IATF 16949의 6.1.2.3 해석도 공급중단 유형, 고객 통보, 주기적 시험, 최소 연 1회 다기능팀 검토, 직원 교육을 구체화한다. [S03, S10, S11]
+2. **위기관리의 요구는 ‘계획서 보유’에서 끝나지 않는다.** MMOG/LE V6는 위기관리 책임·자원, 고객 통보, 공급망 통보, 안정적 조건에서의 정상복귀, 사후 교훈을 요구한다. IATF 16949의 6.1.2.3 해석도 공급중단 유형, 고객 통보, 주기적 시험, 최소 연 1회 다기능팀 검토, 직원 교육을 구체화한다. [S03, S08]
 
-3. **현장 숫자는 존재하지만 표준 공통값은 아니다.** 공개된 공급업체 지침 사례에서 연간 예측의 120% 생산능력 확인, LCR 대비 MCR 120%, 완제품 5일분(DOH), 원자재 1주분, 26주 공급약속, 48시간 이내 용량 초과 회신 등이 보인다. 이는 특정 고객·공급업체 계약의 값이지 자동차 업계 전체에 적용되는 의무 수치가 아니다. [S16–S19]
+3. **현장 숫자는 존재하지만 표준 공통값은 아니다.** 공개된 공급업체 지침 사례에서 연간 예측의 120% 생산능력 확인, 완제품 5일분(DOH), 원자재 1주분, 26주 공급약속, 48 working hours 이내 용량 초과 회신 등이 보인다. 이는 특정 고객·공급업체 계약의 값이지 자동차 업계 전체에 적용되는 의무 수치가 아니다. [S16, S17]
 
-4. **프리미엄 운송은 단순히 ‘빨리 보낸 트럭’이 아니다.** 실무 문서는 합의된 표준 운송수단·경로·서비스와 다른 운송을 별도 승인하고, 원인 제공자에 따라 비용을 귀속한다. 고객의 계획 변경으로 표준 리드타임을 지킬 수 없게 된 경우와 공급업체의 생산·출하 실패는 비용 책임이 다를 수 있다. [S16–S18, S20–S21]
+4. **프리미엄 운송은 단순히 ‘빨리 보낸 트럭’이 아니다.** 실무 문서는 합의된 표준 운송수단·경로·서비스와 다른 운송을 별도 승인하고, 원인 제공자에 따라 비용을 귀속한다. 고객의 계획 변경으로 표준 리드타임을 지킬 수 없게 된 경우와 공급업체의 생산·출하 실패는 비용 책임이 다를 수 있다. [S15–S18]
 
-5. **보고된 절감률은 가능성의 사례이지 MMOG/LE의 인과효과 추정치가 아니다.** AIAG의 “최대 85% 프리미엄 운송 감소, 최대 60% 재고 감소”는 공개 페이지에 제시된 홍보성 상한이며 표본·분모·기간·대조군이 공개되어 있지 않다. Adient의 FY19 프리미엄 운송 감소, KPMG의 익명 Tier-1 사례, DENSO의 긴급 운송 단가 절감, Satuerca의 재고 감소는 실제 현장 사례로 참고할 수 있지만 각각 다른 레버와 범위를 측정한다. 독립적인 다기업 통제실험으로 MMOG/LE 자체의 효과를 입증한 공개 연구는 이번 조사에서 **not found**다. [S01, S24–S28]
+5. **보고된 절감률은 가능성의 사례이지 MMOG/LE의 인과효과 추정치가 아니다.** AIAG의 “최대 85% 프리미엄 운송 감소, 최대 60% 재고 감소”는 공개 페이지에 제시된 홍보성 상한이며 표본·분모·기간·대조군이 공개되어 있지 않다. Adient의 단일 공장 개선, KPMG의 익명 Tier-1 사례, Satuerca의 재고·능력 개선은 실제 현장 사례로 참고할 수 있지만 각각 다른 레버와 범위를 측정한다. 독립적인 다기업 통제실험으로 MMOG/LE 자체의 효과를 입증한 공개 연구는 이번 조사에서 **not found**다. [S01, S21–S25]
 
 6. **우리 시뮬레이터에는 ‘능력계획 + 위기대응 + 프리미엄 운송 승인/원인코드’를 별도 운영층으로 구현하는 편이 맞다.** 30초 틱은 물리 실행시간으로 유지하되, 능력계획은 주문·예측 갱신 또는 일/주 계획 시점에, 위기대응은 사건 발생 즉시 실행한다. 프리미엄 운송의 추가비용을 별도 장부항목으로 계측해야 재고·정지·지각 비용과의 실제 교환관계를 검증할 수 있다.
 
@@ -48,7 +48,7 @@ MMOG/LE(Materials Management Operations Guideline / Logistics Evaluation)는 AIA
 
 Odette는 공개 페이지에서 25,000명 이상 사용자, 10,000개 이상 사업장, 60,000건 이상의 평가를 제시하고, MMOG/LE 플랫폼 이용료를 사업장당 3년 €110으로 안내한다. 이 수치는 Odette가 게시한 이용·평가 규모이며 독립적으로 감사된 시장점유율 통계로 해석하지 않는다. [S02]
 
-V6의 공개 비교표는 V5에서 V6로 변경된 평가 항목을 확인하는 데 유용하다. 다만 전체 평가도구와 세부 적용 가이드는 라이선스가 필요한 부분이 있으므로, 공개 비교표만으로 모든 고객별 추가요건을 확정해서는 안 된다. [S02–S04]
+V6의 공개 비교표는 V5에서 V6로 변경된 평가항목을 확인하는 데 유용하다. 다만 전체 평가도구와 세부 적용 가이드는 라이선스가 필요한 부분이 있으므로, 공개 비교표만으로 모든 고객별 추가요건을 확정해서는 안 된다. [S02–S04]
 
 ### 1.2 생산능력 계획 관련 핵심 기준
 
@@ -69,7 +69,7 @@ V6의 공개 비교표는 V5에서 V6로 변경된 평가 항목을 확인하는
 
 메시지의 실제 사용 조합은 고객별 EDI 구현과 계약에 따라 다르다. 기준의 중요한 점은 “예측을 받았다”는 기록만이 아니라, 예측과 출하요구를 능력과 비교하고, 한계가 발견되면 고객에게 알리는 운영흐름이 있어야 한다는 것이다. [S03]
 
-**중요한 해석:** MMOG/LE는 생산능력을 기계의 이론상 시간당 생산량 하나로 축소하지 않는다. 물류·창고·컨테이너 용량을 포함해 고객에게 실제로 공급할 수 있는 능력을 보도록 한다. 따라서 생산라인의 OEE만 높아도 용기 회수, 창고 공간, 도크, 운송수단이 부족하면 공급능력은 부족할 수 있다. [S03, S16, S17]
+**중요한 해석:** MMOG/LE는 생산능력을 기계의 이론상 시간당 생산량 하나로 축소하지 않는다. 물류·창고·컨테이너 용량을 포함해 고객에게 실제로 공급할 수 있는 능력을 보도록 한다. 따라서 생산라인의 OEE만 높아도 용기 회수, 창고 공간, 도크, 운송수단이 부족하면 공급능력은 부족할 수 있다. [S03, S15–S17]
 
 ### 1.3 위기관리 관련 핵심 기준
 
@@ -136,7 +136,7 @@ VDA 6.8은 공급망 프로세스를 감사하는 VDA의 별도 권고집이다.
 
 ### 2.2 IATF 16949 — 비상계획
 
-IATF 16949:2016의 6.1.2.3은 비상계획을 요구한다. IATF의 2024년 11월 공개 SI 자료에서 SI 3은 비상계획의 적용 사건에 다음을 포함하도록 해석한다.
+IATF 16949:2016의 6.1.2.3은 비상계획을 요구한다. IATF의 공식 SI 자료에서 SI 3은 비상계획의 적용 사건에 다음을 포함하도록 해석한다.
 
 - 핵심 설비 고장
 - 외부 제공 제품·프로세스·서비스의 중단
@@ -146,9 +146,9 @@ IATF 16949:2016의 6.1.2.3은 비상계획을 요구한다. IATF의 2024년 11�
 - 노동력 부족
 - 기반시설 장애
 
-또한 고객 운영에 영향을 주는 상황의 범위와 기간을 고객 및 관련 이해관계자에게 통보하는 절차, 비상계획의 주기적 효과성 시험(필요하면 모의훈련), 최소 연 1회의 최고경영진 참여 다기능팀 검토, 개정 이력·승인자 기록, 직원 교육·인식을 요구한다. [S10, S11]
+또한 고객 운영에 영향을 주는 상황의 범위와 기간을 고객 및 관련 이해관계자에게 통보하는 절차, 비상계획의 주기적 효과성 시험(필요하면 모의훈련), 최소 연 1회의 최고경영진 참여 다기능팀 검토, 개정 이력·승인자 기록, 직원 교육·인식을 요구한다. [S08]
 
-2026년 11월 29일 기준 IATF 공식 사이트에는 2025년과 2026년에 발행된 다른 SI·FAQ 업데이트가 게시되어 있지만, 공개 목록에서 SI 3의 그 이후 개정은 확인되지 않았다. 따라서 SI 3은 2024년 11월 PDF의 문구를 기준으로 인용하되, 실제 인증심사에서는 최신 IATF FAQ/SI 페이지를 다시 확인해야 한다. [S10, S11]
+2026년 11월 29일 기준 IATF 공식 페이지에는 SI와 FAQ의 추가 업데이트가 게시되어 있으므로, 실제 인증심사에서는 최신 공식 SI/FAQ 페이지를 다시 확인해야 한다. [S08]
 
 ### 2.3 ISO 22301 / 22317 / 22318 / 22361
 
@@ -159,15 +159,15 @@ IATF 16949:2016의 6.1.2.3은 비상계획을 요구한다. IATF의 2024년 11�
 | ISO/TS 22318:2021 | 공급망 연속성 지침 | 공급업체·하위 공급망의 중단이 조직의 연속성에 미치는 영향과 대응 |
 | ISO 22361:2022 | 위기관리 지침 | 위기 리더십, 의사결정, 소통, 훈련, 검증, 학습 |
 
-이 표준들은 공급망 연속성과 위기관리의 상위 체계를 제공한다. 그러나 공개된 ISO 설명만으로 자동차 부품별 안전재고 일수, 프리미엄 운송 승인기준, 30초 단위의 배차 규칙을 도출할 수는 없다. 그러한 수치는 고객별 운영지침과 실제 데이터로 정해야 한다. [S12–S15]
+이 표준들은 공급망 연속성과 위기관리의 상위 체계를 제공한다. 그러나 공개된 ISO 설명만으로 자동차 부품별 안전재고 일수, 프리미엄 운송 승인기준, 30초 단위의 배차 규칙을 도출할 수는 없다. 그러한 수치는 고객별 운영지침과 실제 데이터로 정해야 한다. [S10–S13]
 
-ISO 표준의 전체 본문은 유료이며, 공개 웹페이지는 표준의 범위·상태·개요 중심이다. 따라서 이 보고서는 공개된 공식 설명을 근거로 표준의 적용범위를 설명하며, 유료 본문을 확인한 것처럼 세부 조항을 인용하지 않는다. [S12–S15]
+ISO 표준의 전체 본문은 유료이며, 공개 웹페이지는 표준의 범위·상태·개요 중심이다. 따라서 이 보고서는 공개된 공식 설명을 근거로 표준의 적용범위를 설명하며, 유료 본문을 확인한 것처럼 세부 조항을 인용하지 않는다. [S10–S13]
 
 ### 2.4 ISO 22400 — 생산 KPI와 물류 KPI의 구분
 
-ISO 22400-2:2014는 제조운영관리의 KPI 정의를 제공한다. OEE(설비종합효율)처럼 생산설비의 시간·수량·품질을 측정하는 지표를 일관된 용어로 다루는 데 유용하다. 그러나 OEE는 공급망 프리미엄 운송비나 전체 인바운드 물류비를 대신하는 지표가 아니다. [S15]
+ISO 22400-2:2014는 제조운영관리의 KPI 정의를 제공한다. OEE(설비종합효율)처럼 생산설비의 시간·수량·품질을 측정하는 지표를 일관된 용어로 다루는 데 유용하다. 그러나 OEE는 공급망 프리미엄 운송비나 전체 인바운드 물류비를 대신하는 지표가 아니다. [S14]
 
-2026년 11월 29일 기준 ISO 22400-2의 새 판은 개발 중인 프로젝트 상태로 표시되어 있으므로, 새 판이 정식 발행된 것처럼 인용하지 않는다. [S15]
+2026년 11월 29일 기준 ISO 22400-2의 새 판은 개발 중인 프로젝트 상태로 표시되어 있으므로, 새 판이 정식 발행된 것처럼 인용하지 않는다. [S14]
 
 ---
 
@@ -175,7 +175,7 @@ ISO 22400-2:2014는 제조운영관리의 KPI 정의를 제공한다. OEE(설비
 
 ### 3.1 Schaeffler: 병목 발생 시 능력·재고·교대조를 함께 보고
 
-Schaeffler의 공개 Supplier Logistics Guideline은 공급업체와의 협업에서 예측, 주문, 납품계획, 병목 통보, 능력·재고 자료를 구분한다. 문서에는 예측과 확정 주문/출하요구를 동일한 확정도로 취급하지 않고, 병목이 생기면 공급업체가 능력·재고·교대조 모델 등의 정보를 제공하는 흐름이 나타난다. [S16]
+Schaeffler의 공개 Supplier Logistics Guideline은 공급업체와의 협업에서 예측, 주문, 납품계획, 병목 통보, 능력·재고 자료를 구분한다. 문서에는 예측과 확정 주문/출하요구를 동일한 확정도로 취급하지 않고, 병목이 생기면 공급업체가 능력·재고·교대조 모델 등의 정보를 제공하는 흐름이 나타난다. [S15]
 
 실무적으로 중요한 점은 다음과 같다.
 
@@ -184,21 +184,21 @@ Schaeffler의 공개 Supplier Logistics Guideline은 공급업체와의 협업�
 - 생산능력만이 아니라 재고, 교대조, 물류·포장·운송 가능성을 함께 본다.
 - 납품일·수량·물류품질을 별도 성과요소로 추적한다.
 
-Schaeffler 문서의 공급업체 성과평가 예시는 납기 40%, 수량 40%, 물류품질 20%를 분리한다. 이는 모든 OEM의 공통 가중치가 아니라 한 고객의 공급업체 평가방식 사례다. 우리 OTIF처럼 작업지시 단위의 정시율 하나만 보는 것보다, 실제 현장 점수표가 납기·수량·물류결함을 별도로 관리할 수 있음을 보여준다. [S16]
+Schaeffler 문서의 공급업체 성과평가 예시는 납기 40%, 수량 40%, 물류품질 20%를 분리한다. 이는 모든 OEM의 공통 가중치가 아니라 한 고객의 공급업체 평가방식 사례다. 우리 OTIF처럼 작업지시 단위의 정시율 하나만 보는 것보다, 실제 현장 점수표가 납기·수량·물류결함을 별도로 관리할 수 있음을 보여준다. [S15]
 
-문서의 현재 공개 PDF에서 개정일은 명확하게 확인되지 않았고, 변경표시가 2020년 12월 버전과의 차이를 언급한다. 따라서 특정 개정일을 추정하지 않는다. **개정일: not found.** [S16]
+문서의 현재 공개 PDF에서 개정일은 명확하게 확인되지 않았고, 변경표시가 2020년 12월 버전과의 차이를 언급한다. 따라서 특정 개정일을 추정하지 않는다. **개정일: not found.** [S15]
 
 ### 3.2 HARMAN Automotive: 26주 공급약속과 100%/120% 능력 확인
 
-HARMAN Automotive Supplier Logistics Manual(2024년 3월)은 직접 자재 공급업체의 계획·공급 약속·위기 대응을 구체화한다. 문서에는 최소 26주 수준의 공급약속 정보, 주기적 갱신, 연간 예측의 100% 및 120% 수준에서 능력을 확인하는 요구가 나타난다. 120%는 HARMAN 공급업체 지침의 요구 맥락이지 자동차 업계의 보편적 법정 여유율은 아니다. [S17]
+HARMAN Automotive Supplier Logistics Manual(2024년 3월)은 직접 자재 공급업체의 계획·공급 약속·위기 대응을 구체화한다. 문서에는 최소 26주 수준의 공급약속 정보, 주기적 갱신, 연간 예측의 100% 및 120% 수준에서 능력을 확인하는 요구가 나타난다. 120%는 HARMAN 공급업체 지침의 요구 맥락이지 자동차 업계의 보편적 법정 여유율은 아니다. [S16]
 
-위기 상황에서는 공급업체가 단순히 “지연된다”고 알리는 것보다 더 많은 정보를 제출하도록 한다. 예를 들어 생산능력, 실제 생산량, 인력·교대조, 대체능력, 현재 재고, 적체, 특별운송, 복구계획, 책임자와 예상 해결시점이 의사결정 자료가 된다. [S17]
+위기 상황에서는 공급업체가 단순히 “지연된다”고 알리는 것보다 더 많은 정보를 제출하도록 한다. 예를 들어 생산능력, 실제 생산량, 인력·교대조, 대체능력, 현재 재고, 적체, 특별운송, 복구계획, 책임자와 예상 해결시점이 의사결정 자료가 된다. [S16]
 
-이 문서는 고객별 공급업체 운영지침이므로, 다른 OEM이나 Tier-1에 그대로 적용되는 공통 규칙으로 간주하지 않는다. [S17]
+이 문서는 고객별 공급업체 운영지침이므로, 다른 OEM이나 Tier-1에 그대로 적용되는 공통 규칙으로 간주하지 않는다. [S16]
 
 ### 3.3 Plastic Omnium Lighting: 5 DOH, 주간 능력약속, 48시간 회신
 
-Plastic Omnium Lighting의 Supplier Requirements Manual(2023-10-24, Rev.04)은 공개본에 Confidential 표시가 있다. 따라서 아래 내용은 업무방식의 요약이며, 문서 원문을 재배포하거나 다른 공급업체에 보편 규칙으로 적용하지 않는다. 이 문서는 Plastic Omnium Lighting 사업부와 해당 공급업체 계약에 한정된 사례다. [S18]
+Plastic Omnium Lighting의 Supplier Requirements Manual(2023-10-24, Rev.04)은 공개본에 Confidential 표시가 있다. 따라서 아래 내용은 업무방식의 요약이며, 문서 원문을 재배포하거나 다른 공급업체에 보편 규칙으로 적용하지 않는다. 이 문서는 Plastic Omnium Lighting 사업부와 해당 공급업체 계약에 한정된 사례다. [S17]
 
 공개본에서 확인되는 실무 숫자는 다음과 같다.
 
@@ -210,38 +210,13 @@ Plastic Omnium Lighting의 Supplier Requirements Manual(2023-10-24, Rev.04)은 �
 - 공급업체가 요구량을 충족할 수 없다고 판단하면 48 working hours 이내 회신하도록 하는 예시
 - 정해진 시간 내 이의제기가 없으면 수요를 수락한 것으로 간주하는 계약 조항 예시
 
-문서의 CPV는 해당 지침에서 Capacity Planning Volume로 사용된다. 이 수치는 Plastic Omnium Lighting의 계약 운영 예시이며, 5 DOH를 모든 자동차 부품의 최적 안전재고로 일반화할 근거는 없다. [S18]
+문서의 CPV는 해당 지침에서 Capacity Planning Volume로 사용된다. 이 수치는 Plastic Omnium Lighting의 계약 운영 예시이며, 5 DOH를 모든 자동차 부품의 최적 안전재고로 일반화할 근거는 없다. [S17]
 
-이 문서가 요구하는 위기 복구계획에는 향후 5일의 일별 생산·납품 계획, 부분 로트 가능성, 특별운송, 여러 공장 간 대체, 현재 교대조에서의 주간 능력, 주말·추가 교대조를 포함한 최대능력, 적체 해소, 근본원인, 해결예정일, 조치 담당자와 기한 등이 포함된다. 이는 시뮬레이터의 위기 이벤트 입력 스키마를 설계할 때 매우 유용한 실무 예다. [S18]
+이 문서가 요구하는 위기 복구계획에는 향후 5일의 일별 생산·납품 계획, 부분 로트 가능성, 특별운송, 여러 공장 간 대체, 현재 교대조에서의 주간 능력, 주말·추가 교대조를 포함한 최대능력, 적체 해소, 근본원인, 해결예정일, 조치 담당자와 기한 등이 포함된다. 이는 시뮬레이터의 위기 이벤트 입력 스키마를 설계할 때 매우 유용한 실무 예다. [S17]
 
-### 3.4 Tenneco: LCR/MCR와 주간 생산능력 양식
+### 3.4 VDA 6.8과 생산 프로세스 승인
 
-Tenneco Supplier PPAP Guidelines(2024 공개본)은 공개 호스팅되어 있지만 문서에 Tenneco Confidential 표시가 있다. 아래는 산식의 요약이며, 양식 전체를 재배포하지 않는다. [S19]
-
-문서에서 제시하는 예시는 다음과 같다.
-
-\[
-LCR = \frac{EAV}{48\ \text{weeks}}
-\]
-
-\[
-MCR \geq 1.20 \times LCR + \text{추가 요구능력}
-\]
-
-- EAV: 문서에서 사용하는 연간 예상 물량 변수. 정확한 약어 확장은 공개 자료에서 **not found**.
-- LCR: 문서가 사용하는 주간 능력 기준. 정확한 약어 확장은 공개 자료에서 **not found**.
-- MCR: 문서가 사용하는 최대 주간 능력 기준. 정확한 약어 확장은 공개 자료에서 **not found**.
-- 48 weeks: 해당 문서의 연간 주간화 분모.
-
-같은 문서에는 Ford Capacity Planning 양식이 포함되어 있으며, 해당 양식은 연간 총물량을 47.2주로 나눠 APW를 산출하는 예를 보여준다. 이 양식은 2018년 버전 5.6으로 표기되어 있으므로 2026년 Ford의 최신 공통 양식이라고 단정하지 않는다. APW·MPW·APPC·MPPC의 약어 확장은 해당 공개 문서에서 **not found**다. [S19]
-
-두 사례의 48주와 47.2주 차이는 연간 주간화가 계약·양식별로 다를 수 있음을 보여준다. 우리 모델에서 연간 물량을 52주로 단순 나누거나 48주를 무조건 적용하기 전에, 생산일수·휴일·정비·휴업·계획된 shutdown을 명시해야 한다.
-
-### 3.5 VDA 6.8과 VDA 2의 의미
-
-VDA 6.8은 공급망 프로세스 전체의 감사 경계를 제공하고, VDA 2는 생산 프로세스·제품 승인(PPA)의 맥락에서 양산 조건의 공정 검증을 다룬다. 둘을 합쳐서 “한 번 Run-at-Rate를 통과하면 장기 공급능력이 보증된다”고 해석해서는 안 된다. 장기 능력은 수요변화, 교대조, 설비고장, 원자재, 하위 공급업체, 물류능력에 따라 계속 재평가해야 한다. [S05–S09]
-
-VDA 2는 2026년 9월에 개정판이 판매되는 것으로 확인된다. 2026년 1월 공개본은 이후 개정판과 동일하다고 가정하지 않는다. 2026년 9월판의 전체 세부 조항을 무료로 검증할 수 있는 공개 전문은 이번 조사에서 **not found**다. [S08, S09]
+VDA 6.8은 공급망 프로세스 전체의 감사 경계를 제공한다. 생산 프로세스 승인(PPA)을 다루는 VDA 2는 별도의 제품·생산 프로세스 승인 영역이므로, 한 번의 생산능력 시연이나 양산 승인 결과를 장기 공급망 능력 보증으로 해석하지 않는다. 공급능력은 수요변화, 교대조, 설비고장, 원자재, 하위 공급업체, 물류능력에 따라 계속 재평가해야 한다. VDA 2의 2026년 개정판 세부 조항을 무료로 검증할 수 있는 공개 전문은 이번 조사에서 **not found**다. [S05–S07]
 
 ---
 
@@ -249,7 +224,7 @@ VDA 2는 2026년 9월에 개정판이 판매되는 것으로 확인된다. 2026�
 
 ### 4.1 위기 이벤트의 최소 데이터
 
-HARMAN, Plastic Omnium, Schaeffler의 공급업체 지침과 IATF의 비상계획 해석을 종합하면, 위기 의사결정에는 최소한 다음 정보가 필요하다. 각 공급업체가 실제로 요구하는 필드가 다르므로 이는 통합 제안 스키마이며 하나의 표준 양식이라고 주장하지 않는다. [S10, S16–S18]
+HARMAN, Plastic Omnium, Schaeffler의 공급업체 지침과 IATF의 비상계획 해석을 종합하면, 위기 의사결정에는 최소한 다음 정보가 필요하다. 각 공급업체가 실제로 요구하는 필드가 다르므로 이는 통합 제안 스키마이며 하나의 표준 양식이라고 주장하지 않는다. [S08, S15–S17]
 
 | 데이터 | 의미 | 의사결정에 필요한 이유 |
 |---|---|---|
@@ -280,11 +255,11 @@ HARMAN, Plastic Omnium, Schaeffler의 공급업체 지침과 IATF의 비상계�
 7. **정상복귀 확인:** 공급·운송·인력·품질·고객 요구가 안정된 뒤 정상 계획으로 돌아간다.
 8. **사후검토:** 실제 복구시간, 비용, 미충족 수요, 원인, 계획의 실패·성공을 기록하고 기준을 갱신한다.
 
-이 순서는 MMOG/LE의 위기관리 항목, IATF SI 3, ISO 22301/22317/22318/22361의 목적을 운영흐름으로 옮긴 것이다. 각 단계의 정확한 시간 제한은 고객별 지침과 계약에서 정해야 하며 공통 숫자는 **not found**다. [S03, S10–S15]
+이 순서는 MMOG/LE의 위기관리 항목, IATF SI 3, ISO 22301/22317/22318/22361의 목적을 운영흐름으로 옮긴 것이다. 각 단계의 정확한 시간 제한은 고객별 지침과 계약에서 정해야 하며 공통 숫자는 **not found**다. [S03, S08, S10–S13]
 
 ### 4.3 TTS/TTR의 실무적 사용
 
-TTS(Time to Survive)는 공급중단 상태에서 현재 재고와 확정 입고만으로 얼마나 버틸 수 있는지, TTR(Time to Recover)은 공급능력을 회복하는 데 걸리는 시간이다. 두 지표는 MMOG/LE의 필수 공식이라기보다 공급망 회복력 분석에서 쓸 수 있는 운영 지표다. [S29]
+TTS(Time to Survive)는 공급중단 상태에서 현재 재고와 확정 입고만으로 얼마나 버틸 수 있는지, TTR(Time to Recover)은 공급능력을 회복하는 데 걸리는 시간이다. 두 지표는 MMOG/LE의 필수 공식이라기보다 공급망 회복력 분석에 사용할 수 있는 운영 지표다. 아래 산식은 우리 시뮬레이터를 위한 운영 정의이며, MMOG/LE·ISO가 강제하는 단일 공식은 **not found**다.
 
 부품 \(p\)에 대해 다음과 같이 정의할 수 있다.
 
@@ -306,7 +281,7 @@ I_p(0)+\sum_{\tau=1}^{t}R_{p,\tau}
 TTR = t_{\text{정상 공급능력 복귀}} - t_{\text{사건 감지}}
 \]
 
-여기서 정상 공급능력 복귀는 설비 재가동만을 의미하지 않는다. 품질승인, 원자재 확보, 생산량 회복, 운송·입고까지 필요한 경우 그 시간을 포함해야 한다. 이 정의는 시뮬레이터용 운영 정의이며 ISO나 MMOG/LE가 강제하는 단일 산식은 아니다.
+여기서 정상 공급능력 복귀는 설비 재가동만을 의미하지 않는다. 품질승인, 원자재 확보, 생산량 회복, 운송·입고까지 필요한 경우 그 시간을 포함해야 한다.
 
 \[
 TTR > TTS
@@ -320,9 +295,9 @@ TTR > TTS
 
 ### 5.1 운영 정의
 
-실무 문서에서 프리미엄 운송은 단순히 운송시간이 짧은 운송이 아니라, 합의된 표준 운송방식·서비스·경로·주기에서 벗어난 특별 운송으로 다뤄진다. 예를 들면 표준 정기운송 대신 전용차량, 긴급 택배·특송, 항공, 차터, 추가 운송편을 사용하는 경우다. Schaeffler와 Daimler Truck의 공급업체 지침은 표준 운송과 다른 운송을 프리미엄 또는 특별운송으로 분리하고 승인·비용 책임을 다룬다. [S16, S20]
+실무 문서에서 프리미엄 운송은 단순히 운송시간이 짧은 운송이 아니라, 합의된 표준 운송방식·서비스·경로·주기에서 벗어난 특별 운송으로 다뤄진다. 예를 들면 표준 정기운송 대신 전용차량, 긴급 택배·특송, 항공, 차터, 추가 운송편을 사용하는 경우다. Schaeffler와 HARMAN의 공급업체 지침은 표준 운송과 다른 운송을 별도 관리하고, 사전 협의·승인과 비용 책임을 다룬다. [S15–S17]
 
-APQC는 프리미엄 운송비를 총 운송비의 일부로 측정하며, 자재가 신속하게 전달되도록 4시간에서 5일 전에 예약되는 운송을 예로 든다. 다만 이 APQC 지표는 아웃바운드 운송 프로세스의 보조지표다. 인바운드 자동차 부품에 그대로 적용되는 표준 정의는 아니다. [S25]
+APQC는 프리미엄 운송비를 총 운송비의 일부로 측정하며, 자재가 신속하게 전달되도록 4시간에서 5일 전에 예약되는 운송을 예로 든다. 다만 이 APQC 지표는 아웃바운드 운송 프로세스의 보조지표다. 인바운드 자동차 부품에 그대로 적용되는 표준 정의는 아니다. [S22]
 
 따라서 시뮬레이터에서는 다음을 구분해야 한다.
 
@@ -335,18 +310,17 @@ APQC는 프리미엄 운송비를 총 운송비의 일부로 측정하며, 자�
 
 공급업체 지침은 프리미엄 운송비를 누가 부담하는지 원인별로 나누는 사례를 보여준다.
 
-| 원인 | 흔한 실무 귀속 예시 | 출처 |
+| 원인 | 실무상 비용 귀속 예시 | 출처 |
 |---|---|---|
-| 공급업체의 생산 지연, 수량 미출하, 포장·출하 오류 | 공급업체가 추가 운송비 부담 | HARMAN, Plastic Omnium, Daimler Truck |
-| 고객의 단기 일정변경, 수요 급증, 표준 리드타임을 지킬 수 없는 계획 변경 | 고객이 추가 비용을 부담할 수 있음 | Plastic Omnium, DENSO |
-| 운송사 고장·운송사 미준수·기상 등 계약상 책임 구분이 필요한 사건 | 계약·원인별로 고객/운송사/공급업체 귀속 | DENSO, Daimler Truck |
+| 공급업체의 생산 지연, 수량 미출하, 포장·출하 오류 | 공급업체가 추가 운송비 부담 가능 | HARMAN, Plastic Omnium |
+| 고객의 단기 일정변경, 수요 급증, 표준 리드타임을 지킬 수 없는 계획 변경 | 고객이 추가 비용을 부담할 수 있음 | Plastic Omnium |
 | 고객이 사전 승인한 별도 운송 요구 | 승인조건에 따라 비용 귀속 | Infor 업무흐름, 공급업체 지침 |
 
-이는 업계 전체의 단일 책임 규칙이 아니다. 실제 비용 귀속은 Incoterms, 구매계약, 고객별 운송지침, 원인분석과 사전 승인에 따라 달라진다. [S17, S18, S20, S21]
+이는 업계 전체의 단일 책임 규칙이 아니다. 실제 비용 귀속은 Incoterms, 구매계약, 고객별 운송지침, 원인분석과 사전 승인에 따라 달라진다. [S16–S18]
 
 ### 5.3 프리미엄 운송 승인 데이터
 
-Infor Supplier Exchange의 Premium Freight 업무기능은 프리미엄 운송을 별도 승인·추적하는 업무시스템의 예다. 문서에서 확인되는 업무 필드는 시설, 납품처, 공급업체, 부품, 수량, 필요일시, 공급신호, 책임구분, 도크, 예상비용, 실제비용, 운송사, 승인자, 사유코드, 설명, 기존 요구 충족 여부, ASN, 상태 등이다. [S21]
+Infor Supplier Exchange의 Premium Freight 업무기능은 프리미엄 운송을 별도 승인·추적하는 업무시스템의 예다. 문서에서 확인되는 업무 필드는 시설, 납품처, 공급업체, 부품, 수량, 필요일시, 공급신호, 책임구분, 도크, 예상비용, 실제비용, 운송사, 승인자, 사유코드, 설명, 기존 요구 충족 여부, ASN, 상태 등이다. [S18]
 
 이 필드는 시뮬레이터에서 프리미엄 운송 이벤트를 기록할 때 유용하다.
 
@@ -387,7 +361,7 @@ PF\%_{\text{APQC형}} =
 {\text{전체 외부 운송사 운임 청구액}}
 \]
 
-APQC는 외부 계약·일반 운송사의 운임청구서를 분모로 사용하며, 자체 차량 비용은 인건비·간접비·외주비의 적절한 항목으로 분류하도록 설명한다. 따라서 자체 트럭 비용을 포함한 우리 시뮬레이터의 전체 운송비를 APQC 분모와 직접 비교하면 안 된다. [S24, S25]
+APQC는 외부 계약·일반 운송사의 운임청구서를 분모로 사용하며, 자체 차량 비용은 인건비·간접비·외주비의 적절한 항목으로 분류하도록 설명한다. 따라서 자체 트럭 비용을 포함한 우리 시뮬레이터의 전체 운송비를 APQC 분모와 직접 비교하면 안 된다. [S21, S22]
 
 우리 시뮬레이터에서는 위 비율과 별도로 다음을 보고하는 편이 낫다.
 
@@ -407,14 +381,13 @@ APQC는 외부 계약·일반 운송사의 운임청구서를 분모로 사용�
 | 출처 | 공개된 수치 | 의미 | 일반화 가능성 |
 |---|---:|---|---|
 | HARMAN Automotive Supplier Logistics Manual | 26주 수준 공급약속, 100% 및 120% 예측능력 확인 | 고객별 중기 공급약속·능력확인 | HARMAN 계약 범위에 한정 |
-| Tenneco Supplier PPAP Guidelines | LCR = EAV/48주, MCR ≥ 120% LCR | 문서 내 주간 능력 예시 | Tenneco 지침의 값 |
-| Ford 양식(2018 버전, Tenneco 문서에 포함) | 연간 총물량/47.2주 | 주간 계획물량 산정 예 | 과거 양식 예시, 최신 Ford 공통기준 아님 |
 | Plastic Omnium Lighting | 완제품 5 DOH, 원자재 1주, 목표 3~5 DOH | 재고 커버리지 예시 | 특정 사업부·계약 범위 |
 | Plastic Omnium Lighting | 최대 주간 CPV 최대 5주 연속, 48 working hours 회신 | 단기 증산·수요변경 수락/거절 절차 | 특정 사업부·계약 범위 |
+| Schaeffler | 납기 40%, 수량 40%, 물류품질 20% | 공급업체 성과평가의 다차원 점수표 | Schaeffler 지침의 사례 |
 | APQC | 프리미엄 운송비/전체 운송비 중앙값 8% | 아웃바운드 운송, 전 산업 표본 1,964개 | 인바운드 자동차로 직접 이전 불가 |
 | APQC | 긴급운송비/운송비 중앙값 12% | 전 산업 표본 5,211개, 외부 운송사 운임 분모 | 자동차 업종별 분포 아님 |
 
-위의 120%, 5 DOH를 기준값으로 채택하기보다 민감도 분석의 실험점으로 사용하는 것이 안전하다. [S17–S19, S24, S25]
+위의 120%, 5 DOH를 기준값으로 채택하기보다 민감도 분석의 실험점으로 사용하는 것이 안전하다. [S15–S17, S21, S22]
 
 ### 6.2 AIAG의 MMOG/LE 절감 주장
 
@@ -422,20 +395,20 @@ AIAG의 MMOG/LE 공개 페이지는 사용 기업에서 최대 60% 재고 감소
 
 ### 6.3 Adient: 프리미엄 운송 감소의 자동차 Tier-1 공개 사례
 
-Adient의 2020년 SEC 제출 운영 업데이트는 FY19 프리미엄 운송이 FY18 대비 Americas에서 73%, EMEA에서 59% 감소했다고 보고한다. H2 FY19와 H1 FY19 비교에서는 Americas 31%, EMEA 69% 감소를 보고한다. 회사는 사업 안정화, 양산·출시 성과 개선, 고객관계 안정화, 생산·운영 개선 등을 함께 언급한다. [S26]
+Adient의 2019년 SEC 제출 Clanton 공장 운영 업데이트는 한 공장의 턴어라운드 과정에서 프리미엄 운송이 Q2 대비 93% 감소하고 Q1 대비 61% 감소했다고 보고한다. 또한 Q1 대비 약 110만 달러의 연간 환산(run-rate) 감소를 제시한다. 해당 발표에는 생산 안정화, 노동 효율, 자재 버퍼 최적화, 품질·스크랩 개선, 라인 활용률 개선 등 여러 활동이 함께 등장한다. [S23]
 
-이 자료는 자동차 시트 Tier-1 기업이 투자자에게 제출한 공개 실적자료라는 점에서 유용하다. 다만 다음 한계가 있다.
+이 자료는 자동차 시트 Tier-1 기업이 SEC에 제출한 투자자 자료라는 점에서 출처 추적성이 높다. 다만 다음 한계가 있다.
 
-- 회사가 보고한 전후 수치이며 독립적인 통제실험이 아니다.
+- 회사가 보고한 단일 공장 전후 수치이며 독립적인 통제실험이 아니다.
 - 프리미엄 운송 감소가 MMOG/LE 도입만의 효과라고 주장하지 않는다.
-- 생산 출시 안정화, 고객 운영, 현장 생산성, containment, 상업적 협상 등이 함께 작용했다.
-- 분모·부품별·공장별 운송 이벤트 원자료는 공개되지 않는다.
+- 생산 안정화, 인력 효율, 자재 버퍼, 품질, 상업적 조치가 함께 작용했다.
+- 부품별 운송 이벤트 원자료와 비용 분모는 공개되지 않는다.
 
-따라서 73%·59%는 자동차 Tier-1에서 실제로 보고된 개선 사례이지, MMOG/LE의 보편적 효과 크기가 아니다. [S26]
+따라서 93%·61%는 자동차 Tier-1 현장에서 보고된 개선 사례이지, MMOG/LE의 보편적 효과 크기가 아니다. [S23]
 
 ### 6.4 KPMG: 익명 Tier-1 자동차 시트 공급업체 사례
 
-KPMG의 공개 사례는 200개 이상 제조사업장과 30개국에 걸친 Tier-1 자동차 시트 공급업체의 계획·운영 변화를 설명한다. 중앙계획과 계획시스템 도입, 6개월 파일럿 이후 단계적 확대를 설명하며 프리미엄 인바운드 운송 75% 감소와 첫해 1,200만 달러 절감 등을 제시한다. 재고 관련 표현은 “10% inventory offset”으로 표기되어 있어, 이를 정확한 재고 10% 감소라고 단정하지 않는다. [S27]
+KPMG의 공개 사례는 200개 이상 제조사업장과 30개국에 걸친 Tier-1 자동차 시트 공급업체의 계획·운영 변화를 설명한다. 중앙계획과 계획시스템 도입, 6개월 파일럿 이후 단계적 확대를 설명하며 프리미엄 인바운드 운송 75% 감소와 첫해 1,200만 달러 절감 등을 제시한다. 재고 관련 표현은 “10% inventory offset”으로 표기되어 있어, 이를 정확한 재고 10% 감소라고 단정하지 않는다. [S24]
 
 이 사례의 전이조건은 다음과 같다.
 
@@ -444,48 +417,34 @@ KPMG의 공개 사례는 200개 이상 제조사업장과 30개국에 걸친 Tie
 - 현장별 일정·재고·운송 데이터를 표준화해야 한다.
 - 파일럿과 단계적 배포를 거쳐 운영을 정착시켜야 한다.
 
-고객사는 익명이고 독립 검증자료·대조군·정확한 프리미엄 운송 분모가 공개되지 않았다. 따라서 75%는 해당 프로젝트의 보고값으로만 사용한다. [S27]
+고객사는 익명이고 독립 검증자료·대조군·정확한 프리미엄 운송 분모가 공개되지 않았다. 따라서 75%는 해당 프로젝트의 보고값으로만 사용한다. [S24]
 
-### 6.5 DENSO / Blue Yonder: 긴급운송 건수보다 건당 단가를 낮춘 사례
+### 6.5 Satuerca: DDMRP를 통한 재고·능력 개선 사례
 
-Blue Yonder의 DENSO 사례는 긴급 운송을 없애는 대신, 발생한 긴급 운송을 더 넓은 운송사 네트워크에 입찰·비교해 건당 비용을 낮추는 방법을 보여준다. 공개 사례는 주당 약 20건의 긴급 운송, 30개 이상 운송사, 전체 네트워크 평가 범위를 기존 수작업의 일부에서 전체로 넓힌 운영, 긴급 운송 건당 평균 25% 절감을 보고한다. [S28]
+Demand Driven Technologies의 Satuerca 사례는 자동차 부품 공급업체가 DDMRP 기반의 수요·재고 버퍼 운영을 도입한 뒤 전 세계 재고 30% 감소, 생산능력 20% 증가를 보고한다. [S25]
 
-이것은 프리미엄 운송의 **발생률 감소**가 아니라 **발생한 운송의 구매가격 절감** 사례다. 우리 시뮬레이터에서 이를 재현하려면 동일한 긴급운송 요청에 대해 여러 운송사·수단의 비용과 도착시간을 비교하는 입찰/선택 단계를 구현해야 한다. 긴급운송을 몇 건 줄였는지와 건당 단가를 얼마나 줄였는지는 별도 KPI로 보고해야 한다. [S28]
+이 사례에서 주목할 실무 요소는 재고를 무조건 줄이는 것이 아니라, 수요변동을 흡수할 버퍼를 어디에 두고 어떤 우선순위로 보충할지 재설계했다는 점이다. 다만 공개 자료에서 전후 재고의 정확한 금액·수량 분모, 기간, 독립적인 대조군, 생산능력 계산식은 확인되지 않는다. **기간·분모·독립검증: not found.** [S25]
 
-### 6.6 Satuerca: DDMRP를 통한 재고·능력 개선 사례
-
-Demand Driven Technologies의 Satuerca 사례는 자동차 부품 공급업체가 DDMRP 기반의 수요·재고 버퍼 운영을 도입한 뒤 전 세계 재고 30% 감소, 생산능력 20% 증가를 보고한다. [S29]
-
-이 사례에서 주목할 실무 요소는 재고를 무조건 줄이는 것이 아니라, 수요변동을 흡수할 버퍼를 어디에 두고 어떤 우선순위로 보충할지 재설계했다는 점이다. 다만 공개 자료에서 전후 재고의 정확한 금액·수량 분모, 기간, 독립적인 대조군, 생산능력 계산식은 확인되지 않는다. **기간·분모·독립검증: not found.** [S29]
-
-### 6.7 Uber Freight: 공급업체 운송계획의 실행률 개선 사례
-
-Uber Freight의 Tier-1 자동차 제조업체 사례는 비계획 운송 비중이 40%에서 6%로 감소했다고 보고한다. 이는 34%포인트 감소이며, 상대 감소율로 계산하면 85%다. 또한 운송사 tender acceptance가 43%에서 98%로 증가하고 2024년 200만 달러 절감을 보고한다. [S30]
-
-그러나 “비계획 운송”은 프리미엄 운송과 같은 지표가 아니다. 모든 비계획 운송이 고가 긴급운송인 것도 아니며, 200만 달러 절감액이 프리미엄 운송만의 효과인지도 공개자료에서 분해되지 않는다. 따라서 이 사례는 계획 준수·운송사 수락률 개선의 실무사례로 사용하고, 프리미엄 운송 절감률로 인용하지 않는다. [S30]
-
-### 6.8 APQC: 공개 벤치마크의 해석
+### 6.6 APQC: 공개 벤치마크의 해석
 
 APQC 공개 벤치마크는 두 가지 다른 지표를 보여준다.
 
-1. **Premium freight charges as a percentage of total freight charges**: 중앙값 8%, 전체 표본 1,964개. APQC는 이 지표를 아웃바운드 운송 프로세스의 보조정보로 분류하고, 긴급운송이 보통 픽업 4시간~5일 전에 예약되는 경우를 예로 든다. [S25]
-2. **Expedited costs as a percentage of freight cost**: 중앙값 12%, 전체 표본 5,211개. 비계획 사건 때문에 표준 서비스 수준보다 높은 서비스를 이용한 주문의 비용을 외부 운송사 운임청구액과 비교한다. 자체 차량 비용은 인건비·간접비·외주비 등 별도 항목에 넣도록 한다. [S24]
+1. **Premium freight charges as a percentage of total freight charges**: 중앙값 8%, 전체 표본 1,964개. APQC는 이 지표를 아웃바운드 운송 프로세스의 보조정보로 분류하고, 긴급운송이 보통 픽업 4시간~5일 전에 예약되는 경우를 예로 든다. [S22]
+2. **Expedited costs as a percentage of freight cost**: 중앙값 12%, 전체 표본 5,211개. 비계획 사건 때문에 표준 서비스 수준보다 높은 서비스를 이용한 주문의 비용을 외부 운송사 운임청구액과 비교한다. 자체 차량 비용은 인건비·간접비·외주비 등 별도 항목에 넣도록 한다. [S21]
 
-두 지표는 이름과 범위가 다르므로 8%와 12%를 같은 분모의 상·하한으로 해석하면 안 된다. 또한 두 지표 모두 전 산업 표본이며 자동차 인바운드 전용 수치가 아니다. APQC 페이지는 중앙값과 표본 수를 공개하지만 상세 분포와 참여기업 원자료는 로그인·회원 접근이 필요하다. [S24, S25]
+두 지표는 이름과 범위가 다르므로 8%와 12%를 같은 분모의 상·하한으로 해석하면 안 된다. 또한 두 지표 모두 전 산업 표본이며 자동차 인바운드 전용 수치가 아니다. APQC 페이지는 중앙값과 표본 수를 공개하지만 상세 분포와 참여기업 원자료는 로그인·회원 접근이 필요하다. [S21, S22]
 
-### 6.9 사례 증거의 종합판정
+### 6.7 사례 증거의 종합판정
 
 | 주장 | 확인된 숫자 | 실제로 측정한 것 | 증거판정 |
 |---|---:|---|---|
 | AIAG MMOG/LE 효과 | 최대 85% PF 감소, 최대 60% 재고 감소 | 공개 페이지의 최대 사례 주장 | 방법·표본·대조군 미공개. 인과효과로는 약함 |
-| Adient | FY19 PF Americas -73%, EMEA -59% | Tier-1 기업의 전후 운영실적 | 공개 기업자료로 출처 신뢰성은 높음. 여러 개선조치의 결합효과 |
+| Adient Clanton | Q2 대비 PF -93%, Q1 대비 -61%, 약 $1.1m run-rate 감소 | Tier-1 단일 공장의 전후 운영실적 | SEC 제출자료로 출처 추적성은 높음. 여러 개선조치의 결합효과 |
 | KPMG Tier-1 사례 | PF -75%, 첫해 $12m 절감, “10% inventory offset” | 익명 자동차 시트 공급업체 변혁사례 | 프로젝트 사례. 통제군·원자료 미공개 |
-| DENSO / Blue Yonder | 긴급운송 건당 평균 -25% | 긴급운송 가격선택·입찰 | 단가 절감. 긴급운송 발생률 감소는 아님 |
 | Satuerca | 재고 -30%, 생산능력 +20% | DDMRP 운영사례 | 전후 수치. 분모·기간·대조군 미공개 |
-| Uber Freight Tier-1 | 비계획 운송 40%→6%, $2m 절감 | 계획 준수·운송사 수락률 | 비계획 운송은 PF와 다름. 비용분해 미공개 |
 | APQC | 8% / 12% 중앙값 | 서로 다른 전 산업 벤치마크 | 비교집단의 기술통계. 자동차 인바운드로 직접 이전 불가 |
 
-**결론:** 프리미엄 운송을 크게 줄인 자동차 공급업체 사례는 존재한다. 그러나 공개된 수치 대부분은 여러 운영개선의 결합효과이며, MMOG/LE 자체가 그 절감률을 만들었다는 독립적인 인과증거는 **not found**다. 따라서 75~85%를 우리 시뮬레이터의 기대효과로 두지 말고, 기준 정책·정보품질·재고정책·능력여유·긴급운송 가격선택을 각각 분리해 검증해야 한다. [S01, S24–S30]
+**결론:** 프리미엄 운송을 크게 줄인 자동차 공급업체 사례는 존재한다. 그러나 공개된 수치 대부분은 여러 운영개선의 결합효과이며, MMOG/LE 자체가 그 절감률을 만들었다는 독립적인 인과증거는 **not found**다. 따라서 75~85%를 우리 시뮬레이터의 기대효과로 두지 말고, 기준 정책·정보품질·재고정책·능력여유·운송 승인절차를 각각 분리해 검증해야 한다. [S01, S21–S25]
 
 ---
 
@@ -503,27 +462,27 @@ APQC 공개 벤치마크는 두 가지 다른 지표를 보여준다.
 - 주문 재배치와 생산 일정
 - 목적함수의 총비용 또는 서비스 수준
 
-Quetschlich, Moetz, Otto(2021), “Optimisation model for multi-item multi-echelon supply chains with nested multi-level products”, *European Journal of Operational Research*, 290(1), 144–158은 실제 자동차 공급망 사례를 바탕으로 다품목·다계층 공급망의 생산·재고·운송을 함께 모델링한다. 이 논문과 연결된 Mendeley Data 공개자료는 자동차 공급망의 노드·아크·제품·재고·기간별 수요·능력 데이터를 제공한다. [S31]
+Quetschlich, Moetz, Otto(2021), “Optimisation model for multi-item multi-echelon supply chains with nested multi-level products”, *European Journal of Operational Research*, 290(1), 144–158은 실제 자동차 공급망 사례를 바탕으로 다품목·다계층 공급망의 생산·재고·운송을 함께 모델링한다. 이 논문과 연결된 Mendeley Data 공개자료는 자동차 공급망의 노드·아크·제품·재고·기간별 수요·능력 데이터를 제공한다. [S26]
 
-이런 모델은 시뮬레이터의 생산능력·재고·운송 선택을 수학적으로 비교하는 데 유용하다. 그러나 해당 논문은 MMOG/LE 감사 절차나 프리미엄 운송 승인·책임귀속을 표준화한 구현물이 아니다. 논문의 목적함수에서 운송비를 다룬다고 해도 실제 기업의 승인번호, 원인코드, 고객 통보, 비용 청구 절차까지 자동으로 대체하지는 않는다. [S31]
+이런 모델은 시뮬레이터의 생산능력·재고·운송 선택을 수학적으로 비교하는 데 유용하다. 그러나 해당 논문은 MMOG/LE 감사 절차나 프리미엄 운송 승인·책임귀속을 표준화한 구현물이 아니다. 논문의 목적함수에서 운송비를 다룬다고 해도 실제 기업의 승인번호, 원인코드, 고객 통보, 비용 청구 절차까지 자동으로 대체하지는 않는다. [S26]
 
 ### 7.2 현장 운영이 추가로 요구하는 것
 
 실제 공급업체 지침과 ERP/TMS 업무문서에는 최적화 모델에서 흔히 생략되거나 단순화되는 업무가 포함된다.
 
-1. **예측과 확정 요구의 구분:** 비구속 예측과 확정 주문·출하요구를 서로 다른 신뢰수준으로 취급한다. [S16–S18]
-2. **계약상 회신시간:** 능력 부족을 언제까지 고객에게 알려야 하는지, 회신하지 않으면 수요를 수락한 것으로 보는지 등의 업무규칙이 있다. [S18]
-3. **사전 승인:** 긴급운송을 실행하기 전에 승인번호·책임자·사유·예상비용을 기록한다. [S20, S21]
-4. **원인별 비용 귀속:** 공급업체·고객·운송사·외부사건 중 누가 원인을 제공했는지 구분한다. [S18, S20]
-5. **실제 복구계획:** 일별 물량, 부분 납품, 교대조, 대체공장, 주말 생산, 백로그 해소와 담당자를 명시한다. [S17, S18]
-6. **정상복귀 조건:** 단순히 생산라인이 재가동되었다는 이유만으로 정상계획으로 돌아가지 않는다. 공급·품질·운송·인력의 안정성과 고객 확인을 본다. [S03, S10]
-7. **감사 가능성:** 누가 언제 어떤 데이터를 보고 판단했는지, 고객에게 언제 알렸는지, 누가 승인했는지 기록한다. [S03, S10, S21]
+1. **예측과 확정 요구의 구분:** 비구속 예측과 확정 주문·출하요구를 서로 다른 신뢰수준으로 취급한다. [S15–S17]
+2. **계약상 회신시간:** 능력 부족을 언제까지 고객에게 알려야 하는지, 회신하지 않으면 수요를 수락한 것으로 보는지 등의 업무규칙이 있다. [S17]
+3. **사전 승인:** 긴급운송을 실행하기 전에 승인번호·책임자·사유·예상비용을 기록한다. [S18]
+4. **원인별 비용 귀속:** 공급업체·고객·운송사·외부사건 중 누가 원인을 제공했는지 구분한다. [S16, S17]
+5. **실제 복구계획:** 일별 물량, 부분 납품, 교대조, 대체공장, 주말 생산, 백로그 해소와 담당자를 명시한다. [S16, S17]
+6. **정상복귀 조건:** 단순히 생산라인이 재가동되었다는 이유만으로 정상계획으로 돌아가지 않는다. 공급·품질·운송·인력의 안정성과 고객 확인을 본다. [S03, S08]
+7. **감사 가능성:** 누가 언제 어떤 데이터를 보고 판단했는지, 고객에게 언제 알렸는지, 누가 승인했는지 기록한다. [S03, S08, S18]
 
 ### 7.3 현장 시스템이 사용하는 계획 제약
 
-Oracle Fusion Cloud Supply Planning 문서는 생산능력·자원·공급업체 제약을 계획에 반영하고, 하드/소프트 제약을 구분하는 방법을 설명한다. 부족 시에는 조기 생산(prebuild), 대체 자원·공급처, 제약 초과(overload) 등을 이용해 계획을 조정한다. 이는 능력부족을 단순히 “생산 불가능”으로 처리하지 않고, 서비스·비용·제약의 우선순위에 따라 대안을 찾는 상용 계획시스템의 접근이다. [S22]
+Oracle Fusion Cloud Supply Planning 문서는 생산능력·자원·공급업체 제약을 계획에 반영하고, 하드/소프트 제약을 구분하는 방법을 설명한다. 부족 시에는 조기 생산(prebuild), 대체 자원·공급처, 제약 초과(overload) 등을 이용해 계획을 조정한다. 이는 능력부족을 단순히 “생산 불가능”으로 처리하지 않고, 서비스·비용·제약의 우선순위에 따라 대안을 찾는 상용 계획시스템의 접근이다. [S19]
 
-Infor Supplier Exchange는 별도의 Premium Freight 업무흐름을 제공한다. 즉, 계획 최적화와 긴급운송 승인·비용관리 업무는 실제 기업시스템에서 서로 연결되지만 별도 업무기능으로 관리될 수 있다. [S21, S22]
+Infor Supplier Exchange는 별도의 Premium Freight 업무흐름을 제공한다. 즉, 계획 최적화와 긴급운송 승인·비용관리 업무는 실제 기업시스템에서 서로 연결되지만 별도 업무기능으로 관리될 수 있다. [S18, S19]
 
 ### 7.4 우리 시뮬레이터에 적용할 차이
 
@@ -550,11 +509,11 @@ Infor Supplier Exchange는 별도의 Premium Freight 업무흐름을 제공한�
 | VDA 6.8 | 공급망 프로세스 감사와 L1~L7 구조 | Pocket Guide 공개, 전체 권고집 유료 | 공급망 프로세스 경계와 감사 구조 |
 | ISO 22301/22317/22318/22361 | 업무연속성·영향분석·공급망 연속성·위기관리 | 공식 개요 공개, 전체 표준 유료 | 위기관리 체계의 기준. 구체적인 자동차 부품별 수치는 없음 |
 
-Mendeley 데이터는 앞선 일반 조사본에서도 확인된 자료이므로 여기서는 재분석을 반복하지 않고, 실무 관점에서 공개 접근조건과 한계를 명시한다. 이 데이터는 자동차 공급망 네트워크의 생산·재고·능력 계획을 시험하는 데 유용하지만 실제 프리미엄 운송 청구액·승인사유·책임귀속 데이터는 **not found**다. [S31]
+Mendeley 데이터는 앞선 일반 조사본에서도 확인된 자료이므로 여기서는 재분석을 반복하지 않고, 실무 관점에서 공개 접근조건과 한계를 명시한다. 이 데이터는 자동차 공급망 네트워크의 생산·재고·능력 계획을 시험하는 데 유용하지만 실제 프리미엄 운송 청구액·승인사유·책임귀속 데이터는 **not found**다. [S26]
 
 ### 8.2 오픈소스 구현
 
-Timefold Solver Community Edition은 Apache License 2.0으로 공개된 Java/Kotlin 제약 최적화 라이브러리다. 차량경로, 작업장 일정, 직원근무표, 작업할당, 유지보수 일정 등의 문제를 모델링할 수 있다. Enterprise Edition은 상용 제품이다. [S32]
+Timefold Solver Community Edition은 Apache License 2.0으로 공개된 Java/Kotlin 제약 최적화 라이브러리다. 차량경로, 작업장 일정, 직원근무표, 작업할당, 유지보수 일정 등의 문제를 모델링할 수 있다. Enterprise Edition은 상용 제품이다. [S27]
 
 Timefold는 다음과 같은 용도로 우리 시뮬레이터와 연결할 수 있다.
 
@@ -564,7 +523,7 @@ Timefold는 다음과 같은 용도로 우리 시뮬레이터와 연결할 수 �
 - 위기 상황의 대체 작업·자원 배치
 - 제약별 점수와 위반 사유 기록
 
-그러나 Timefold 자체가 MMOG/LE 평가도구나 프리미엄 운송 승인 시스템은 아니다. 공급업체 통보, 위기 이력, 비용 귀속, 고객별 계약조건은 별도 도메인 모델과 업무흐름으로 구현해야 한다. [S32]
+그러나 Timefold 자체가 MMOG/LE 평가도구나 프리미엄 운송 승인 시스템은 아니다. 공급업체 통보, 위기 이력, 비용 귀속, 고객별 계약조건은 별도 도메인 모델과 업무흐름으로 구현해야 한다. [S27]
 
 Google OR-Tools, Stockpyl 등은 앞선 일반 조사본에서 이미 다루었으므로 이 보고서에서는 반복 설명하지 않는다. 이번 관점에서 새로 확인한 핵심은 “오픈소스 솔버가 현장 프로세스를 대신하지는 않으며, 실제 계약·승인·감사 데이터 모델을 별도로 구현해야 한다”는 점이다.
 
@@ -612,7 +571,7 @@ MMOG/LE 준수 여부 자체를 시뮬레이터가 인증한다고 주장하지 
 1. 공급업체·부품·기간별 수요예측과 확정 출하요구를 구분한다.
 2. 생산능력, 교대조, 설비가동, 셋업, 정비, 스크랩, 창고·용기·도크·운송능력을 비교한다.
 3. 능력 부족이 발견되면 고객·공급업체 통보 이벤트를 기록한다.
-4. 100%와 120% 능력 시나리오를 민감도 분석한다. 120%는 HARMAN/Tenneco 사례에서 온 테스트 값이지 표준값으로 고정하지 않는다.
+4. 100%와 120% 능력 시나리오를 민감도 분석한다. 120%는 HARMAN 사례에서 온 테스트 값이지 표준값으로 고정하지 않는다.
 5. 능력계획은 초기 실행 전과 새 수요·출하계획 갱신 시 수행한다. 이 시험에서는 일 단위 갱신을 사용할 수 있지만, 이는 시뮬레이션 설계값이며 산업 표준의 공통 주기는 아니다.
 
 **B. 위기관리 모듈**
@@ -711,10 +670,10 @@ d_i = Y_{\text{treatment},i}-Y_{\text{baseline},i}
 
 1. MMOG/LE를 배차 규칙으로 구현하지 말고, 능력계획·통보·위기대응·복구·사후검토의 운영 프레임으로 구현한다.
 2. 생산능력을 생산라인만으로 계산하지 않는다. 생산, 인력, 원자재, 포장, 용기, 창고, 도크, 운송, 하위 공급업체 중 병목이 되는 자원의 유효능력을 함께 본다.
-3. 100%/120% 능력확인과 3/5/7 DOH 재고 시나리오를 민감도 분석으로 사용한다. HARMAN·Tenneco·Plastic Omnium의 숫자를 보편 기준으로 고정하지 않는다.
+3. 100%/120% 능력확인과 3/5/7 DOH 재고 시나리오를 민감도 분석으로 사용한다. HARMAN·Plastic Omnium의 숫자를 보편 기준으로 고정하지 않는다.
 4. 위기 시 TTS/TTR을 계산하고, 프리미엄 운송은 승인·원인코드·책임자·예상비용·실제비용을 남긴다.
 5. 프리미엄 운송비를 기존 트럭비용과 분리하고, 표준 운송 대비 추가비용으로 계산해 이중계산을 막는다.
-6. 프리미엄 운송 발생률과 건당 단가를 별도 KPI로 둔다. DENSO 사례는 건당 단가 절감, Adient 사례는 발생비용 감소, Uber 사례는 비계획 운송 비중 개선으로 서로 다른 지표다.
+6. 프리미엄 운송 발생률과 건당 추가비용을 별도 KPI로 둔다. Adient의 프리미엄 운송 감소와 KPMG의 비용 절감은 서로 다른 기업·범위의 사례다.
 7. 평균 재고와 DOH를 함께 측정한다. 재고를 줄이는 정책이 정지·지각 비용을 높이는지 반드시 확인한다.
 8. 8.6일 시뮬레이션은 단기 위기·운송·재고 소진을 비교하는 데 적합하지만, 26주 공급약속이나 연간 생산능력 계획의 장기 효과를 직접 검증하기에는 짧다. 장기 계획은 초기 조건과 공급능력 약속으로 주입하고, 장기 재고정책의 효과를 검증하려면 시뮬레이션 기간을 늘린 별도 실험이 필요하다.
 9. 다섯 보드의 특정 실제 공장 운영을 공개자료로 보정했다고 주장하지 않는다. 공개된 공급업체 지침은 운영 패턴과 실험 범위의 참고값으로 사용한다.
@@ -725,14 +684,14 @@ d_i = Y_{\text{treatment},i}-Y_{\text{baseline},i}
 |---|---|
 | 예측·확정 출하요구를 구분하고 능력 한계 초과를 고객에게 알림 | MMOG/LE V6 기준 3.2.2.1: https://www.odette.org/mmognp/mmog_compare_v5_v6.pdf |
 | 생산·물류·창고·용기 능력을 함께 관리 | MMOG/LE V6 기준 3.2.2.2: https://www.odette.org/mmognp/mmog_compare_v5_v6.pdf ; VDA 6.8: https://www.vda.de/en/press/press-releases/2024/241206_PM_QMC_Volume_6_8 |
-| 위기 계획에 통보·시험·연례검토·교육 포함 | IATF SI 3: https://www.iatfglobaloversight.org/wp/wp-content/uploads/2024/11/IATF-16949-SIs-Nov-2024.pdf |
+| 위기 계획에 통보·시험·연례검토·교육 포함 | IATF 16949 SI 자료: https://www.iatfglobaloversight.org/iatf-169492016/ |
 | 공급망 연속성·업무영향분석 체계화 | ISO 22317: https://www.iso.org/standard/79000.html ; ISO 22318: https://www.iso.org/standard/79001.html ; ISO 22361: https://www.iso.org/standard/50267.html |
-| 120% 능력여유는 민감도 분석으로 사용 | HARMAN: https://www.harman.com/sites/default/files/2024-03/HARMAN_Automotive_Supplier_Logistics_Manual.pdf ; Tenneco: https://www.tenneco.com/content/dam/tenneco/documents/suppliers/Tenneco%20Supplier%20PPAP%20Guidelines.pdf |
+| 120% 능력여유는 민감도 분석으로 사용 | HARMAN: https://www.harman.com/sites/default/files/2024-03/HARMAN_Automotive_Supplier_Logistics_Manual.pdf |
 | 5 DOH·1주 원자재는 계약 사례로만 사용 | Plastic Omnium Lighting: https://www.plasticomnium.com/wp-content/uploads/2023/10/PO-Lighting-Supplier-Requirements-Manual-Rev04.pdf |
-| 프리미엄 운송 승인·책임·예상/실제비용 기록 | Infor Supplier Exchange: https://docs.infor.com/se/2026.10/en-us/se/secuhelp/premiumfreightoverview.html ; DENSO 운송지침: https://www.densomfg.com/wp-content/uploads/2016/05/DENSO-North-America-Transportation-Guide-Rev2.pdf |
+| 프리미엄 운송 승인·책임·예상/실제비용 기록 | Infor Supplier Exchange: https://docs.infor.com/se/2026.10/en-us/se/secuhelp/premiumfreightoverview.html |
 | 프리미엄 운송 추가비용을 별도 장부화 | APQC 정의: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/premium-freight-charges-percentage |
-| 건당 긴급운송 가격 최적화와 발생률을 분리 | DENSO / Blue Yonder: https://blueyonder.com/customers/denso |
-| 프리미엄 운송·재고 절감률을 무조건 목표값으로 채택하지 않음 | AIAG: https://www.aiag.org/expertise-areas/supply-chain-management/materials-management/%28mmog-le%29-global-materials-management-operations-guideline ; Adient SEC: https://www.sec.gov/Archives/edgar/data/1670541/000119312520047312/d893486dex991.htm ; APQC: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/expedited-costs-percentage-freight-cost |
+| 프리미엄 운송·재고 절감률을 무조건 목표값으로 채택하지 않음 | AIAG: https://www.aiag.org/expertise-areas/supply-chain-management/materials-management/%28mmog-le%29-global-materials-management-operations-guideline ; Adient SEC: https://www.sec.gov/Archives/edgar/data/1670541/000119312519105728/d667216dex993.htm ; APQC: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/expedited-costs-percentage-freight-cost |
+| 공급망 계획·재고·능력 모델의 공개 검증 | Quetschlich et al. EJOR / Mendeley Data: https://doi.org/10.1016/j.ejor.2020.08.005 ; https://data.mendeley.com/datasets/pr3sdy5vp3/1 |
 | 일정·경로 최적화 솔버를 별도 구현에 활용 | Timefold Community Edition Apache 2.0: https://github.com/TimefoldAI/timefold-solver ; https://timefold.ai/license |
 
 ---
@@ -778,95 +737,70 @@ URL: https://webshop.vda.de/QMC/en/volume-06-part-8_122024_eng
 자료 유형: VDA 6.8 프로세스 요소를 요약한 공개 Pocket Guide.  
 URL: https://www.vdachina.com.cn/upload/20241206/Pocket%20Guide%20VDA-Band%206.8_EN.pdf
 
-**[S08] VDA QMC. Volume 2 — Production Process and Product Approval (PPA), 7th revised edition, September 2026.**  
-발행연도: 2026년 9월 개정판.  
-자료 유형: VDA 공식 웹숍 제품·접근조건.  
-URL: https://webshop.vda.de/QMC/en/volume-02-ppa_092026
-
-**[S09] VDA QMC. VDA 2 Yellow Volume, 7th Edition 2025, English public PDF.**  
-발행연도: 2026년 1월 공개본.  
-자료 유형: 이전 공개판 PDF. 2026년 9월 개정판과 동일하다고 가정하지 않음.  
-URL: https://vda-qmc.de/wp-content/uploads/2026/01/VDA-2_Yellow-Volume_7th-edition-2025.pdf
-
 ### B. IATF와 ISO
 
-**[S10] International Automotive Task Force. IATF 16949:2016 Sanctioned Interpretations, November 2024.**  
-발행연도: 2024년 11월 공개본; SI 3은 6.1.2.3 Contingency Plans에 대한 해석.  
-자료 유형: IATF 공식 해석 PDF.  
-URL: https://www.iatfglobaloversight.org/wp/wp-content/uploads/2024/11/IATF-16949-SIs-Nov-2024.pdf
-
-**[S11] International Automotive Task Force. IATF 16949:2016 Sanctioned Interpretations page.**  
+**[S08] International Automotive Task Force. IATF 16949:2016 — Sanctioned Interpretations and FAQ.**  
 발행연도: 지속 갱신 웹페이지.  
-자료 유형: 최신 SI 목록과 개정 공지.  
-URL: https://www.iatfglobaloversight.org/iatf-169492016/iatf-169492016-sis/
+자료 유형: IATF 공식 SI/FAQ 자료. 6.1.2.3 Contingency Plans의 SI 3 및 후속 업데이트 확인용.  
+URL: https://www.iatfglobaloversight.org/iatf-169492016/
 
-**[S12] ISO. ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements.**  
+**[S09] ISO. ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements.**  
 발행연도: 2019, 2024 amendment 정보 포함.  
 자료 유형: 국제표준 공식 카탈로그.  
 URL: https://www.iso.org/standard/75106.html
 
-**[S13] ISO. ISO/TS 22317:2021 — Security and resilience — Business impact analysis — Guidelines.**  
+**[S10] ISO. ISO/TS 22317:2021 — Security and resilience — Business impact analysis — Guidelines.**  
 발행연도: 2021.  
 자료 유형: 국제표준 공식 카탈로그.  
 URL: https://www.iso.org/standard/79000.html
 
-**[S14] ISO. ISO/TS 22318:2021 — Security and resilience — Business continuity management systems — Guidelines for supply chain continuity.**  
+**[S11] ISO. ISO/TS 22318:2021 — Security and resilience — Business continuity management systems — Guidelines for supply chain continuity.**  
 발행연도: 2021.  
 자료 유형: 국제표준 공식 카탈로그.  
 URL: https://www.iso.org/standard/79001.html
 
-**[S15] ISO. ISO 22361:2022 — Security and resilience — Crisis management — Guidelines.**  
+**[S12] ISO. ISO 22361:2022 — Security and resilience — Crisis management — Guidelines.**  
 발행연도: 2022.  
 자료 유형: 국제표준 공식 카탈로그.  
 URL: https://www.iso.org/standard/50267.html
 
-**[S16] ISO. ISO 22400-2:2014 — Automation systems and integration — Key performance indicators (KPIs) for manufacturing operations management.**  
+**[S13] ISO. ISO 22400-2:2014 — Automation systems and integration — Key performance indicators (KPIs) for manufacturing operations management.**  
 발행연도: 2014.  
 자료 유형: 국제표준 공식 카탈로그.  
 URL: https://www.iso.org/standard/54497.html
 
 ### C. OEM·Tier-1 공급업체 운영지침
 
-**[S16] Schaeffler. Supplier Logistics Guideline (English).**  
+**[S15] Schaeffler. Supplier Logistics Guideline (English).**  
 발행연도: 공개 PDF에서 정확한 발행일 not found. 문서는 2020년 12월 버전과의 변경을 언급함.  
 자료 유형: Tier-1 공급업체 물류지침.  
 URL: https://www.schaeffler.kr/remotemedien/media/_shared_media_rwd/01_company_1/suppliers_4/set_of_rules/logistics_guideline_en.pdf
 
-**[S17] HARMAN Automotive. Supplier Logistics Manual.**  
+**[S16] HARMAN Automotive. Supplier Logistics Manual.**  
 발행연도: 2024년 3월.  
 자료 유형: 자동차 직접자재 공급업체 물류·능력·위기·특별운송 지침.  
 URL: https://www.harman.com/sites/default/files/2024-03/HARMAN_Automotive_Supplier_Logistics_Manual.pdf
 
-**[S18] Plastic Omnium Lighting. Supplier Requirements Manual, Rev.04.**  
+**[S17] Plastic Omnium Lighting. Supplier Requirements Manual, Rev.04.**  
 발행연도: 2023-10-24.  
 자료 유형: 사업부별 공급업체 요구사항. 공개본에 Confidential 표시가 있으므로 재배포하지 않음.  
 URL: https://www.plasticomnium.com/wp-content/uploads/2023/10/PO-Lighting-Supplier-Requirements-Manual-Rev04.pdf
 
-**[S19] Tenneco. Supplier PPAP Guidelines.**  
-발행연도: 2024 공개본.  
-자료 유형: 공급업체 PPAP·생산능력계획 지침. 공개본에 Tenneco Confidential 표시가 있으므로 재배포하지 않음.  
-URL: https://www.tenneco.com/content/dam/tenneco/documents/suppliers/Tenneco%20Supplier%20PPAP%20Guidelines.pdf
-
-**[S20] DENSO North America. Transportation Guide, Revision 2.**  
-발행연도: 2016-05.  
-자료 유형: 자동차 공급업체 운송·긴급운송 책임·비용 지침.  
-URL: https://www.densomfg.com/wp-content/uploads/2016/05/DENSO-North-America-Transportation-Guide-Rev2.pdf
-
 ### D. 벤더 문서·기업 운영자료
 
-**[S21] Infor. Supplier Exchange 2026.10 — Premium Freight Overview and Authorization.**  
+**[S18] Infor. Supplier Exchange 2026.10 — Premium Freight Overview and Authorization.**  
 발행연도: 2026.10 문서 버전.  
 자료 유형: 프리미엄 운송 승인·추적·실제비용 업무시스템 문서.  
 URL: https://docs.infor.com/se/2026.10/en-us/se/secuhelp/premiumfreightoverview.html  
 상세 승인 필드: https://docs.infor.com/se/2026.10/en-us/se/secuhelp/pfaviewauthdetail.html
 
-**[S22] Oracle. Oracle Fusion Cloud Supply Planning — Capacity Constraints and Supply Planning.**  
+**[S19] Oracle. Oracle Fusion Cloud Supply Planning — Capacity Constraints and Supply Planning.**  
 발행연도: 2025–2026 문서 버전.  
 자료 유형: 하드/소프트 능력제약, 선행생산, 대체자원·공급처 등 상용 계획시스템 문서.  
 URL: https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25c/fascp/how-capacity-constraints-are-used-in-supply-planning.html  
 추가 문서: https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26b/fascp/overview-of-supply-planning.html
 
-**[S23] Volkswagen Group. Annual Report 2025 — Procurement and Risk Management.**  
+**[S20] Volkswagen Group. Annual Report 2025 — Procurement and Risk Management.**  
 발행연도: 2025.  
 자료 유형: 자동차 OEM의 공급업체 산업화, 생산능력 검증, 공급망 위기관리 공개 보고.  
 URL: https://annualreport2025.volkswagen-group.com/group-management-report/sustainable-value-enhancement/procurement.html  
@@ -874,50 +808,40 @@ URL: https://annualreport2025.volkswagen-group.com/group-management-report/susta
 
 ### E. 벤치마크·사례연구
 
-**[S24] APQC. Expedited Costs as a Percentage of Freight Cost, Measure 108919.**  
+**[S21] APQC. Expedited Costs as a Percentage of Freight Cost, Measure 108919.**  
 발행연도: 웹페이지 게시일 not found, 2026-11-29 확인.  
 자료 유형: 전 산업 벤치마크, 표본 5,211, 중앙값 12.0%.  
 URL: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/expedited-costs-percentage-freight-cost
 
-**[S25] APQC. Premium Freight Charges as a Percentage of Total Freight Charges, Measure 103083.**  
+**[S22] APQC. Premium Freight Charges as a Percentage of Total Freight Charges, Measure 103083.**  
 발행연도: 웹페이지 게시일 not found, 2026-11-29 확인.  
 자료 유형: 아웃바운드 운송 보조지표, 표본 1,964, 중앙값 8.0%.  
 URL: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/premium-freight-charges-percentage
 
-**[S26] Adient plc. Operations Update, SEC Exhibit 99.1.**  
-발행연도: 2020년 2월 SEC 제출.  
-자료 유형: 자동차 Tier-1 기업의 FY19 프리미엄 운송 전후 성과 보고.  
-URL: https://www.sec.gov/Archives/edgar/data/1670541/000119312520047312/d893486dex991.htm
+**[S23] Adient plc. Clanton Plant Turnaround Update, SEC Exhibit 99.3.**  
+발행연도: 2019년 SEC 제출.  
+자료 유형: 자동차 Tier-1 단일 공장의 프리미엄 운송·생산 안정화 전후 성과 보고.  
+URL: https://www.sec.gov/Archives/edgar/data/1670541/000119312519105728/d667216dex993.htm
 
-**[S27] KPMG. Transforming a Tier 1 Automotive Seating Supplier’s Supply Chain.**  
+**[S24] KPMG. Supply Chain Transformation — Industrial Automotive Supplier.**  
 발행연도: 공개 페이지의 발행일 not found.  
 자료 유형: 익명 Tier-1 자동차 시트 공급업체의 공급망 변혁 사례.  
-URL: https://kpmg.com/us/en/case-studies/2020/05/transforming-a-tier-1-automotive-seating-supplier.html
+URL: https://kpmg.com/us/en/how-we-work/client-stories/supply-chain-transformation-industrial-auto-supplier.html
 
-**[S28] Blue Yonder. DENSO Customer Case — Expedite Freight / Carrier Network Optimization.**  
-발행연도: 공개 사례의 발행일 not found.  
-자료 유형: 긴급운송 입찰·운송사 네트워크 최적화 사례.  
-URL: https://blueyonder.com/customers/denso
-
-**[S29] Demand Driven Technologies. Satuerca Customer Case Study.**  
+**[S25] Demand Driven Technologies. Satuerca Customer Case Study.**  
 발행연도: 페이지에 2020 copyright 표기, 사례 발행일 not found.  
 자료 유형: 자동차 부품업체의 DDMRP 재고·능력 개선 사례.  
 URL: https://www.demanddriventech.com/customer-stories/satuerca/
 
-**[S30] Uber Freight. Tier-1 Automotive Manufacturer Cuts Unplanned Shipments by 34 Percent.**  
-발행연도: 2025-11-12.  
-자료 유형: 자동차 Tier-1 운송계획·운송사 수락률 개선 사례.  
-URL: https://www.uberfreight.com/en-US/resources/case-studies/tier-1-automotive-manufacturer-cuts-unplanned-shipments-by-34-percent
-
 ### F. 논문·공개 데이터·오픈소스
 
-**[S31] Quetschlich, Mathias; Moetz, André; Otto, Boris. (2021). “Optimisation model for multi-item multi-echelon supply chains with nested multi-level products.” European Journal of Operational Research, 290(1), 144–158.**  
+**[S26] Quetschlich, Mathias; Moetz, André; Otto, Boris. (2021). “Optimisation model for multi-item multi-echelon supply chains with nested multi-level products.” European Journal of Operational Research, 290(1), 144–158.**  
 자료 유형: 실제 자동차 공급망 사례 기반 다품목·다계층 공급망 최적화 논문.  
-DOI: https://doi.org/10.1016/j.ejor.2020.08.045  
+DOI: https://doi.org/10.1016/j.ejor.2020.08.005  
 연결 데이터: Moetz, André; Quetschlich, Mathias; Otto, Boris. Mendeley Data, V1, 2020. CC BY 4.0.  
 URL: https://data.mendeley.com/datasets/pr3sdy5vp3/1
 
-**[S32] TimefoldAI. Timefold Solver Community Edition.**  
+**[S27] TimefoldAI. Timefold Solver Community Edition.**  
 발행연도: 지속 개발 중인 오픈소스 프로젝트, 특정 논문 발행연도 해당 없음.  
 자료 유형: Java/Kotlin 제약 최적화 라이브러리, Apache License 2.0. Enterprise Edition은 상용.  
 URL: https://github.com/TimefoldAI/timefold-solver  
