@@ -1154,10 +1154,11 @@ E_{\mathrm{event}}\le1
 ### 기계학습 체크포인트·하이브리드 디지털 트윈
 
 11. Holt, S., Liu, Y., van der Schaar, M. (2024). “Automatically Learning Hybrid Digital Twins of Dynamical Systems.” NeurIPS 2024.  
-    Proceedings: https://proceedings.neurips.cc/paper_files/paper/2024/hash/849b84c0038e5856f2887e5bfe6ced41-Abstract-Conference.html  
+    Proceedings: https://proceedings.nips.cc/paper_files/paper/2024/hash/849b84c0038e5856f2887e5bfe6ced41-Abstract-Conference.html  
+    DOI: https://doi.org/10.52202/079017-2304  
     Code: https://github.com/samholt/HDTwinGen
 
-12. Sun, M. et al. (2025). “LLMTailor: A Layer-wise Tailoring Tool for Efficient Checkpointing of Large Language Models.” PDSW 2025.  
+12. Sun, M., Huang, X., Guo, L., Tallent, N. R., Sato, K., Dai, D. (2025). “LLMTailor: A Layer-wise Tailoring Tool for Efficient Checkpointing of Large Language Models.” PDSW 2025.  
     DOI: https://doi.org/10.1145/3731599.3767515  
     Code: https://github.com/SunMinqiu/LLMTailor
 
@@ -1215,7 +1216,7 @@ E_{\mathrm{event}}\le1
 | 경계 입력의 마지막 두 샘플·보간 계수·입력 cursor를 저장하고 미래 측정값을 사용하지 않는다. | TensorFlow iterator checkpoint: https://www.tensorflow.org/guide/data#checkpointing ; Event Sourcing: https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing |
 | 측정 기반 setpoint 판단에는 물리 상태와 별도로 추정 평균·공분산·물성 파라미터의 믿음 상태를 저장한다. | POMDP: https://doi.org/10.1111/2041-210X.13692 ; H-DEKF: https://doi.org/10.1016/j.ymssp.2025.112469 |
 | 저장량 최적화는 AD·의존성 분석으로 후보를 찾되, 모든 이벤트 분기에서 영향이 없음을 검증한 뒤 적용한다. | AutoCheck: https://arxiv.org/abs/2408.06082 ; AD checkpoint: https://doi.org/10.1109/SCW63240.2024.00056 |
-| 공개 이벤트 모델을 이용해 bouncing-ball과 다중 점프 시험을 만들고, 최종적으로 porous drying + recirculating loop에서 질량·에너지 보존까지 확인한다. | HiLQE: https://doi.org/10.1109/LRA.2025.3540387 ; H-DEKF: https://doi.org/10.1016/j.ymssp.2025.112469 |
+| 공개 이벤트 모델로 bouncing-ball과 다중 점프 시험을 만들고, 공정 held-out에서 질량·에너지 보존을 별도로 확인한다. | HiLQE: https://doi.org/10.1109/LRA.2025.3540387 ; H-DEKF의 상태·파라미터 추정 참고: https://doi.org/10.1016/j.ymssp.2025.112469 |
 | 재시작 검증을 독립 실험 정확도 검증과 분리한다. restart가 수치적으로 일관되어도 물리 모델이 실제 공정을 정확히 예측한다는 뜻은 아니다. | H-DEKF의 온라인 추정·파라미터 적응 결과: https://doi.org/10.1016/j.ymssp.2025.112469 |
 
 **최종 판단:** 지금의 30초 실행 후 정확 복원 시험은 좋은 출발점이지만, 이벤트 직전·직후의 적분기 이력·이벤트 큐·경계 보간 버퍼를 포함한 결합 솔버 재시작까지 검증한 증거는 아니다. 다음 검증 단계는 새 물리 모델을 추가하는 것보다 먼저, full-state checkpoint와 이벤트 근접 재시작 회귀 시험을 독립된 기능으로 확립하는 것이다.
