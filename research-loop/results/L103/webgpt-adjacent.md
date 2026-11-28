@@ -352,7 +352,7 @@ D_deck=max_t ||p_pallet(t)−p_deck(t)−(p_pallet(0)−p_deck(0))|| [m] (트레
 | False-safe rate | 실제 실패인데 예측 pass인 건 / 실제 실패 건 | 실물 holdout 실패 사례 수; 0이면 not applicable |
 | False-reject rate | 실제 통과인데 예측 fail인 건 / 실제 통과 건 | 실물 holdout 통과 사례 수 |
 | Unknown fraction | 입력/모델범위 부족으로 미판정인 건 / 전체 요청 검사 건 | 방향·상태·화물 그룹별 관측수 |
-| MAE_D | Σ |D_pred−D_obs| / n | 동기화·동일 정의로 비교 가능한 시험 n개, mm |
+| MAE_D | Σ abs(D_pred−D_obs) / n | 동기화·동일 정의로 비교 가능한 시험 n개, mm |
 | RMSE_D | sqrt(Σ(D_pred−D_obs)²/n) | 동위의 시험 n개, mm |
 | Worst residual | min over k, d, group of R_s or R_t | 힘[N]과 모멘트[N·m]를 서로 섞지 않음 |
 | Stop-feasible rate | 모든 필수 조건을 만족한 출발 상태 수 / 출발 판정 요청 상태 수 | 화물 없는 정상 출발과 미판정 처리 규칙을 사전에 고정 |
