@@ -1,162 +1,162 @@
-# 연구 대기열 현황 (2026-11-28 22:47 KST)
+# 연구 대기열 현황 (2026-11-29 08:11 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
-| C101 | collected | 압축기 부하·무부하 사이클의 비에너지 |  |  | astra.md · webgpt.md |
-| C102 | collected | 순환 냉각기의 부분 부하 성능과 전력 |  |  | astra.md · webgpt.md |
-| C103 | collected | 배기 세정기의 제거율과 압력손실 |  |  | astra.md · webgpt.md |
-| C104 | collected | 청정실 평균값을 국소 온습도 대신 쓸 수 있는 조건 |  |  | astra.md · webgpt.md |
-| C105 | collected | 공장 맵의 공조 에너지와 청정도 절충 |  |  | astra.md · webgpt.md |
-| D101 | collected | 유지보수 변경에서 다시 검토할 개발 단계 고르기 |  |  | astra.md · webgpt.md |
-| D102 | collected | 시험 통과와 채택 결정이 분리된 기록의 감사 |  |  | astra.md · webgpt.md |
-| D103 | collected | 지식 그래프 적재 영수증과 종단 질의의 검증력 |  |  | astra.md · webgpt.md |
-| D104 | collected | 호출 경로가 누락된 개발 도구의 사용률 추정 |  |  | astra.md · webgpt.md |
-| E101 | collected | 원인별 균등 표본을 운영 분포로 환산하기 |  |  | astra.md · webgpt.md |
-| E102 | collected | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  | astra.md · webgpt.md |
-| E103 | collected | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  | astra.md · webgpt.md |
-| E104 | collected | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  | astra.md · webgpt.md |
-| F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F03 | collected | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F04 | collected | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F05 | collected | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F06 | collected | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| F101 | collected | 유사 공정 파형의 정렬과 패턴 구별 |  |  | astra.md · webgpt.md |
-| F102 | collected | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  | astra.md · webgpt.md |
-| F103 | collected | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  | astra.md · webgpt.md |
-| F104 | collected | 원인 확률 트리의 교정과 복수 고장 |  |  | astra.md · webgpt.md |
-| F105 | collected | 관리값 권고의 비용과 공정 편차 |  |  | astra.md · webgpt.md |
-| F106 | collected | 간접 정비 레버가 영향을 주기까지의 시차 |  |  | astra.md · webgpt.md |
-| G101 | collected | 난이도별 계약 성공률과 별점의 교정 |  |  | astra.md · webgpt.md |
-| G102 | collected | 경제 제재가 플레이를 막는 임계점 |  |  | astra.md · webgpt.md |
-| G103 | collected | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  | astra.md · webgpt.md |
-| G104 | collected | 보호구를 착용한 NPC의 확인·곤란 표정 식별 |  |  | astra.md · webgpt.md |
-| G105 | collected | 미션 도움말이 실제 가능한 다음 행동을 고르는지 평가 |  |  | astra.md · webgpt.md |
+| C101 | collected | 압축기 부하·무부하 사이클의 비에너지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| C102 | collected | 순환 냉각기의 부분 부하 성능과 전력 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| C103 | collected | 배기 세정기의 제거율과 압력손실 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| C104 | collected | 청정실 평균값을 국소 온습도 대신 쓸 수 있는 조건 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| C105 | collected | 공장 맵의 공조 에너지와 청정도 절충 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| D101 | collected | 유지보수 변경에서 다시 검토할 개발 단계 고르기 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| D102 | collected | 시험 통과와 채택 결정이 분리된 기록의 감사 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| D103 | collected | 지식 그래프 적재 영수증과 종단 질의의 검증력 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| D104 | collected | 호출 경로가 누락된 개발 도구의 사용률 추정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| E101 | collected | 원인별 균등 표본을 운영 분포로 환산하기 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| E102 | collected | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| E103 | collected | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| E104 | collected | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F03 | collected | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F04 | collected | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F05 | collected | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F06 | collected | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F101 | collected | 유사 공정 파형의 정렬과 패턴 구별 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F102 | collected | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F103 | collected | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F104 | collected | 원인 확률 트리의 교정과 복수 고장 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F105 | collected | 관리값 권고의 비용과 공정 편차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| F106 | collected | 간접 정비 레버가 영향을 주기까지의 시차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| G101 | collected | 난이도별 계약 성공률과 별점의 교정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| G102 | collected | 경제 제재가 플레이를 막는 임계점 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| G103 | collected | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| G104 | collected | 보호구를 착용한 NPC의 확인·곤란 표정 식별 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| G105 | collected | 미션 도움말이 실제 가능한 다음 행동을 고르는지 평가 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | H1 | collected | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | H2 | collected | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | H3 | collected | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
-| K101 | collected | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  | astra.md · webgpt.md |
-| K102 | collected | 관측 누락을 지식 그래프에 기록하는 방법 |  |  | astra.md · webgpt.md |
-| K103 | collected | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  | astra.md · webgpt.md |
-| K104 | collected | 문장별 인용이 실제 주장을 뒷받침하는지 평가 |  |  | astra.md · webgpt.md |
-| K105 | collected | 옛 용어의 단방향 검색 확장이 정밀도에 미치는 영향 |  |  | astra.md · webgpt.md |
-| L101 | collected | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5625-72b8-83ee-86ac-939c57cfa18c | astra.md · webgpt.md |
-| L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5697-bb6c-83ec-9d18-8d4efd5a37f8 | astra.md · webgpt.md |
-| L103 | collected | 고박에 필요한 마찰·가속도 가정 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56b5-3bcc-83ec-aca0-82329e132174 | astra.md · webgpt.md |
-| L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56e6-fe2c-83ec-bedb-f3dc4bf75359 | astra.md · webgpt.md |
-| M101 | collected | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  | astra.md · webgpt.md |
-| M102 | collected | 최종 조립의 체결 작업량과 재작업 |  |  | astra.md · webgpt.md |
-| M103 | collected | 구동계 탑재의 정렬 오차와 조립 시간 |  |  | astra.md · webgpt.md |
-| M104 | collected | 전극 슬러리 혼합 동력과 균질화 시간 |  |  | astra.md · webgpt.md |
-| M105 | collected | 전지 권취 장력과 층 정렬 오차 |  |  | astra.md · webgpt.md |
-| M106 | collected | 선삭의 절삭 동력과 재료 제거율 |  |  | astra.md · webgpt.md |
-| M107 | collected | 자용로의 정광 물질수지와 열수지 |  |  | astra.md · webgpt.md |
-| M108 | collected | 전극 코팅의 건조 부하와 잔류 용매 |  |  | astra.md · webgpt.md |
-| M109 | collected | 4단 압연의 패스별 하중과 두께 |  |  | astra.md · webgpt.md |
-| M110 | collected | 기어 호빙의 절삭 시간과 칩 부하 |  |  | astra.md · webgpt.md |
-| M111 | collected | 부품 키트 누락과 조립 완료 시간 |  |  | astra.md · webgpt.md |
-| M112 | collected | 금속 열처리의 냉각 곡선과 경도 |  |  | astra.md · webgpt.md |
-| M113 | collected | 프레스 스트로크의 성형력과 유압 에너지 |  |  | astra.md · webgpt.md |
-| M114 | collected | 사출 성형의 냉각 시간과 잔류 변형 |  |  | astra.md · webgpt.md |
-| M115 | collected | 고로 축소 모델의 쇳물·슬래그·가스 수지 |  |  | astra.md · webgpt.md |
-| M116 | collected | 레이저 절단 속도와 절폭·보조 가스 소모 |  |  | astra.md · webgpt.md |
-| M117 | collected | 정량 충전의 차단 지연과 충전량 분산 |  |  | astra.md · webgpt.md |
-| M118 | collected | 팔레트 직선 이송의 이동 시간과 정지 오차 |  |  | astra.md · webgpt.md |
-| M119 | collected | 갠트리 동시축 이동과 정착 시간 |  |  | astra.md · webgpt.md |
-| M120 | collected | 픽앤플레이스의 흡착 유지와 이송 성공률 |  |  | astra.md · webgpt.md |
-| M121 | collected | 로봇 아크 용접의 입열과 비드 단면 |  |  | astra.md · webgpt.md |
-| M122 | collected | 다단 신선의 단면 감소와 다이별 동력 |  |  | astra.md · webgpt.md |
-| M123 | collected | 스크루 압출의 토출량과 다이 압력 |  |  | astra.md · webgpt.md |
-| M124 | collected | 표면실장의 부품 위치 오차와 후속 공정 경계 |  |  | astra.md · webgpt.md |
-| M125 | collected | 분사 도장의 층별 전착 효율과 습도막 두께 |  |  | astra.md · webgpt.md |
-| M126 | collected | 부품 표면 세정 후 잔류 오염과 부착력 |  |  | astra.md · webgpt.md |
-| M127 | collected | 부품 제전의 전위 감쇠와 이온 균형 |  |  | astra.md · webgpt.md |
-| M128 | collected | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  | astra.md · webgpt.md |
-| M129 | collected | 임시 건조와 본 건조의 경화도 판정 |  |  | astra.md · webgpt.md |
-| M130 | collected | 도장품 냉각의 재도장·취급 가능 온도 |  |  | astra.md · webgpt.md |
-| P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| P02 | collected | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| P04 | collected | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| P05 | collected | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
-| P101 | collected | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  | astra.md · webgpt.md |
-| P102 | collected | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  | astra.md · webgpt.md |
-| P103 | collected | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  | astra.md · webgpt.md |
-| P104 | collected | 석고 가습 뒤 탈착 시 수분 이력의 복원 |  |  | astra.md · webgpt.md |
-| P105 | collected | 중간 저장 뒤 연성 해석기의 상태 복원 |  |  | astra.md · webgpt.md |
-| P106 | collected | 재순환 건조의 시간 가변 급기 조건 시험 |  |  | astra.md · webgpt.md |
-| Q01 | collected | 차가 하차지에 머물 때 상하차 자리 혼잡 — 빈 복귀를 없애도 가용 차가 안 느는 이유 | 20261128004828-3zo8 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1b78-0918-83ec-83c8-7a78f7f28ca1 | grok.md · webgpt.md |
-| Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt.md |
-| Q03 | collected | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
-| Q04 | collected | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
-| Q101 | collected | 수요 사전 통보와 예측 오차의 분리 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a554d-1d40-83ee-a2a4-a320a5fa7229 | astra.md · webgpt.md |
-| Q102 | collected | 주문 배치가 상류 변동을 키우는 조건 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55b0-bb78-83ee-8fe0-1b766a547fef | astra.md · webgpt.md |
-| Q103 | collected | 이중 공급처의 리드타임과 주문 분할 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55be-23c4-83ee-91ee-710f80217aaf | astra.md · webgpt.md |
-| Q104 | collected | 순회 검토와 연속 검토의 재고 기준 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55f2-84b0-83ee-abb8-3d9aa3a5b4f9 | astra.md · webgpt.md |
-| Q105 | collected | 공용기 회수 실패와 순환 재고 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55ff-a9c0-83e8-8504-961ef079c59c | astra.md · webgpt.md |
-| Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt.md |
-| Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt.md |
-| Q108 | collected | 세트 완성 점수를 켰더니 쏠림은 풀리는데 조립 정지 총량이 안 주는 까닭과 다음 처방 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a78d6-979c-83ec-8da9-a2e9554afbfb | webgpt.md |
-| Q109 | collected | 상류 보충에 값을 매기는 재고 보호(커버리지) 점수 |  |  | webgpt.md |
-| Q110 | collected | 트럭 시간 · 단계별 재고의 쌍대가격(유량 LP)으로 배차 점수 만들기 |  |  | webgpt.md |
-| Q111 | collected | 공용 차량 물류 시뮬레이션의 교착 · 우선순위 기아 탐지와 예방 |  |  | webgpt.md |
-| Q112 | collected | 지각 비용이 있는 확률적 차량 대수 결정과 한계 이득이 꺾이는 곳 |  |  | webgpt.md |
-| Q113 | collected | 유한 지평 시뮬레이션의 끝 효과 — 열린 주문 · 재공 · 기말 재고를 장부에 넣는 법 |  |  | webgpt.md |
-| Q114 | collected | 빈 차 재배치 — 머무름 · 차고 복귀 · 미리 옮기기 |  |  | webgpt.md |
-| Q115 | collected | 정책이 사건 순서를 바꿀 때의 공통 난수 맞추기 |  |  | webgpt.md |
-| Q116 | collected | 부품 보완성이 있는 동적 배차의 근사 동적계획 — 결정 뒤 상태와 가치 함수 |  |  | webgpt.md |
-| Q117 | collected | 자동차 조달 물류 — 순회 집하 · 직송 · 환적이 각각 이기는 조건 |  |  | webgpt.md |
-| Q118 | collected | 도크와 트럭 중 무엇이 병목인지 가리는 법과 도크 예약 |  |  | webgpt.md |
-| Q119 | collected | 운전 시간 규정(EU 561/2006)이 배차 최적화와 실효 용량에 주는 영향 |  |  | webgpt.md |
-| Q120 | collected | 조립 가능 수량(clear-to-build) · 짝 맞춘 세트 지표와 짝 안 맞는 재고 |  |  | webgpt.md |
-| Q121 | collected | 생산 · 물류 시뮬레이션에서 옮겨 다니는 병목을 찾는 법 |  |  | webgpt.md |
-| Q122 | collected | 정책 채택 판정의 보호 지표 — 비열등 한계와 「새 막힘」 규칙 |  |  | webgpt.md |
-| Q123 | collected | 학습 기반 배차(강화학습)의 실제 근거 — 이기는 기준선과 실패 방식 |  |  | webgpt.md |
-| Q124 | collected | 물류 시뮬레이션(디지털 트윈) 타당성 확인 — 현장이 받아들이는 오차 |  |  | webgpt.md |
-| Q125 | collected | 순서 납입(JIS) 호출에서 세트 중 한 부품이 늦을 때 — 통째로 잠그나 쪼개나 |  |  | webgpt.md |
-| Q126 | collected | 납입 계획의 확정 구간과 예측 구간 — 운송 용량은 어느 수량으로 잡나 |  |  | webgpt.md |
-| Q127 | collected | 서플라이어 파크 — 라인 옆 버퍼의 하한 · 상한과 2시간마다 다시 짜는 배송 |  |  | webgpt.md |
-| Q128 | collected | 특송(프리미엄 프레이트) 승인 — 언제 쓰고 누가 내고 정지 비용의 몇 배까지인가 |  |  | webgpt.md |
-| Q129 | collected | 야드 · 도크 순서 시스템 — 슬롯 준수와 라인 커버 중 무엇이 먼저인가 |  |  | webgpt.md |
-| Q130 | collected | 컨트롤 타워의 예외 우선순위 — 생산 연속성과 운임이 같이 뜰 때 |  |  | webgpt.md |
-| Q131 | collected | MMOG/LE 의 용량 계획 · 위기 관리 문항과 보고된 효과의 근거 수준 |  |  | webgpt.md |
-| Q132 | collected | 커버 기간(Reichweite)이 가장 짧은 부품 먼저 — 세트 완성과 부딪칠 때 |  |  | webgpt.md |
-| Q133 | collected | 백프레셔 · MaxWeight 스케줄링 — 조립(동기화) 제약과 공용 차량이 있는 망에서 |  |  | webgpt.md |
-| Q134 | collected | 끌어당기기 통제(CONWIP · POLCA · 간반) — 운송 용량이 모자란 다단계 공급에서 |  |  | webgpt.md |
-| Q135 | collected | 확률적 재고 경로 문제 — 보완 품목과 차량 대수 한도 |  |  | webgpt.md |
-| Q136 | collected | 보완성이 있는 온라인 자원 배분 — 원쌍대 알고리즘과 공정성 |  |  | webgpt.md |
-| Q137 | collected | 매트릭스 · 유연 생산의 부품 공급 동기화(2019 – 2026) |  |  | webgpt.md |
-| Q138 | collected | 우선순위 스케줄링의 기아 방지 — 에이징 · 최대 대기 보장 |  |  | webgpt.md |
-| S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt.md |
-| S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt.md |
-| S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt.md |
-| S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md · webgpt.md |
-| S105 | collected | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  | astra.md · webgpt.md |
-| S106 | collected | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  | astra.md · webgpt.md |
-| S107 | collected | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  | astra.md · webgpt.md |
-| S108 | collected | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  | astra.md · webgpt.md |
-| S109 | collected | 이온 주입의 누적 선량과 깊이 분포 |  |  | astra.md · webgpt.md |
-| S110 | collected | 열처리 이력에 따른 불순물 확산 깊이 |  |  | astra.md · webgpt.md |
-| S111 | collected | 평탄화 제거율과 슬러리 소모량 |  |  | astra.md · webgpt.md |
-| S112 | collected | 뒷면 연삭의 두께 편차와 냉각수 부하 |  |  | astra.md · webgpt.md |
-| S113 | collected | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  | astra.md · webgpt.md |
-| S114 | collected | 다이 접착층의 두께와 빈 공간 |  |  | astra.md · webgpt.md |
-| S115 | collected | 와이어 본딩의 접합 강도와 공정창 |  |  | astra.md · webgpt.md |
-| S116 | collected | 봉지재 충전과 경화 중 유동 정지 |  |  | astra.md · webgpt.md |
-| S117 | collected | 패키지 개별 분리의 절단 손실과 박리 |  |  | astra.md · webgpt.md |
-| S118 | collected | 웨이퍼 면내 계측의 표본 위치와 결함 누락 |  |  | astra.md · webgpt.md |
-| S119 | collected | 웨이퍼 프로빙의 접촉 불량과 재검 판정 |  |  | astra.md · webgpt.md |
-| S120 | collected | 최종 전기검사의 온도·접촉 오차와 오분류 |  |  | astra.md · webgpt.md |
-| S121 | collected | 패키지 마킹 가독률과 트레이 추적 누락 |  |  | astra.md · webgpt.md |
-| T101 | collected | 레이저 단차 측정의 표면 기울기 오차 |  |  | astra.md · webgpt.md |
-| T102 | collected | 영상 치수 검사의 배율·왜곡 보정 |  |  | astra.md · webgpt.md |
-| T103 | collected | 접촉식 길이 검사의 측정력과 변형 |  |  | astra.md · webgpt.md |
-| T104 | collected | 비접촉 외경 측정의 정렬·형상 오차 |  |  | astra.md · webgpt.md |
-| T105 | collected | 표면·도장 외관 검사의 결함 크기별 검출률 |  |  | astra.md · webgpt.md |
-| T106 | collected | 도막 두께 측정의 바탕재·곡률 보정 |  |  | astra.md · webgpt.md |
-| T107 | collected | 도장 색차의 기준 시편과 허용 오차 |  |  | astra.md · webgpt.md |
-| T108 | collected | 정비 주문이 줄어도 생산량이 감소하는 원인 |  |  | astra.md · webgpt.md |
-| T109 | collected | 배치 간 피드백의 지연과 과보정 |  |  | astra.md · webgpt.md |
+| K101 | collected | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| K102 | collected | 관측 누락을 지식 그래프에 기록하는 방법 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| K103 | collected | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| K104 | collected | 문장별 인용이 실제 주장을 뒷받침하는지 평가 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| K105 | collected | 옛 용어의 단방향 검색 확장이 정밀도에 미치는 영향 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| L101 | collected | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5625-72b8-83ee-86ac-939c57cfa18c | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5697-bb6c-83ec-9d18-8d4efd5a37f8 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| L103 | collected | 고박에 필요한 마찰·가속도 가정 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56b5-3bcc-83ec-aca0-82329e132174 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a56e6-fe2c-83ec-bedb-f3dc4bf75359 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M101 | collected | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M102 | collected | 최종 조립의 체결 작업량과 재작업 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M103 | collected | 구동계 탑재의 정렬 오차와 조립 시간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M104 | collected | 전극 슬러리 혼합 동력과 균질화 시간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M105 | collected | 전지 권취 장력과 층 정렬 오차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M106 | collected | 선삭의 절삭 동력과 재료 제거율 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M107 | collected | 자용로의 정광 물질수지와 열수지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M108 | collected | 전극 코팅의 건조 부하와 잔류 용매 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M109 | collected | 4단 압연의 패스별 하중과 두께 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M110 | collected | 기어 호빙의 절삭 시간과 칩 부하 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M111 | collected | 부품 키트 누락과 조립 완료 시간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M112 | collected | 금속 열처리의 냉각 곡선과 경도 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M113 | collected | 프레스 스트로크의 성형력과 유압 에너지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M114 | collected | 사출 성형의 냉각 시간과 잔류 변형 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M115 | collected | 고로 축소 모델의 쇳물·슬래그·가스 수지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M116 | collected | 레이저 절단 속도와 절폭·보조 가스 소모 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M117 | collected | 정량 충전의 차단 지연과 충전량 분산 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M118 | collected | 팔레트 직선 이송의 이동 시간과 정지 오차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M119 | collected | 갠트리 동시축 이동과 정착 시간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M120 | collected | 픽앤플레이스의 흡착 유지와 이송 성공률 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M121 | collected | 로봇 아크 용접의 입열과 비드 단면 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M122 | collected | 다단 신선의 단면 감소와 다이별 동력 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M123 | collected | 스크루 압출의 토출량과 다이 압력 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M124 | collected | 표면실장의 부품 위치 오차와 후속 공정 경계 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M125 | collected | 분사 도장의 층별 전착 효율과 습도막 두께 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M126 | collected | 부품 표면 세정 후 잔류 오염과 부착력 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M127 | collected | 부품 제전의 전위 감쇠와 이온 균형 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M128 | collected | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M129 | collected | 임시 건조와 본 건조의 경화도 판정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| M130 | collected | 도장품 냉각의 재도장·취급 가능 온도 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P02 | collected | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P04 | collected | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P05 | collected | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P101 | collected | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P102 | collected | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P103 | collected | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P104 | collected | 석고 가습 뒤 탈착 시 수분 이력의 복원 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P105 | collected | 중간 저장 뒤 연성 해석기의 상태 복원 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| P106 | collected | 재순환 건조의 시간 가변 급기 조건 시험 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q01 | collected | 차가 하차지에 머물 때 상하차 자리 혼잡 — 빈 복귀를 없애도 가용 차가 안 느는 이유 | 20261128004828-3zo8 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1b78-0918-83ec-83c8-7a78f7f28ca1 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q03 | collected | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q04 | collected | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q101 | collected | 수요 사전 통보와 예측 오차의 분리 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a554d-1d40-83ee-a2a4-a320a5fa7229 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q102 | collected | 주문 배치가 상류 변동을 키우는 조건 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55b0-bb78-83ee-8fe0-1b766a547fef | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q103 | collected | 이중 공급처의 리드타임과 주문 분할 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55be-23c4-83ee-91ee-710f80217aaf | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q104 | collected | 순회 검토와 연속 검토의 재고 기준 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55f2-84b0-83ee-abb8-3d9aa3a5b4f9 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q105 | collected | 공용기 회수 실패와 순환 재고 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55ff-a9c0-83e8-8504-961ef079c59c | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q108 | collected | 세트 완성 점수를 켰더니 쏠림은 풀리는데 조립 정지 총량이 안 주는 까닭과 다음 처방 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a78d6-979c-83ec-8da9-a2e9554afbfb | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q109 | collected | 상류 보충에 값을 매기는 재고 보호(커버리지) 점수 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q110 | collected | 트럭 시간 · 단계별 재고의 쌍대가격(유량 LP)으로 배차 점수 만들기 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q111 | collected | 공용 차량 물류 시뮬레이션의 교착 · 우선순위 기아 탐지와 예방 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q112 | collected | 지각 비용이 있는 확률적 차량 대수 결정과 한계 이득이 꺾이는 곳 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q113 | collected | 유한 지평 시뮬레이션의 끝 효과 — 열린 주문 · 재공 · 기말 재고를 장부에 넣는 법 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q114 | collected | 빈 차 재배치 — 머무름 · 차고 복귀 · 미리 옮기기 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q115 | collected | 정책이 사건 순서를 바꿀 때의 공통 난수 맞추기 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q116 | collected | 부품 보완성이 있는 동적 배차의 근사 동적계획 — 결정 뒤 상태와 가치 함수 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q117 | collected | 자동차 조달 물류 — 순회 집하 · 직송 · 환적이 각각 이기는 조건 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q118 | collected | 도크와 트럭 중 무엇이 병목인지 가리는 법과 도크 예약 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q119 | collected | 운전 시간 규정(EU 561/2006)이 배차 최적화와 실효 용량에 주는 영향 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q120 | collected | 조립 가능 수량(clear-to-build) · 짝 맞춘 세트 지표와 짝 안 맞는 재고 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q121 | collected | 생산 · 물류 시뮬레이션에서 옮겨 다니는 병목을 찾는 법 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q122 | collected | 정책 채택 판정의 보호 지표 — 비열등 한계와 「새 막힘」 규칙 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q123 | collected | 학습 기반 배차(강화학습)의 실제 근거 — 이기는 기준선과 실패 방식 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q124 | collected | 물류 시뮬레이션(디지털 트윈) 타당성 확인 — 현장이 받아들이는 오차 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q125 | collected | 순서 납입(JIS) 호출에서 세트 중 한 부품이 늦을 때 — 통째로 잠그나 쪼개나 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q126 | collected | 납입 계획의 확정 구간과 예측 구간 — 운송 용량은 어느 수량으로 잡나 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q127 | collected | 서플라이어 파크 — 라인 옆 버퍼의 하한 · 상한과 2시간마다 다시 짜는 배송 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q128 | collected | 특송(프리미엄 프레이트) 승인 — 언제 쓰고 누가 내고 정지 비용의 몇 배까지인가 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q129 | collected | 야드 · 도크 순서 시스템 — 슬롯 준수와 라인 커버 중 무엇이 먼저인가 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q130 | collected | 컨트롤 타워의 예외 우선순위 — 생산 연속성과 운임이 같이 뜰 때 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q131 | collected | MMOG/LE 의 용량 계획 · 위기 관리 문항과 보고된 효과의 근거 수준 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q132 | collected | 커버 기간(Reichweite)이 가장 짧은 부품 먼저 — 세트 완성과 부딪칠 때 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q133 | collected | 백프레셔 · MaxWeight 스케줄링 — 조립(동기화) 제약과 공용 차량이 있는 망에서 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q134 | collected | 끌어당기기 통제(CONWIP · POLCA · 간반) — 운송 용량이 모자란 다단계 공급에서 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q135 | collected | 확률적 재고 경로 문제 — 보완 품목과 차량 대수 한도 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q136 | collected | 보완성이 있는 온라인 자원 배분 — 원쌍대 알고리즘과 공정성 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q137 | collected | 매트릭스 · 유연 생산의 부품 공급 동기화(2019 – 2026) |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| Q138 | collected | 우선순위 스케줄링의 기아 방지 — 에이징 · 최대 대기 보장 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S105 | collected | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S106 | collected | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S107 | collected | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S108 | collected | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S109 | collected | 이온 주입의 누적 선량과 깊이 분포 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S110 | collected | 열처리 이력에 따른 불순물 확산 깊이 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S111 | collected | 평탄화 제거율과 슬러리 소모량 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S112 | collected | 뒷면 연삭의 두께 편차와 냉각수 부하 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S113 | collected | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S114 | collected | 다이 접착층의 두께와 빈 공간 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S115 | collected | 와이어 본딩의 접합 강도와 공정창 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S116 | collected | 봉지재 충전과 경화 중 유동 정지 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S117 | collected | 패키지 개별 분리의 절단 손실과 박리 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S118 | collected | 웨이퍼 면내 계측의 표본 위치와 결함 누락 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S119 | collected | 웨이퍼 프로빙의 접촉 불량과 재검 판정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S120 | collected | 최종 전기검사의 온도·접촉 오차와 오분류 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| S121 | collected | 패키지 마킹 가독률과 트레이 추적 누락 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T101 | collected | 레이저 단차 측정의 표면 기울기 오차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T102 | collected | 영상 치수 검사의 배율·왜곡 보정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T103 | collected | 접촉식 길이 검사의 측정력과 변형 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T104 | collected | 비접촉 외경 측정의 정렬·형상 오차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T105 | collected | 표면·도장 외관 검사의 결함 크기별 검출률 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T106 | collected | 도막 두께 측정의 바탕재·곡률 보정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T107 | collected | 도장 색차의 기준 시편과 허용 오차 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T108 | collected | 정비 주문이 줄어도 생산량이 감소하는 원인 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| T109 | collected | 배치 간 피드백의 지연과 과보정 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X001 | collected | 다단계 코플로 배차 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X002 | collected | 초그래프 매칭의 안정성 한계 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X003 | collected | 예약 보장형 백필 배차 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
@@ -188,35 +188,35 @@
 | X029 | collected | 혼적의 하차 접근성과 적층 강도 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X030 | collected | 도크 안전 인터록과 조기 출발 방지 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | X031 | collected | 전기트럭 충전 대기와 잔량 제약 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
-| X032 | collected | 희귀 연쇄 정지의 확률 추정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt.md |
-| X033 | collected | 다수 정책 비교의 승자 편향 |  |  | webgpt-critic.md · webgpt.md |
-| X034 | collected | 재진입 팹의 공정 대기시간 제한 |  |  | webgpt.md |
-| X035 | collected | 교대근무 피로와 작업 오류 |  |  | webgpt.md |
-| X036 | collected | 알람 폭주와 작업자의 처리 한계 |  |  | webgpt.md |
-| X037 | collected | 연성 해석의 에너지 누설 검출 |  |  | webgpt.md |
-| X038 | collected | 단위는 맞지만 물리량이 틀린 연결 |  |  | webgpt.md |
-| X039 | collected | 수치 해의 격자·시간 수렴 검증 |  |  | webgpt.md |
-| X040 | collected | 물성치 외삽과 상변화 경계 |  |  | webgpt.md |
-| X041 | collected | 세정 후 자연산화와 공정 지연 |  |  | webgpt.md |
-| X042 | collected | 플라즈마 챔버 시즈닝과 첫 장 효과 |  |  | webgpt.md |
-| X043 | collected | 웨이퍼·패키지 열변형 이력 |  |  | webgpt.md |
-| X044 | collected | 최종검사 합격품의 잠재 수명 불량 |  |  | webgpt.md |
-| X045 | collected | 금속 적층 제조의 잔류응력과 변형 |  |  | webgpt.md |
-| X046 | collected | 식품 열처리 냉점과 누적 치사율 |  |  | webgpt.md |
-| X047 | collected | 전지 초기 활성화와 후속 수명 |  |  | webgpt.md |
-| X048 | collected | 측정 불확도와 합격 가드밴드 |  |  | webgpt.md |
-| X049 | collected | 측정기·작업자 간 반복재현성 |  |  | webgpt.md |
-| X050 | collected | 예방정비로 절단된 고장 데이터의 평가 |  |  | webgpt.md |
-| X051 | collected | 자기상관이 있는 공정의 관리도 |  |  | webgpt.md |
-| X052 | collected | 재이용수 오염 축적과 막 성능 |  |  | webgpt.md |
-| X053 | collected | 전력 피크요금과 생산 스케줄 |  |  | webgpt.md |
-| X054 | collected | 시간별 전력 탄소계수의 선택 |  |  | webgpt.md |
-| X055 | collected | 온톨로지 제약 위반의 적재 전 차단 |  |  | webgpt.md |
-| X056 | collected | 온톨로지 정렬의 논리 충돌과 버전 |  |  | webgpt.md |
-| X057 | collected | 검색 자료의 비신뢰 지시 격리 |  |  | webgpt.md |
-| X058 | collected | 게임 숙련의 실제 작업 전이 |  |  | webgpt.md |
-| X059 | collected | 색상에 의존하지 않는 상태판 |  |  | webgpt.md |
-| X060 | collected | 자동 권고에 대한 플레이어 과신 |  |  | webgpt.md |
-| X061 | collected | 불안정한 회귀시험과 재실행 판정 |  |  | webgpt.md |
-| X062 | collected | 독립 재빌드와 산출물 출처 검증 |  |  | webgpt.md |
-| X063 | collected | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  | webgpt.md |
+| X032 | collected | 희귀 연쇄 정지의 확률 추정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X033 | collected | 다수 정책 비교의 승자 편향 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X034 | collected | 재진입 팹의 공정 대기시간 제한 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X035 | collected | 교대근무 피로와 작업 오류 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X036 | collected | 알람 폭주와 작업자의 처리 한계 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X037 | collected | 연성 해석의 에너지 누설 검출 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X038 | collected | 단위는 맞지만 물리량이 틀린 연결 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X039 | collected | 수치 해의 격자·시간 수렴 검증 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X040 | collected | 물성치 외삽과 상변화 경계 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X041 | collected | 세정 후 자연산화와 공정 지연 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X042 | collected | 플라즈마 챔버 시즈닝과 첫 장 효과 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X043 | collected | 웨이퍼·패키지 열변형 이력 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X044 | collected | 최종검사 합격품의 잠재 수명 불량 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X045 | collected | 금속 적층 제조의 잔류응력과 변형 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X046 | collected | 식품 열처리 냉점과 누적 치사율 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X047 | collected | 전지 초기 활성화와 후속 수명 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X048 | collected | 측정 불확도와 합격 가드밴드 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X049 | collected | 측정기·작업자 간 반복재현성 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X050 | collected | 예방정비로 절단된 고장 데이터의 평가 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X051 | collected | 자기상관이 있는 공정의 관리도 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X052 | collected | 재이용수 오염 축적과 막 성능 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X053 | collected | 전력 피크요금과 생산 스케줄 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X054 | collected | 시간별 전력 탄소계수의 선택 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X055 | collected | 온톨로지 제약 위반의 적재 전 차단 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X056 | collected | 온톨로지 정렬의 논리 충돌과 버전 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X057 | collected | 검색 자료의 비신뢰 지시 격리 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X058 | collected | 게임 숙련의 실제 작업 전이 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X059 | collected | 색상에 의존하지 않는 상태판 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X060 | collected | 자동 권고에 대한 플레이어 과신 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X061 | collected | 불안정한 회귀시험과 재실행 판정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X062 | collected | 독립 재빌드와 산출물 출처 검증 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X063 | collected | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
