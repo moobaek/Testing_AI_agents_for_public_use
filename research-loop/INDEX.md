@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 10:45 KST)
+# 연구 대기열 현황 (2026-11-28 11:10 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -11,22 +11,22 @@
 | D102 | ready | 시험 통과와 채택 결정이 분리된 기록의 감사 |  |  |  |
 | D103 | ready | 지식 그래프 적재 영수증과 종단 질의의 검증력 |  |  |  |
 | D104 | ready | 호출 경로가 누락된 개발 도구의 사용률 추정 |  |  |  |
-| E101 | ready | 원인별 균등 표본을 운영 분포로 환산하기 |  |  |  |
-| E102 | ready | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  |  |
-| E103 | ready | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  |  |
-| E104 | ready | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  |  |
+| E101 | collected | 원인별 균등 표본을 운영 분포로 환산하기 |  |  | astra.md |
+| E102 | collected | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  | astra.md |
+| E103 | collected | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  | astra.md |
+| E104 | collected | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  | astra.md |
 | F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bf8-cf84-83ee-8cc7-61f4c1e82a78 | astra.md |
 | F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c07-21c8-83ee-9766-3f9910e55ce3 | astra.md |
 | F03 | collected | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c15-79b0-83ee-bda6-1b913c79655f | astra.md |
 | F04 | collected | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c24-1d3c-83ee-93b8-b55121c8a9ad | astra.md |
 | F05 | collected | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c3a-62c8-83e8-90ef-b40e2016372b | astra.md |
 | F06 | collected | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c48-a6c8-83ee-ad11-1621f6a950d4 | astra.md |
-| F101 | ready | 유사 공정 파형의 정렬과 패턴 구별 |  |  |  |
-| F102 | ready | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  |  |
-| F103 | ready | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  |  |
-| F104 | ready | 원인 확률 트리의 교정과 복수 고장 |  |  |  |
-| F105 | ready | 관리값 권고의 비용과 공정 편차 |  |  |  |
-| F106 | ready | 간접 정비 레버가 영향을 주기까지의 시차 |  |  |  |
+| F101 | collected | 유사 공정 파형의 정렬과 패턴 구별 |  |  | astra.md |
+| F102 | collected | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  | astra.md |
+| F103 | collected | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  | astra.md |
+| F104 | collected | 원인 확률 트리의 교정과 복수 고장 |  |  | astra.md |
+| F105 | collected | 관리값 권고의 비용과 공정 편차 |  |  | astra.md |
+| F106 | collected | 간접 정비 레버가 영향을 주기까지의 시차 |  |  | astra.md |
 | G101 | ready | 난이도별 계약 성공률과 별점의 교정 |  |  |  |
 | G102 | ready | 경제 제재가 플레이를 막는 임계점 |  |  |  |
 | G103 | ready | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  |  |
@@ -35,15 +35,15 @@
 | H1 | checked | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt.md |
 | H2 | checked | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt.md |
 | H3 | checked | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt.md |
-| K101 | ready | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  |  |
-| K102 | ready | 관측 누락을 지식 그래프에 기록하는 방법 |  |  |  |
+| K101 | collected | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  | astra.md |
+| K102 | collected | 관측 누락을 지식 그래프에 기록하는 방법 |  |  | astra.md |
 | K103 | ready | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  |  |
 | K104 | ready | 문장별 인용이 실제 주장을 뒷받침하는지 평가 |  |  |  |
 | K105 | ready | 옛 용어의 단방향 검색 확장이 정밀도에 미치는 영향 |  |  |  |
-| L101 | ready | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  |  |  |
-| L102 | ready | 출발을 미루는 혼적 정책의 채움·납기 절충 |  |  |  |
-| L103 | ready | 고박에 필요한 마찰·가속도 가정 |  |  |  |
-| L104 | ready | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  |  |  |
+| L101 | collected | 부분 하차 뒤 축중이 바뀌는 적재 계획 |  |  | astra.md |
+| L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  |  | astra.md |
+| L103 | collected | 고박에 필요한 마찰·가속도 가정 |  |  | astra.md |
+| L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  |  | astra.md |
 | M101 | ready | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  |  |
 | M102 | ready | 최종 조립의 체결 작업량과 재작업 |  |  |  |
 | M103 | ready | 구동계 탑재의 정렬 오차와 조립 시간 |  |  |  |
@@ -54,7 +54,7 @@
 | M108 | ready | 전극 코팅의 건조 부하와 잔류 용매 |  |  |  |
 | M109 | ready | 4단 압연의 패스별 하중과 두께 |  |  |  |
 | M110 | ready | 기어 호빙의 절삭 시간과 칩 부하 |  |  |  |
-| M111 | ready | 부품 키트 누락과 조립 완료 시간 |  |  |  |
+| M111 | collected | 부품 키트 누락과 조립 완료 시간 |  |  | astra.md |
 | M112 | ready | 금속 열처리의 냉각 곡선과 경도 |  |  |  |
 | M113 | ready | 프레스 스트로크의 성형력과 유압 에너지 |  |  |  |
 | M114 | ready | 사출 성형의 냉각 시간과 잔류 변형 |  |  |  |
@@ -79,12 +79,12 @@
 | P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c7c-0f68-83ee-b6e4-9518df01f491 | astra.md |
 | P04 | collected | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c8a-3c70-83e8-9c86-57ac5a2ff6e3 | astra.md |
 | P05 | collected | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c9e-b7f0-83ee-bb89-ac3676cda273 | astra.md |
-| P101 | ready | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  |  |
-| P102 | ready | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  |  |
-| P103 | ready | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  |  |
-| P104 | ready | 석고 가습 뒤 탈착 시 수분 이력의 복원 |  |  |  |
-| P105 | ready | 중간 저장 뒤 연성 해석기의 상태 복원 |  |  |  |
-| P106 | ready | 재순환 건조의 시간 가변 급기 조건 시험 |  |  |  |
+| P101 | collected | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  | astra.md |
+| P102 | collected | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  | astra.md |
+| P103 | collected | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  | astra.md |
+| P104 | collected | 석고 가습 뒤 탈착 시 수분 이력의 복원 |  |  | astra.md |
+| P105 | collected | 중간 저장 뒤 연성 해석기의 상태 복원 |  |  | astra.md |
+| P106 | collected | 재순환 건조의 시간 가변 급기 조건 시험 |  |  | astra.md |
 | Q01 | collected | 차가 하차지에 머물 때 상하차 자리 혼잡 — 빈 복귀를 없애도 가용 차가 안 느는 이유 | 20261128004828-3zo8 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1b78-0918-83ec-83c8-7a78f7f28ca1 | grok.md · webgpt.md |
 | Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt.md |
 | Q03 | submitted | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bbb-537c-83ec-b33c-30bea7fdd892 | grok.md |
@@ -95,7 +95,7 @@
 | Q104 | collected | 순회 검토와 연속 검토의 재고 기준 |  |  | astra.md |
 | Q105 | collected | 공용기 회수 실패와 순환 재고 |  |  | astra.md |
 | Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  |  | astra.md |
-| Q107 | ready | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  |  |  |
+| Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  |  | astra.md |
 | S101 | ready | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  |  |  |
 | S102 | ready | 회전 도포의 최종 막 두께와 감광액 손실 |  |  |  |
 | S103 | ready | 노광량과 초점 오차에 따른 선폭 허용창 |  |  |  |
