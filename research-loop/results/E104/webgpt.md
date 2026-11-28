@@ -242,7 +242,7 @@ https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf
 Graham의 모델에서 동일 작업 집합의 원래 자원 수 m, 새 자원 수 m', 작업시간 감소·선행 제약 완화·우선순위 변경을 허용하는 비교에 대해 원문 §I 말미/§II의 상한은 다음과 같다.
 
 $$
-C'_{\rm list}/C_{\rm list}\le 1+m-m/m'.
+C'_{\rm list}/C_{\rm list}\le 1+(m-1)/m'.
 $$
 
 이는 무차원 완료시간 비율이며, 해당 논문 모형과 비교조건에서의 최악 상한이지 실제 물류 증차 효과 범위가 아니다. 후속 논문 R.L. Graham(1969), *SIAM Journal on Applied Mathematics* 17(2), 416–429, https://doi.org/10.1137/0117039 는 관련 스케줄링 분석의 표준 문헌이다. 실제 공장의 도크·운전시간·복합 BOM·고장·재고·비용이 결합된 모델에 이 상한을 적용하는 근거는 not found.
@@ -307,7 +307,7 @@ $$
 |---|---|---|---|
 | 30회 반복/각 MR의 각 케이스; 13시간/기준 모형 실행 | Farhan 등의 식당 혼합 DES/ABM, 반복당 산출량·대기 등; §5–6 | 식당 서버 모델의 실험 설계 사례일 뿐, 30이 물류의 필수 반복 수라는 근거 아님 | https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=932547 |
 | 평균 대기 1.24–2.86분, 평균 대기열 1.23–2.83명 수준의 개별 반복 결과(5회) | Law(2015) Table 1의 은행 예제, 창구 5개, 도착 간 평균 1분 및 서비스 평균 4분의 지수분포 | 표는 독립 반복 간 변동 예시, 생산물류의 예상 효과량이 아님 | https://www.informs-sim.org/wsc15papers/188.pdf |
-| 1+m-m/m' | Graham(1966)의 원·후속 리스트 스케줄 완료시간 비율 최악 상한 | 동종 비선점 작업, 선행 제약 및 해당 논문의 비교조건에서만 적용 | https://doi.org/10.1002/j.1538-7305.1966.tb01709.x ; https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf |
+| 1+(m-1)/m' | Graham(1966)의 원·후속 리스트 스케줄 완료시간 비율 최악 상한 | 동종 비선점 작업, 선행 제약 및 해당 논문의 비교조건에서만 적용 | https://doi.org/10.1002/j.1538-7305.1966.tb01709.x ; https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf |
 | 25, 7, 3 독립 관측 | NIST 표의 단측 α=0.05, β=0.20, 검출차이 δ/σ=0.5,1,1.5, 알려진 분산의 정규 근사 | 작고 비정규인 표본, 여러 검정, 클러스터, 희귀 사건에는 그대로 적용하지 않음 | https://www.itl.nist.gov/div898/handbook/prc/section2/prc222.htm |
 | 최적 완료시간 11 | Google의 정적 JSSP 3작업(8개 공정), 3기계; 예제 시간 단위 | 실제 차량 네트워크/고장 시뮬레이션이 아닌 컴포넌트 오라클 | https://developers.google.com/optimization/scheduling/job_shop |
 | FT06 최적값 55 | 6×6 JSSP의 makespan, 문서가 제공하는 상·하한도 55 | 정적 기계 지정 스케줄링; 증차나 확률 고장 근거 아님 | https://job-shop-lib.readthedocs.io/en/v1.0.0-alpha.3/api/job_shop_lib.benchmarking.html |
