@@ -753,6 +753,7 @@ https://doi.org/10.1016/j.rser.2024.114703
 https://store-us.semi.org/products/e01000-semi-e10-specification-for-definition-and-measurement-of-equipment-reliability-availability-and-maintainability-ram-and-utilization
 
 **[R03]** SEMI. SEMI E116 — Specification for Equipment Performance Tracking. EPT 상태 IDLE/BUSY/BLOCKED 및 장비·모듈 상태 추적.  
+https://store-us.semi.org/products/e11600-semi-e116-specification-for-equipment-performance-tracking
 https://www.semi.org/sites/semi.org/files/2024-05/CompilationTerms0324.pdf
 
 **[R04]** SEMI. SEMI E167 — Specification for Equipment Energy Saving Mode Communications (EESM). Host와 생산 장비 사이의 에너지 절감 모드 통신.  
@@ -768,7 +769,7 @@ https://www.mdpi.com/1424-8220/22/17/6628
 **[R07]** Carter, M., & May, G. (2026). Controller-Independent Monitoring of CNC Operating States Using Non-Intrusive Net Input Current Signatures. *Machines*, 14(10), 1161. 전류 시그니처의 반복성 proof-of-concept; 독립 분류 정확도와 구별해야 한다.  
 https://www.mdpi.com/2075-1702/14/10/1161
 
-**[R08]** Wächter, et al. (2023). Data mining approach for production order identification in load profiles of machine tools. *Procedia CIRP*, 120, 940–945. 기계 공구 부하 프로파일의 change-point/clustering 기반 생산 주문 식별.  
+**[R08]** Wächter, T., et al. (2023). Data mining approach for production order identification in load profiles of machine tools. *Procedia CIRP*, 120, 940–945. 기계 공구 부하 프로파일의 change-point/clustering 기반 생산 주문 식별.  
 https://doi.org/10.1016/j.procir.2023.09.104
 
 **[R09]** Yang, W., & Chen, L. (2021). Machine condition recognition via hidden semi-Markov model. *Computers & Industrial Engineering*, 160, 107430. Wafer fabrication의 처리시간/작업시간 기반 HSMM 연구; 전력 신호 기반 분류와 구분해야 한다.  
@@ -783,10 +784,10 @@ https://doi.org/10.1016/S0967-0661(99)00038-6
 **[R12]** Bhagwat, A. W., & Srinivasan, R. (2003). Multilinear model-based fault detection during process transitions. *Chemical Engineering Science*, 58(9), 1649–1670. 공정 전이 중 고장 감지와 비선형성 문제.  
 https://doi.org/10.1016/S0009-2509(03)00008-3
 
-**[R13]** Pawanr, et al. (2021). Development of a Transient Energy Prediction Model for Machine Tools. *Procedia CIRP*, 98, 678–683. 기계 공구의 transient energy를 무시할 때 생기는 모델링 문제.  
-https://doi.org/10.1016/j.procir.2021.01.114
+**[R13]** Pawanr, S., Garg, G. K., & Routroy, S. (2021). Development of a Transient Energy Prediction Model for Machine Tools. *Procedia CIRP*, 98, 678–683. 기계 공구의 transient energy를 무시할 때 생기는 모델링 문제.  
+https://doi.org/10.1016/j.procir.2021.01.174
 
-**[R14]** Ji, K. (2026). A Delay-Aware Switching Framework for Binary Actuator Systems Under Sensing Delay and Measurement Noise. *Sensors*, 26(14), 4596. Hysteresis·고정 dwell·지연 인지형 전환의 trade-off.  
+**[R14]** Ji, K., et al. (2026). A Delay-Aware Switching Framework for Binary Actuator Systems Under Sensing Delay and Measurement Noise. *Sensors*, 26(14), 4596. Hysteresis·고정 dwell·지연 인지형 전환의 trade-off.  
 https://doi.org/10.3390/s26144596
 
 **[R15]** Tian, Y., Safikhani, A., & Paynabar, K. (2026). Sequential Change Point Detection in Dynamic Non-Stationary Manufacturing Processes. *INFORMS Journal on Data Science*. 국소 동역학·교차상관을 반영한 제조 시계열 변화점 검출.  
@@ -807,13 +808,13 @@ https://doi.org/10.1017/CBO9780511790942
 **[R20]** Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning: Data Mining, Inference, and Prediction*, 2nd ed. Springer. Bias-variance decomposition과 예측 위험.  
 https://hastie.su.domains/ElemStatLearn/
 
-**[R21]** Zhao, et al. (2026). Robust simulation-to-reality transfer learning for gearbox fault diagnosis via independent adversarial reweighting partial domain adaptation. *Measurement*, 286, 122410. Digital-twin simulation과 실측 간 domain gap/label-space mismatch.  
+**[R21]** Zhao, X., Wang, Z., Li, C., Guo, S., Wu, J., & Xie, J. (2026). Robust simulation-to-reality transfer learning for gearbox fault diagnosis via independent adversarial reweighting partial domain adaptation. *Measurement*, 286, 122410. Digital-twin simulation과 실측 간 domain gap/label-space mismatch.  
 https://doi.org/10.1016/j.measurement.2026.122410
 
 **[R22]** Hinder, F., Vaquet, V., & Hammer, B. (2024). One or two things we know about concept drift—a survey on monitoring evolving environments. Part A: detecting concept drift. *Frontiers in Artificial Intelligence*. 비지도 drift detection의 가정과 한계.  
 https://doi.org/10.3389/frai.2024.1330257
 
-**[R23]** Lukats, D., et al. (2024 online/2025 issue). A benchmark and survey of fully unsupervised concept drift detectors on real-world data streams. *International Journal of Data Science and Analytics*. 실제 스트림 기반 비지도 drift detector 비교.  
+**[R23]** Lukats, D., Zielinski, O., Hahn, A., & Stahl, F. (2024 online/2025 issue). A benchmark and survey of fully unsupervised concept drift detectors on real-world data streams. *International Journal of Data Science and Analytics*. 실제 스트림 기반 비지도 drift detector 비교.  
 https://doi.org/10.1007/s41060-024-00620-y
 
 **[R24]** Rousseeuw, P. J., & Croux, C. (1993). Alternatives to the Median Absolute Deviation. *Journal of the American Statistical Association*, 88(424), 1273–1283. Robust scale estimator.  
