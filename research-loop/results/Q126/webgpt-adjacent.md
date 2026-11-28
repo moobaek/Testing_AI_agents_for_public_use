@@ -175,7 +175,7 @@ u_\omega\ge x+z_\omega-A(f+d_\omega-s_\omega)
 4. 남은 horizon을 다시 최적화한다.
 5. 이미 출발·확정된 용량은 firm 상태로 고정하고, 아직 확정하지 않은 미래 부분만 재배분한다.
 
-2021년 SteadieSeifi, Dellaert, van Woensel의 perishable multimodal transport 연구는 트럭·철도·바지선과 빈 장비 재배치를 포함한 scenario-based rolling-horizon 프레임워크를 제시한다. 계획 horizon은 며칠이고, 12시간 rolling interval을 기본 예로 쓰며, 6·12·24·48시간 간격을 비교한다. 20개 위치, 3개 운송수단, 90회의 rolling re-optimization을 포함한 실험에서 stochastic model의 평균 비용은 deterministic benchmark보다 약 4.20~12.24% 낮았고, 시나리오 크기에 따라 66~80%의 roll에서 개선되었다. 전체 재최적화를 하지 않는 부분 계획은 fixed cost 약 10.57%, total cost 약 12.18% 증가했다. [S3]
+2021년 SteadieSeifi, Dellaert, van Woensel의 perishable multimodal transport 연구는 트럭·철도·바지선과 빈 장비 재배치를 포함한 scenario-based rolling-horizon 프레임워크를 제시한다. 계획 horizon은 며칠이다. 논문은 12시간 간격의 재계획을 예로 설명하고, 실험의 기준 roll은 24시간(90 rolls)이며 6·12·24·48시간 간격을 민감도 비교한다. 20개 위치, 3개 운송수단, 90회의 rolling re-optimization을 포함한 실험에서 stochastic model의 평균 비용은 deterministic benchmark보다 약 4.20~12.24% 낮았고, 시나리오 크기에 따라 66~80%의 roll에서 개선되었다. 전체 재최적화를 하지 않는 부분 계획은 fixed cost 약 10.57%, total cost 약 12.18% 증가했다. [S3]
 
 이 숫자는 농산물·다중운송·빈 장비가 포함된 논문 시나리오의 결과이지 자동차 부품의 보장된 절감률이 아니다. 전이 가능한 것은 **매번 모든 미래를 고정하지 않고, 새 정보가 들어올 때 남은 계획을 재계산하는 구조**다. 12시간을 TAKT의 정답 주기로 복사하면 안 된다.
 
@@ -368,9 +368,9 @@ SAP와 Oracle의 공식 문서는 firming/planning fence와 demand fence를 서�
 
 Liang, Ma, Wang, Liu, Tan(2024)은 stochastic demand 아래에서 loaded container slot과 empty container repositioning을 각 단계에서 함께 배분하는 dynamic programming 모델을 제시한다. 현재 empty-container stock, 이미 실현된 demand, 미래 평균 demand를 이용해 단계별 slot allocation을 결정한다. 자동차 트럭으로 옮기면 “현재 빈 트럭의 위치”와 “다음 pickup 가능성”을 함께 보고 복귀 여부를 결정하는 구조와 유사하다. 해상 컨테이너와 도로 트럭은 이동시간·적재·운전자 규정이 다르므로 정책 자체를 그대로 옮길 수는 없다. 공개된 논문 초록에서 자동차에 적용할 수 있는 일반 절감률은 **not found**다. [S7]
 
-Wang, Meng, Tian(2024)은 liner shipping의 동적 slot allocation을 MDP/ADP로 근사한다. 저자들은 실험에서 slot utilization 최대 91.36%, 실무의 여러 slot-allocation 정책 대비 profit 최대 33.26% 개선을 보고했다. 이는 선사의 container-slot 수익관리 실험 수치다. 자동차의 truck utilization이나 OTIF 개선률로 읽으면 안 된다. [S6]
+Wang, Meng, Tian(2024)은 liner shipping의 동적 slot allocation을 MDP로 표현하고, 상태공간 문제를 approximate linear programming으로 줄인다. booking request에는 컨테이너 수, 컨테이너 유형, 출발항, 도착항, booking horizon이 포함되며, 요청을 수락할지 거절할지를 순차적으로 결정한다. 공개 초록에서 TAKT로 일반화할 수 있는 수치 개선률은 **not found**다. [S6]
 
-Gu, Wang, Wang(2025)은 spot container 요청의 random arrivals, cancellations, no-shows를 포함한 동적 예약을 연구한다. 논문 서론은 일부 컨테이너 시장에서 월간 취소가 30%를 넘고, 예시로 예약 19,309 TEU 중 11,593 TEU만 남아 약 40%가 취소된 사례, 일부 월의 no-show가 최대 30%에 이르는 사례를 인용한다. 이 숫자는 해상 spot container 배경자료이며 자동차 OEM의 취소율로 전이하면 안 된다. 자동차에서는 실제 취소·수정·미출하 로그를 먼저 측정해야 한다. [S8]
+Gu, Wang, Wang(2025)은 spot container 요청의 random arrivals, cancellations, no-shows를 포함한 ADP를 연구한다. 논문 서론은 일부 컨테이너 시장에서 월간 취소가 30%를 넘고, 예시로 예약 19,309 TEU 중 11,593 TEU만 남아 약 40%가 취소된 사례, 일부 월의 no-show가 최대 30%에 이르는 사례를 인용한다. 논문의 ADP 실험은 slot utilization 최대 91.36%, 여러 실무 slot-allocation 정책 대비 profit 최대 33.26% 개선을 보고한다. 이 숫자는 해상 spot container의 배경·시뮬레이션 결과이며 자동차 OEM의 취소율이나 TAKT의 예상 개선률로 전이하면 안 된다. 자동차에서는 실제 취소·수정·미출하 로그를 먼저 측정해야 한다. [S8]
 
 2026년 Li, Lei의 spot container 연구는 stochastic demand와 time-varying freight rates를 결합해 booking period를 세분화한 dynamic slot allocation을 제시한다. spot 수요가 들어오는 시간대와 운임이 변하는 구조를 고려한다는 점은 자동차의 carrier quote·spot availability가 시간에 따라 바뀌는 상황과 유사하다. 공개 초록에서 자동차에 전이 가능한 보편적인 수치 범위는 **not found**다. [S23]
 
@@ -416,8 +416,8 @@ van der Haar et al.(2026)은 ASML spare-parts inventory management에서 deep re
 | 연구/산업 | 보고된 수치 | 실험 조건 | TAKT 전이 판정 |
 |---|---:|---|---|
 | SteadieSeifi et al. (2021), perishable multimodal transport | stochastic rolling model이 deterministic 대비 평균 비용 약 4.20~12.24% 낮음; 66~80%의 roll에서 개선 | 20 locations, truck/train/barge, 90 rolls, 6/12/24/48h roll 비교, 며칠 planning horizon | **구조 전이 가능.** rolling re-optimization·scenario demand는 전이. 절감률·12h 주기는 전이 불가. [S3] |
-| Wang, Meng, Tian (2024), liner shipping | slot utilization 최대 91.36%; 실무정책 대비 profit 최대 33.26% 개선 | 선사 slot allocation MDP/ADP 시뮬레이션 | **방법 전이 가능.** ADP와 booking limit은 전이. 숫자는 선사 수익·slot 정의에 묶임. [S6] |
-| Gu et al. (2025), spot containers | 배경자료에서 월간 취소 30% 초과 사례, 40% 취소 사례, 일부 월 no-show 최대 30% 인용 | 해상 spot container booking, random arrivals/cancellations/no-shows | **취소상태 변수만 전이.** 비율은 자동차에 전이 금지. TAKT 실제 로그로 추정. [S8] |
+| Wang, Meng, Tian (2024), liner shipping | 공개 초록에서 일반화 가능한 수치 개선률 not found | 동적 container booking request 수락·거절, MDP와 approximate linear programming | **방법 전이 가능.** 요청 단위와 순차 수락·거절 구조를 전이. [S6] |
+| Gu et al. (2025), spot containers | ADP 실험 slot utilization 최대 91.36%, profit 개선 최대 33.26%; 배경자료에서 월간 취소 30% 초과·40% 취소 사례·일부 월 no-show 최대 30% 인용 | 해상 spot container booking, random arrivals/cancellations/no-shows | **취소상태 변수와 ADP 구조만 전이.** 비율과 성과 숫자는 자동차에 전이 금지. TAKT 실제 로그로 추정. [S8] |
 | Wang et al. (2025), airline forecast updating | 60일 horizon; 183 decision points; daily → 3-hourly → hourly update; dynamic policy gap 약 1.63~14.53% | 8개 일일 항공편, 2년 booking data, 항공사 단일 노선 | **update cadence의 방향만 전이.** 60일과 update interval은 자동차 표준이 아님. [S14] |
 | Amaruchkul (2026), air cargo forwarder | 현재 관행 대비 평균 비용 약 35% 감소; full-information gap 56.4% → 2.4% | 2023 BKK–NRT 한 노선, 한 포워더, 4주 평가; BSA+ad-hoc supply | **가장 직접적인 구조 유사성.** base allotment와 불확실 spot 공급을 분리. 35%는 TAKT 예상 절감률이 아님. [S10] |
 | van der Haar et al. (2024), inventory control | 비용 기준 직접학습의 성능은 수요 유형·비용비에 따라 다르고, 모든 범주에서 기존 heuristic을 이기지 않음 | 실제 소매점 일별 수요와 합성 실험, 재고정책 비교 | **평가 원칙 전이.** forecast metric 대신 장부 비용으로 학습·판정. [S12] |
@@ -648,11 +648,12 @@ URL: https://www.odette.org/process/ordering
 URL: https://github.com/moobaek/Testing_AI_agents_for_public_use/blob/master/research-loop/results/Q126/webgpt.md
 
 **[S1] Oracle. Oracle Fusion Cloud Supply Planning — Plan Time Fences / Demand Time Fence.** Demand Time Fence와 Planning Time Fence를 구분하고, forecast와 sales order 수요 사용 범위를 제어하는 공식 문서.  
-URL: https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/faupc/plan-time-fences.html
+URL: https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/faupc/how-the-planning-time-fence-date-is-calculated.html
+URL: https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/fapim/item-planning-attributes.html
 
-**[S2] SAP. SAP S/4HANA MRP — Planning Time Fence and Firming Procurement Proposals.** planning time fence와 firming type 관련 공식 문서.  
-URL: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/4d8a7e1f2c7a4a2a8f2b3b7c4d5e6f70/8f4db6535fe6b74ce10000000a174cb4.html  
-URL: https://help.sap.com/docs/SAP_S4HANA_CLOUD/8f6d3d8b8f4f4b6b8c2f5f4f8d3c1a2b/firming-procurement-proposals.html
+**[S2] SAP. SAP S/4HANA Cloud MRP — Planning Time Fence and Firming Procurement Proposals.** planning time fence와 firming type 관련 공식 문서.  
+URL: https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/cc11ab8ac2144ae7b6e8b4154f5c9075.html?locale=en-US  
+URL: https://help.sap.com/docs/SAP_S4HANA_CLOUD/af9ef57f504840d2b81be8667206d485/c798b6535fe6b74ce10000000a174cb4.html
 
 ### 운영연구·운송·계약
 
@@ -663,7 +664,7 @@ URL: https://doi.org/10.1016/j.ejtl.2021.100044
 URL: https://doi.org/10.1016/j.eswa.2021.115300
 
 **[S6] Wang, Y., Meng, Q., & Tian, X. (2024). “Dynamic container slot allocation for a liner shipping service.” Transportation Research Part B: Methodological.** ADP-based dynamic slot allocation; reported utilization up to 91.36% and profit improvement up to 33.26%.  
-URL: https://www.sciencedirect.com/science/article/abs/pii/S0191261523001996
+URL: https://doi.org/10.1016/j.trb.2023.102874
 
 **[S7] Liang, J., Ma, Z., Wang, S., Liu, H., & Tan, Z. (2024). “Dynamic Container Slot Allocation with Empty Container Repositioning under Stochastic Demand.” Transportation Research Part E, 187, 103603.**  
 URL: https://doi.org/10.1016/j.tre.2024.103603
@@ -681,21 +682,21 @@ URL: https://doi.org/10.1016/j.jairtraman.2026.103073
 URL: https://doi.org/10.1080/17517575.2025.2492760
 
 **[S16] Choi, J., Na, S., & Shin, Y. (2026). “Empty container repositioning under demand uncertainty with multiple transportation speed options: An approximate dynamic programming approach.”**  
-URL: https://www.sciencedirect.com/science/article/pii/S0360835226004201
+URL: https://doi.org/10.1016/j.cie.2026.112219
 
-**[S17] Chen, X., Lei, Q., & Moinzadeh, K. (2024). “Cost Optimization in Cloud Computing: Capacity Reservation for Intermittent Random Demand Surges.” Journal of Operations Management / related operations research outlet.**  
+**[S17] Chen, X., Lei, Q., & Moinzadeh, K. (2024). “Cost Optimization in Cloud Computing: Capacity Reservation for Intermittent Random Demand Surges.” Production and Operations Management, 33(6), 1265–1284.**  
 URL: https://doi.org/10.1177/10591478241251614
 
-**[S18] Balseiro, S. R., Kroer, C., & Kumar, R. (2026). “Single-Leg Revenue Management with Advice.” Operations Research.**  
+**[S18] Balseiro, S. R., Kroer, C., & Kumar, R. (2026). “Single-Leg Revenue Management with Advice.” Operations Research, 74(1), 243–259.**  
 URL: https://doi.org/10.1287/opre.2022.0363
 
-**[S23] Dong, J.-X., Lee, C.-Y., & Song, D.-P. (2026). “Dynamic Slot Allocation for Spot Containers under Stochastic Demand and Time-Varying Freight Rates.” Transportation Research Record.**  
+**[S23] Li, L., & Lei, C. (2026). “Dynamic Slot Allocation for Spot Containers under Stochastic Demand and Time-Varying Freight Rates.” Transportation Research Record.**  
 URL: https://doi.org/10.1177/03611981261481821
 
 **[S24] Ono, K., et al. (2026). “Forecasting model selection for inventory cost reduction: insights on time-series features and model selection.” International Journal of Production Research.**  
 URL: https://doi.org/10.1080/21681015.2026.2750831
 
-**[S23a] Li, X., Xie, J., & Zhou, Y. (2026). “Capacity Configuration and Allocation Under Capacity Risk: Trade-Offs Between Fill Rates and Costs.” Production and Operations Management.**  
+**[S23a] Li, F., Xie, W., Zhong, Y., & Zhou, Y.-W. (2026). “Capacity Configuration and Allocation Under Capacity Risk: Trade-Offs Between Fill Rates and Costs.” Production and Operations Management, 35(6), 2146–2165.**  
 URL: https://doi.org/10.1177/10591478251399287
 
 ### 통계·예측·의사결정 학습
@@ -722,7 +723,7 @@ URL: https://doi.org/10.1016/j.ejor.2026.04.006
 Code: https://github.com/JFvdH/Industrializing-DRL-for-OSPIM
 
 **[S27] Zhang, J., Wen, X., Zhang, Z., Zheng, S., Li, J., & Bian, J. (2024). “ProbTS: Benchmarking Point and Distributional Forecasting across Diverse Prediction Horizons.” Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track.**  
-URL: https://proceedings.neurips.cc/paper_files/paper/2024/hash/55f2a27b1ac39dbfdd0fc83742dc87d7-Abstract-Datasets_and_Benchmarks_Track.html  
+URL: https://papers.nips.cc/paper_files/paper/2024/hash/55f2a27b1ac39dbfdd0fc83742dc87d7-Abstract-Datasets_and_Benchmarks_Track.html  
 Code: https://github.com/microsoft/ProbTS
 
 **[S28] Ansari, A. F., et al. (2024). “Chronos: Learning the Language of Time Series.” Transactions on Machine Learning Research.**  
