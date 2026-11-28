@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 13:46 KST)
+# 연구 대기열 현황 (2026-11-28 14:27 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -96,16 +96,16 @@
 | Q105 | collected | 공용기 회수 실패와 순환 재고 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a55ff-a9c0-83e8-8504-961ef079c59c | astra.md · webgpt.md |
 | Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a560b-f46c-83e8-bfbb-c2d348c425d4 | astra.md · webgpt.md |
 | Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5619-08a8-83ec-ab39-6814cea365a4 | astra.md · webgpt.md |
-| S101 | submitted | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md |
-| S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  |  | astra.md |
-| S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md |
-| S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md |
-| S105 | collected | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  | astra.md |
-| S106 | collected | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  | astra.md |
-| S107 | collected | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  | astra.md |
-| S108 | collected | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  | astra.md |
-| S109 | collected | 이온 주입의 누적 선량과 깊이 분포 |  |  | astra.md |
-| S110 | collected | 열처리 이력에 따른 불순물 확산 깊이 |  |  | astra.md |
+| S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt.md |
+| S102 | submitted | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md |
+| S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt.md |
+| S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md · webgpt.md |
+| S105 | collected | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  | astra.md · webgpt.md |
+| S106 | collected | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  | astra.md · webgpt.md |
+| S107 | collected | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  | astra.md · webgpt.md |
+| S108 | collected | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  | astra.md · webgpt.md |
+| S109 | collected | 이온 주입의 누적 선량과 깊이 분포 |  |  | astra.md · webgpt.md |
+| S110 | collected | 열처리 이력에 따른 불순물 확산 깊이 |  |  | astra.md · webgpt.md |
 | S111 | collected | 평탄화 제거율과 슬러리 소모량 |  |  | astra.md |
 | S112 | collected | 뒷면 연삭의 두께 편차와 냉각수 부하 |  |  | astra.md |
 | S113 | collected | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  | astra.md |
