@@ -177,9 +177,9 @@ AIAG의 MMOG/LE 제품 설명에는 MMOG/LE 적용으로 Premium Freight 비용�
 
 | 체계 | 확인 결과 | 판정 |
 |---|---|---|
-| ISO 9001:2026 | 품질경영시스템의 일반 요구사항을 다룬다. 공개 ISO 소개 페이지에서 PFA/AETC, Premium Freight 승인 배수, 정지 비용 배수를 확인하지 못했다. 전체 규격 본문은 별도 접근이 필요하다. | PF 전용 공식 not found |
+| ISO 9001:2026 | 품질경영시스템의 일반 요구사항을 다룬다. 공개 ISO 소개 페이지에서 PFA/AETC, Premium Freight 승인 배수, 정지 비용 배수를 확인하지 못했다. 전체 규격 본문은 별도 접근이 필요하다. | PF 전용 공식 not found [S10a] |
 | IATF 16949:2016 | SI 19에서 Premium Freight 발생 횟수의 필수 최소 지표 여부가 변경된 이력 확인 | 발생 횟수는 고객별 내부 KPI로 관리 가능 |
-| VDA 6.3 / 6.8 | 공급업체·물류 프로세스 심사와 관련된 공개 자료를 검토했으나, PF 비용의 공통 배수나 AETC 승인액을 찾지 못했다. | not found |
+| VDA 물류 문서·프로세스 심사 | Tristone 지침은 VDA 4922/4912 등을 운송 주문·납품 문서 참조로 사용한다. PF 비용의 공통 배수나 AETC 승인액은 찾지 못했다. | 문서·심사 계층이며 PF 승인 공식은 not found |
 | VDA 4922 / 4912 등 | Tristone 등의 공급업체 문서에서 운송 주문·납품 문서 형식으로 참조된다. | 문서·EDI 계층이며 PF 경제 승인 공식은 아님 |
 | SEMI | 자동차 입고 물류의 PFA/AETC 승인 배수·정산식을 공개 자료에서 찾지 못했다. | not found |
 | IEC | 동일 | not found |
@@ -187,7 +187,7 @@ AIAG의 MMOG/LE 제품 설명에는 MMOG/LE 적용으로 Premium Freight 비용�
 | ASTM | 동일 | not found |
 | SAE | 동일 | not found |
 
-ISO 9001:2026의 공개 정보는 https://www.iso.org/standard/88464.html 에서 확인했다. VDA 문서가 운송·물류 메시지나 공정 심사에 사용되는 사실과 Premium Freight 비용 승인 공식의 존재는 별개의 문제다. VDA 배송 문서가 있다고 해서 PF 배수가 정해지는 것은 아니다. [S10][S19]
+ISO 9001:2026의 공개 정보는 https://www.iso.org/standard/88464.html 에서 확인했다. VDA 문서가 운송·물류 메시지나 공정 심사에 사용되는 사실과 Premium Freight 비용 승인 공식의 존재는 별개의 문제다. VDA 배송 문서가 있다고 해서 PF 배수가 정해지는 것은 아니다. [S10a][S19]
 
 ### 2.4 표준 관점의 결론
 
