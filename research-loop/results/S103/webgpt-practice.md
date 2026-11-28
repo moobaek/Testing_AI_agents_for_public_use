@@ -190,7 +190,7 @@ F(x,y)=z_{wafer}(x,y)-z_{best}
 
 부호 convention은 장비마다 다를 수 있으므로 simulator 내부에서는 하나로 고정하고, 장비 data adapter에서 변환한다. \(F=0\)은 그 pattern·recipe의 best focus다. wafer leveling/height sensor의 값과 FEM에서 측정한 best focus를 함께 기록해야 한다.
 
-Nikon은 NSR scanner의 focus correction에서 wafer leveling과 height adjustment를 scan 중 수행하고, field별 dynamic image-plane offset을 적용한다고 설명한다. Nikon의 2010 eReview는 phase-shift focus monitor(PSFM)와 contrast focus를 이용한 focus control 사례를 보고했다. 해당 사례에서 wafer 내 focus control은 3σ 15 nm 미만, 3일간 maximum-to-minimum focus variation은 5.5 nm 미만이었다. 이는 특정 Nikon tool·monitor·recipe 사례이지 일반 scanner specification은 아니다. [R8]
+Nikon은 NSR scanner의 focus correction에서 wafer leveling과 height adjustment를 scan 중 수행하고, field별 dynamic image-plane offset을 적용한다고 설명한다. Nikon의 2010 eReview는 phase-shift focus monitor(PSFM)와 contrast focus를 이용한 focus control 사례를 보고했다. 해당 사례에서 wafer 내 focus control은 3σ 15 nm 미만, 3일간 maximum-to-minimum focus variation은 5.5 nm 미만이었다. 이는 특정 Nikon tool·monitor·recipe 사례이지 일반 scanner specification은 아니다. [R14]
 
 IRDS 2024가 보고한 on-product focus monitor error 약 10 nm(3σ)도 process monitor의 성능 사례로 볼 수 있다. 이 값과 Hitachi의 2011 dose/focus model accuracy(<20 nm focus)는 서로 다른 방법·조건의 결과이므로 단순 평균해서는 안 된다. [R1][R4]
 
@@ -256,10 +256,10 @@ CD-SEM 결과에는 stack material, surface condition, line shape, layout 주변
 | ISO | ISO 21466:2019 | CD-SEM measurement 관련 문서 pointer. normative text 미검토 |
 | ISO | ISO/TS 21383:2021 | SEM quantitative measurement 관련 문서 pointer. normative text 미검토 |
 | ISO | ISO 16700:2016 | SEM image magnification calibration 관련 문서 pointer. dedicated CD-SEM에 적용되는 조항은 not found |
-| VDA QMC | VDA Volume 5.3, Capability of Optical Sensors and Image Processing, 1st edition, May 2024 | optical metrology/scatterometry 계측 프로세스의 capability 검토에 참고. semiconductor lithography 전용 표준은 아님 |
-| VDI/VDE | VDI/VDE 2600-1, VDI/VDE 2600-2 | VDA 5.3 bibliography에 measurement uncertainty/capability 관련 참조로 등장. lithography FEM 전용 규정은 not found |
-| IEC/ISO | ISO/IEC 17025, ISO/IEC Guide 98-3(GUM) | calibration laboratory competence와 uncertainty 표현의 일반 참조. lithography-specific FEM acceptance criteria는 not found |
-| ISO | ISO 22514-7 | measurement system/process capability 관련 일반 참조. lithography-specific FEM coefficient range는 not found |
+| VDA QMC | VDA Volume 5.3, Capability of Optical Sensors and Image Processing, 1st edition, May 2024 | 관련 가이드 bibliographic pointer. normative clauses와 CD-SEM 적용성은 not found |
+| VDI/VDE | VDI/VDE 2600-1, VDI/VDE 2600-2 | lithography FEM 전용 공개 규정·조항은 not found |
+| IEC/ISO | ISO/IEC 17025, ISO/IEC Guide 98-3(GUM) | lithography-specific FEM acceptance criteria는 not found |
+| ISO | ISO 22514-7 | lithography-specific FEM coefficient range와 acceptance clause는 not found |
 | ASTM / SAE | lithography FEM dose-focus grid, CD response coefficient 또는 process window를 직접 규정하는 공개 표준 | not found |
 
 SEMI 표준 catalog: https://store-us.semi.org/collections/standards  
@@ -271,13 +271,11 @@ VDA 5.3 PDF: https://vda-qmc.de/wp-content/uploads/2024/06/Gelbband_VDA_5.3_EN.p
 
 SEMI/ISO 문서가 있다는 사실과, 그 문서가 특정 FEM grid, coefficient, tolerance를 요구한다는 주장은 구분해야 한다. 이번 공개 조사에서 모든 fab에 공통으로 적용할 수 있는 FEM grid size, dose/focus step, polynomial coefficient, CD tolerance를 정하는 현행 공개 규격은 not found다.
 
-### 4.2 VDA 5.3을 어떻게 제한적으로 활용할 것인가
+### 4.2 VDA 5.3 및 인접 measurement-capability 문서
 
-VDA Volume 5.3은 2024년 5월 1판으로 발행된 non-binding VDA recommendation이며, optical sensor와 image processing system의 measurement/inspection process capability를 다룬다. 이 문서는 optical system의 measuring system 자체와 production measurement process를 분리하고, combined uncertainty를 검토하는 구조를 제공한다. Scatterometry/OCD와 optical inspection을 simulator의 reference metrology로 연결할 때는 유용하지만, 전자빔 기반 CD-SEM의 lithography-specific standard로 대체해서는 안 된다. [R11]
+VDA Volume 5.3, *Capability of Optical Sensors and Image Processing*, 1st edition, May 2024는 이번 조사에서 식별한 관련 가이드의 bibliographic pointer로 기록한다. 이 보고서에서는 해당 문서의 normative clauses나 detailed procedures를 재현·해석하지 않으며, CD-SEM 전용 요구사항을 제공한다고 주장하지 않는다. [R11]
 
-VDA 5.3은 optical measurement 결과에 영향을 주는 요소로 scene/object, image-processing algorithm, training/reference dataset, environment, sensor, calibration, sampling arrangement 등을 분리해 다룬다. 또한 capability를 입증한 후 계속 self-learning하는 시스템은 behavior가 바뀌어 기존 capability proof의 유효성이 사라질 수 있다고 설명한다. 따라서 simulator의 held-out validation에서는 model version과 coefficients를 freeze해야 한다. [R11]
-
-VDA 5.3의 bibliography에는 DIN EN ISO/IEC 17025, ISO/IEC Guide 98-3(GUM), DIN ISO 22514-7, VDI/VDE 2600-1/-2, AIAG MSA 등이 measurement uncertainty/capability 관련 문서로 나열된다. 이는 계측 검증 체계의 참고 목록이지, 이들이 모두 lithography FEM을 직접 규정한다는 뜻은 아니다. [R11]
+이번 공개 조사에서 VDI/VDE, ASTM, SAE 또는 IEC 문서 중 focus-exposure matrix의 grid, printed-CD response coefficient, lithography process-window acceptance tolerance를 직접 규정하는 공개 문서는 not found다. ISO/SEMI 문서 역시 이 보고서에서는 제목·판본·catalog pointer 수준으로만 기록하며, 조항별 요구사항은 not found다.
 
 ## 5. 지배식과 축약 모델
 
@@ -588,7 +586,7 @@ T_{prediction}=\sqrt{T_{model}^2-U_{ref}^2}
 5. holdout set을 unblind하기 전에 \(\alpha\), \(CD_L\), \(CD_U\), \(U_{ref}\), pass metric, model version, coefficients, pattern/recipe key를 기록한다.
 6. 사전 합의된 기준에 따라 RMSE와 maximum absolute error를 모두 보고한다. 3-wafer sample은 tail probability를 인증하기에 작으므로, full validation에서는 독립 wafer/lot과 process-window edge condition을 추가한다.
 
-Hitachi 사례에는 제품 CD LSL/USL와 CD-SEM expanded uncertainty가 공개되지 않았다. 따라서 이 공개 사례의 **numeric acceptance tolerance는 not found**다. 50 nm target label이나 66.5 nm measured mean에서 tolerance를 임의로 추정하지 않는다. [R4][R11]
+Hitachi 사례에는 제품 CD LSL/USL와 CD-SEM expanded uncertainty가 공개되지 않았다. 따라서 이 공개 사례의 **numeric acceptance tolerance는 not found**다. 50 nm target label이나 66.5 nm measured mean에서 tolerance를 임의로 추정하지 않는다. [R4]
 
 ### 8.4 full-window holdout은 별도로 필요하다
 
@@ -602,8 +600,6 @@ Hitachi Experimental 2가 공개한 7×7 condition grid를 재현 test plan의 �
 - Metrology: CG4100 CD-SEM, 25 points/chip, wafer edge 포함
 
 이 49개 조건의 CD를 새 wafer에서 측정하고, 그 wafer를 model fit에 사용하지 않은 상태로 prediction error를 계산한다. 원래 Hitachi 자료는 dose-focus map과 correction 전후 CD map을 공개하지만 49개 셀의 raw CD values는 not found다. 따라서 위는 재현 가능한 **prospective held-out protocol**이며 공개자료로 이미 수행된 numeric validation이라고 주장하지 않는다. [R4]
-
-VDA 5.3의 optical measurement capability framework를 적용할 때도 verification(측정 시스템 자체)과 validation(실제 production measurement process)을 분리하고, training/reference dataset과 capability proof dataset을 분리하는 것이 적절하다. 다만 VDA 5.3은 optical sensor/image-processing 문서이므로 CD-SEM 전용 규격으로 대체하지 않는다. [R11]
 
 ## 9. 모델이 실패하거나 재보정되어야 하는 운영 경계
 
@@ -683,7 +679,7 @@ IRDS 2024는 high-NA EUV에서 DOF가 줄고, stochastic LER/LWR/local CD variab
 6. recipe change나 tool matching change가 발생하면 validity state를 재검토한다.
 7. calibration 범위 밖이면 numeric prediction 대신 unsupported/out-of-domain 상태를 출력한다.
 
-VDA 5.3은 optical measurement system의 verification과 실제 measurement process의 validation을 구분하고, 환경·object·image processing·training/reference dataset·sampling plan을 uncertainty source로 다룬다. 이 구분을 simulator의 data lineage와 validation workflow에 반영하는 것이 적절하다. [R11]
+이 절차는 본 보고서가 제안하는 engineering protocol이다. VDA 5.3은 관련 가이드의 bibliographic pointer로만 남기며, 구체적인 CD-SEM validation clause나 lithography-specific numeric tolerance는 not found다. [R1][R4][R11]
 
 ### 10.4 이산시간 engine adapter
 
@@ -712,7 +708,7 @@ Exposure event에서 각 field/shot에 대해 dose integral과 focus map을 계�
 | FEM 후 PWC/PWQ defectivity gate | CD pass를 fab-qualified pass로 오인하지 않음 | https://datasheet.datasheetarchive.com/originals/crawler/kla-tencor.com/27f0be8e2126a197aceea41a7fd1a292.pdf |
 | CD-SEM profile multi-index 확장 | dose/focus 역추정과 단순 forward CD prediction을 분리 | https://www.nikonprecision.com/ereview/spring_2011/pdf/Msr_DoseFocusBasedon_CDSEM_Yang_Hitachi.pdf |
 | production monitor를 CD metrology와 함께 사용 | in-line dose/focus monitor와 CD reference metrology를 역할별로 분리 | https://irds.ieee.org/images/files/pdf/2024/2024IRDS_MET.pdf ; https://www.asml.com/en/technology/lithography-principles/measuring-accuracy |
-| held-out wafer/lot validation | same-wafer random split을 피하고 model version을 freeze | https://vda-qmc.de/wp-content/uploads/2024/06/Gelbband_VDA_5.3_EN.pdf |
+| held-out wafer/lot validation | same-wafer random split을 피하고 model version을 freeze | https://www.nikonprecision.com/ereview/spring_2011/pdf/Msr_DoseFocusBasedon_CDSEM_Yang_Hitachi.pdf ; https://irds.ieee.org/images/files/pdf/2024/2024IRDS_MET.pdf |
 | metrology uncertainty를 model residual과 분리 | CD prediction tolerance를 사전 배정하고 계측 오차를 포함 | https://irds.ieee.org/images/files/pdf/2024/2024IRDS_MET.pdf ; https://www.nist.gov/publications/measurements-detector-nonlinearity-193-nm |
 | post-etch CD를 별도 adapter로 모델링 | resist linewidth와 final etched linewidth를 혼동하지 않음 | https://irds.ieee.org/images/files/pdf/2024/2024IRDS_MET.pdf ; https://www.asml.com/en/technology/lithography-principles/measuring-accuracy |
 
@@ -744,14 +740,13 @@ https://doi.org/10.3390/mi13111971
 https://mdpi-res.com/d_attachment/micromachines/micromachines-13-01971/article_deploy/micromachines-13-01971-with-cover.pdf?version=1690756897
 
 **[R9]** Holger Laabs, Darryl A. Keenan, Shao Yang, Marla L. Dowell. “Measurements of detector nonlinearity at 193 nm.” *Applied Optics*, 2005, 44(6), 841–848. DOI: 10.1364/AO.44.000841.  
-https://doi.org/10.1364/AO.44.000841  
-https://www.nist.gov/publications/measurements-detector-nonlinearity-193-nm
+https://doi.org/10.1364/AO.44.000841
 
 **[R10]** Zhao Wanqi, Jiang Rui, Feng Zebin, Xu Ze, Guo Ning, Jiang Yan, Zhu Jingguo. “Design and implementation of high precision on-line measurement system for pulse parameters of ArF Excimer laser.” *Infrared and Laser Engineering*, 2024, 53(7), 20240124. DOI: 10.3788/IRLA20240124.  
 https://doi.org/10.3788/IRLA20240124  
 https://www.spacejournal.cn/hwyjggc/article/doi/10.3788/IRLA20240124
 
-**[R11]** VDA QMC. *VDA Volume 5.3: Capability of Optical Sensors and Image Processing*. 1st edition, May 2024. Non-binding VDA recommendation.  
+**[R11]** VDA QMC. *VDA Volume 5.3: Capability of Optical Sensors and Image Processing*. 1st edition, May 2024. Bibliographic pointer only; normative clauses are not reproduced or interpreted here.  
 https://vda-qmc.de/wp-content/uploads/2024/06/Gelbband_VDA_5.3_EN.pdf
 
 **[R12]** SEMI Standards catalog. Bibliographic lookup only; normative standard text was not reproduced or interpreted in this report.  
@@ -762,6 +757,10 @@ SEMI Standards copyright/license terms: https://www.semi.org/en/products-service
 ISO 21466:2019: https://www.iso.org/standard/70944.html  
 ISO/TS 21383:2021: https://www.iso.org/standard/70832.html  
 ISO 16700:2016: https://www.iso.org/standard/65375.html
+
+
+**[R14]** Nikon eReview. “LithoVision and SPIE Presentations Focus on Enabling 32 nm Production.” Spring 2010. Reports NSR-S620D focus-control results using PSFM and Contrast Focus.  
+https://www.nikonprecision.com/ereview/spring_2010/article03.html
 
 ---
 
