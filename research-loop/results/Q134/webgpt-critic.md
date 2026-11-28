@@ -47,7 +47,7 @@
 
 ## 2. 무엇을 제한하는가: 서로 다른 세 가지 결정
 
-“WIP 제한”이라는 말로 세 제어 문제를 하나로 합치면 잘못된 비교가 된다. Thürer, Fernandes & Stevenson의 2025년 MFC 연구는 material-flow control을 **order generation, order release, production authorization**으로 나누고, Kanban·CONWIP·POLCA가 서로 다른 의사결정 수준을 주로 통제한다고 설명한다. [Thürer et al. (2025), Flexible Services and Manufacturing Journal](https://doi.org/10.1007/s10696-024-09532-2)
+“WIP 제한”이라는 말로 세 제어 문제를 하나로 합치면 잘못된 비교가 된다. Thürer, Fernandes, Lödding & Stevenson의 2025년 MFC 연구는 material-flow control을 **order generation, order release, production authorization**으로 나누고, Kanban·CONWIP·POLCA가 서로 다른 의사결정 수준을 주로 통제한다고 설명한다. [Thürer et al. (2025), Flexible Services and Manufacturing Journal](https://doi.org/10.1007/s10696-024-09532-2)
 
 | 제어 문제 | 결정 시점 | 대표 방법 | 제어하는 것 | 직접 제어하지 않는 것 |
 |---|---|---|---|---|
@@ -56,6 +56,8 @@
 | Production authorization | 공정 셀 또는 station에서 작업을 시작할 때 | POLCA | downstream 셀 용량을 고려해 upstream 작업을 승인할지 | 고객 주문 자체의 생성·해제, 외부 운송 용량 |
 
 이 구분은 단순한 용어 문제가 아니다. Kanban만 적용해 보충 주문을 통제하고도 supplier 생산능력이나 truck dispatch를 그대로 두면, 주문은 줄어도 납품 지연은 줄지 않을 수 있다. 반대로 CONWIP만 적용하면 공장 안의 작업장 WIP는 줄어도, 사전 작업장 pool이나 외부 공급업체 backlog가 커질 수 있다. POLCA만 적용하면 개별 공정 시작은 제어하지만, 최초 작업장에 주문을 언제 넣을지는 별도 결정으로 남는다. [Thürer et al. (2025)](https://doi.org/10.1007/s10696-024-09532-2); [Fernandes et al. (2023)](https://doi.org/10.1080/09537287.2021.1995635)
+
+다만 이 2025년 논문이 평가한 자체 시뮬레이션은 make-to-stock shop이며, assembly를 포함하지 않고 제품 운송시간을 생략하며, 모든 주문이 수락되고 자재와 필요한 공정 정보가 사용 가능하다고 가정한다. 따라서 세 의사결정의 분류는 유용하지만, 이 논문의 성능 결과를 외부 트럭 네트워크의 직접 증거로 보면 안 된다. [Thürer et al. (2025)](https://doi.org/10.1007/s10696-024-09532-2)
 
 ### 2.1 의사결정의 수학적 정의
 
@@ -524,6 +526,7 @@ W_c(t_c)=W_{\mathrm{norm}}
 | Marek et al. (2001) WSC PDF | 공개 PDF: https://informs-sim.org/wsc01papers/122.PDF | Kanban/CONWIP의 4-station benchmark와 Arena/SIMAN 코드가 논문에 수록 | 코드의 별도 오픈소스 라이선스는 not found; Arena/SIMAN 실행환경 필요; 외부 트럭 없음 |
 | Thürer et al. (2020) lot synchronization | 공개 저자 원고: https://eprints.lancs.ac.uk/id/eprint/138358/1/Fernandes_et_al_Text_Tables_Figures_Appendices_2019.pdf | 432 scenarios×100의 실험 구조와 결과를 확인 가능 | 온라인 supplement DOI가 언급되지만 원시 seed 데이터·실행 가능한 모델의 공개 여부는 not found |
 | Xanthopoulos & Koulouriotis (2021) | 공개 논문: https://doi.org/10.14743/apem2021.4.414 | 5-stage 다제품 pull control 비교 결과; JaamSim 사용 | 논문에서 실행 가능한 JaamSim 모델 파일은 not found |
+| Thürer et al. (2025) MFC | CC BY 4.0 공개 논문: https://doi.org/10.1007/s10696-024-09532-2 | order generation·release·authorization 구분과 통합 제어 실험 | 자체 모델은 운송·assembly를 생략; 원시 데이터·실행 코드 not found |
 | Wang et al. (2021) POLCA | CC BY 공개 논문: https://doi.org/10.3390/su13063452 | POLCA 카드 산정식과 현장 사례 | 원자료는 “on demand”; 독립 실행 모델은 not found |
 | Bokor & Altendorfer (2025) | CC BY 공개 논문: https://doi.org/10.1007/s10696-024-09547-9 | dynamic WIP cap 실험과 parameter range | 데이터는 합리적 요청 시 제공한다고 기재; 완전한 실행 코드 공개는 not found |
 | Zaenglein (2000) MIT thesis | MIT DSpace: https://hdl.handle.net/1721.1/34710 | 자동차 외부 Kanban 현장 관찰 | 학위논문, 단일 현장, 별도 오픈 데이터·코드 라이선스 not found |
@@ -734,10 +737,10 @@ C_{\mathrm{late,open}}(H)=
 9. Xanthopoulos, D., & Koulouriotis, D. (2021). “A comparative study of different pull control strategies in multi-product manufacturing systems using discrete event simulation.” Advances in Production Engineering & Management, 16(4), 473–484. https://doi.org/10.14743/apem2021.4.414
 10. Silva, C., Ferreira, L. M., Thürer, M., & Stevenson, M. (2016). “Improving the logistics of a constant order-cycle kanban system.” Production Planning & Control, 27(7–8), 650–659. https://doi.org/10.1080/09537287.2016.1165302
 11. Zaenglein, R. W. (2000). “External Kanban Systems in Automotive Assembly.” MIT Master’s Thesis. https://hdl.handle.net/1721.1/34710
-12. Wang, W., Khalid, Q. S., Abas, M., Li, H., Azim, S., Babar, A. R., Saleem, W., & Khan, R. (2021). “Implementation of POLCA Integrated QRM Framework for Optimized Production Performance—A Case Study.” Sustainability, 13(6), 3452. https://doi.org/10.3390/su13063452
+12. Wang, W. et al. (2021). “Implementation of POLCA Integrated QRM Framework for Optimized Production Performance—A Case Study.” Sustainability, 13(6), 3452. https://doi.org/10.3390/su13063452
 13. Woschank, M., Dallasega, P., König, A., & Hoffelner, M. (2024). “Potentials of using real-time data to increase the update frequency of production control systems.” Flexible Services and Manufacturing Journal. https://doi.org/10.1007/s10696-024-09550-0
 14. Bokor, T., & Altendorfer, K. (2025). “Extending ConWIP by flexible capacity and WIP-cap adjustment for a make-to-order multi-item multi-stage production system.” Flexible Services and Manufacturing Journal. https://doi.org/10.1007/s10696-024-09547-9
-15. Thürer, M., Fernandes, N. O., & Stevenson, M. (2025). “Material flow control in make-to-stock production systems: an assessment of order generation, order release and production authorization by simulation.” Flexible Services and Manufacturing Journal. https://doi.org/10.1007/s10696-024-09532-2
+15. Thürer, M., Fernandes, N. O., Lödding, H., & Stevenson, M. (2025). “Material flow control in make-to-stock production systems: an assessment of order generation, order release and production authorization by simulation.” Flexible Services and Manufacturing Journal. https://doi.org/10.1007/s10696-024-09532-2
 
 ---
 
