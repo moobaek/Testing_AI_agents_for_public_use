@@ -281,7 +281,7 @@ $$
 
 ### 4.4 단순 매칭과 다자 조립의 차이
 
-Jean Mairesse, Pascal Moyal (2016), Stability of the Stochastic Matching Model, Advances in Applied Probability. https://arxiv.org/abs/1404.6677 ; 학술지 레코드 https://www.cambridge.org/core/journals/advances-in-applied-probability/article/abs/stability-of-the-stochastic-matching-model/0A7064995A1A9EDE90512984B4BC4E73 .
+Jean Mairesse, Pascal Moyal (2016), Stability of the Stochastic Matching Model, Journal of Applied Probability. https://arxiv.org/abs/1404.6677 ; 학술지 레코드 https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/stability-of-the-stochastic-matching-model/0A7064995A1A9EDE90512984B4BC4E73 .
 
 일반 그래프에서 도착 품목이 두 개씩 즉시 매칭되어 함께 떠나는 모델에 대해, 독립집합 \(I\)의 도착률 합은 그 이웃집합 \(N(I)\)의 합보다 작아야 한다는 자연스러운 필요조건 NCOND를 사용한다.
 
