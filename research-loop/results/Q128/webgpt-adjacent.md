@@ -160,21 +160,21 @@ C_{\text{future}}(a)\mid\mathcal F_t]
 
 ### 2.2 2021~2022년 다중 공급원과 주문추적
 
-**Song, Zhang, & Chen (2022), Manufacturing & Service Operations Management**
+**Song, Xiao, Zhang, & Zipkin (2022; online 2021), Operations Research 70(4), 2421–2438**
 
 *Smart Policies for Multisource Inventory Systems and General Tandem Queues with Order Tracking and Expediting*
 
-https://doi.org/10.1287/msom.2020.0905
+https://doi.org/10.1287/opre.2021.2124
 
 이 연구는 정상 공급과 급행 공급이 서로 다른 리드타임·대기열을 갖는 다중 공급원 문제를 다룬다. 정상 공급원은 직렬 대기열을 거치고, 급행 공급원은 더 빠른 경로를 사용한다. 연구의 핵심은 주문추적과 공급망의 실시간 정보를 정책에 얼마나 반영해야 하는가다.
 
-연구는 주문추적 정책의 정보량과 복잡성을 비교한다. 급행 결정에 모든 upstream 혼잡정보를 무조건 넣는 것이 항상 좋은 것은 아니며, 정책 구조와 상태 표현에 따라 간단한 정책이 경쟁력 있는 결과를 낼 수 있음을 보인다. 정확한 정책 임계값의 TAKT 적용 수치는 논문 원문과 시뮬레이터의 리드타임·대기열 정의를 맞춘 후 계산해야 한다. 자동차 운송망에서 정상·급행 운송이 동일한 도크나 도로를 공유한다면, 논문의 급행 경로가 정상 경로의 특정 대기 단계를 우회한다는 가정을 그대로 적용하면 안 된다.
+연구는 Policy-M과 Policy-E를 비교한다. Policy-M은 정상 공급원 선택의 유연성을 유지하지만 급행 결정에서 upstream 혼잡정보를 무시한다. Policy-E는 가장 먼 정상 공급원에서만 주문하지만 급행 결정에는 upstream과 downstream 혼잡정보를 모두 반영한다. 저자들은 다양한 조건에서 최선의 Policy-M이 거의 모든 경우 최선의 Policy-E보다 낮은 평균비용을 보였고, 더 일반적인 정책은 Policy-M을 약간 개선했다고 보고한다. 정확한 정책 임계값의 TAKT 적용 수치는 논문 원문과 시뮬레이터의 리드타임·대기열 정의를 맞춘 후 계산해야 한다. 자동차 운송망에서 정상·급행 운송이 동일한 도크나 도로를 공유한다면, 논문의 급행 경로가 정상 경로의 특정 대기 단계를 우회한다는 가정을 그대로 적용하면 안 된다.
 
 **TAKT 이전:** 현재 재고만 보지 말고 이미 출발한 주문의 위치·남은 시간·급행 공급원의 대기 작업량을 상태에 포함한다. 반대로 모델에 실제로 존재하지 않는 독립 급행 경로나 무제한 급행 용량을 가정하지 않는다.
 
 ### 2.3 2025년 불확실 리드타임과 주문추적
 
-**Song, Zhang, & Yu (2025), Operations Research**
+**Song, Xiao, & Zhang (2025), Operations Research 73(6), 2867–2885**
 
 *Optimal Dual-Sourcing Inventory Policies with Order Tracking: Backlogging and Lost Sales Under Uncertain Lead Times*
 
@@ -211,10 +211,10 @@ f \ge b\tau
 - \(f\): 급행 배송의 단위당 비용
 - \(b\): 단위당·기간당 백오더 비용
 - \(\tau\): 공급 중단 기간
-- \(\lambda\): 소매점별 수요율
+- \(\lambda\): 공급 중단기간 전체에 대한 소매점별 Poisson 수요 평균(강도)
 - \(a\): 소매점별 재고 수준
 - \(n\): 소매점 수. 정리의 적용 조건은 \(n\ge2\)
-- 정리의 모델 조건에는 \(a\ge1\), \(\lambda\ge a\), 소매점 간 동일한 백오더·급행 비용, 동일한 보유비용, 독립적인 Poisson 수요 등 특정 구조가 포함된다.
+- 정리의 모델 조건에는 \(a\ge1\), \(\lambda\ge a\), 소매점 간 동일한 백오더·급행 비용, 동일한 보유비용, 독립적인 Poisson 수요 등 특정 구조가 포함된다. 이 정리에서 \(\lambda\)는 중단기간 전체 수요의 Poisson 평균이지, 일반적인 틱당 수요율이 아니다.
 
 따라서 이 식은 급행 비용과 백오더 비용의 비율이 중단 기간·수요율·재고 수준에 따라 달라진다는 것을 보여준다. **생산라인 정지비에 대한 급행 허용 배수는 아니다.** 또한 이 정리는 중앙 집중과 분산 재고 중 어느 구조가 더 싼지를 판단하는 조건이지, 매 틱의 PFA 승인 임계값이 아니다.
 
@@ -232,15 +232,15 @@ f \ge b\tau
 
 실제 파트너 데이터 실험은 23개 부품, 15개 지역 물류센터, 약 4,400개 딜러를 포함한다. 논문은 138개 문제 시나리오와 364일 기간의 반복 시뮬레이션으로 정책을 평가한다. SP-N 정책은 기존 I-DFI 대비 평균 총비용을 약 4.2%, NV-N 정책은 약 2.4% 줄였다고 보고한다. 이는 애프터서비스 유통망의 비용 결과다. 생산라인 정지비·작지 지각비가 주된 목적함수인 TAKT에 이 절감률을 예측값으로 적용하면 안 된다.
 
-원자료의 파트너 실데이터 공개 다운로드 위치는 not found. 논문과 온라인 부록은 공개되어 있지만, 원시 파트너 데이터의 재사용 조건은 not found. 출처: https://doi.org/10.1287/msom.2023.0249
+원자료의 파트너 실데이터 공개 다운로드 위치는 not found. 논문은 CC BY-NC 4.0 조건의 공개 접근이며 온라인 부록도 제공된다. 원시 파트너 데이터의 공개 다운로드 및 재사용 조건은 not found. 출처: https://doi.org/10.1287/msom.2023.0249
 
 ### 2.5 안전재고와 급행을 대체재가 아닌 공동 제어수단으로 취급
 
-**Klosterhalfen, Dittmar, & Willems (2023), European Journal of Operational Research 310(1), 355–367**
+**Klosterhalfen, Willems, & Dittmar (2023), European Journal of Operational Research 307(2), 745–757**
 
 *Strategic Safety Stock Placement in Supply Chains With Expediting*
 
-https://doi.org/10.1016/j.ejor.2022.10.029
+https://doi.org/10.1016/j.ejor.2022.08.045
 
 이 연구는 보장 서비스 수준(guaranteed service) 재고 배치 모델에 급행이라는 두 번째 대응수단을 추가한다. 급행을 고려하지 않는 안전재고 배치(S-GS)와 급행을 함께 고려하는 2C-GS를 비교한다. 논문은 단계별 최적 base-stock 수준이 두 개의 base-stock 계산 결과 중 큰 값으로 표현되는 구조를 제시한다. 정확한 두 계산식의 기호를 여기서 재현하는 것은 원문 전체 수식 대조 없이 단정하지 않으며, 해당 식을 그대로 인용하지 않는다.
 
@@ -250,7 +250,7 @@ TAKT에 대한 의미는 반복적으로 급행 운송을 써서 재고 부족�
 
 ### 2.6 공급자 리드타임 유연성: 급행 운송 전에 시도할 수 있는 대안
 
-**Yu & Song (2024), Manufacturing & Service Operations Management 26(6), 2194–2211**
+**Yu, Deng, & Song (2024), Manufacturing & Service Operations Management 26(6), 2194–2211**
 
 *Conditional Lead-Time Flexibility in an Assemble-to-Order System*
 
@@ -344,7 +344,7 @@ P(T_i^{E}\le t_{\text{need}}\mid
 \text{공급자, 경로, 운송모드, 현재 위치, 시각 }t)
 \]
 
-평균 ETA 하나만 제공하면 정상 도착할 확률, 라인 정지 전에 도착할 확률, 급행이 실제로 배치 시작을 앞당길 확률을 구분할 수 없다. 점예측 모델의 잔차 또는 조건부 분위수·분포를 별도로 보정해야 한다. 논문에 사용된 회사 구매주문 원자료의 공개 다운로드는 not found. 출처: https://doi.org/10.1177/10591478251328630
+평균 ETA 하나만 제공하면 정상 도착할 확률, 라인 정지 전에 도착할 확률, 급행이 실제로 배치 시작을 앞당길 확률을 구분할 수 없다. 점예측 모델의 잔차 또는 조건부 분위수·분포를 별도로 보정해야 한다. 논문은 공개 접근이지만 정확한 라이선스 버전은 not found. 회사 구매주문 원자료의 공개 다운로드도 not found. 출처: https://doi.org/10.1177/10591478251328630
 
 ### 3.3 배송 실패와 부분 납품을 평균 수량으로 치환하지 말 것
 
@@ -451,11 +451,11 @@ V_t(s)
 
 ### 5.2 병원 혈소판 재고: 급행·반품을 제어밴드로 운영
 
-**Abouee-Mehrizi et al. (2022), Production and Operations Management**
+**Chen, Song, Shang, & Xiao (2022), Production and Operations Management**
 
 *Managing Hospital Platelet Inventory with Mid-Cycle Expedited Replenishments and Returns*
 
-https://doi.org/10.1111/poms.13765
+https://doi.org/10.1111/poms.13662
 
 이 연구는 유효기간이 짧은 혈소판 재고를 대상으로 주기 중간의 급행 보충과 반품을 함께 다룬다. 수요·유효기간·재고상태에 따라 두 개의 임계값을 갖는 control-band 형태의 정책을 분석한다.
 
@@ -470,7 +470,6 @@ TAKT로 옮길 수 있는 부분은 급행과 정상 조달 사이에 무조건 
 | Yu & Song 2024, assemble-to-order | 40% | 단위 리드타임 조정비 / 급행 공급원 주문비 | 공급자 일정 당김이 가능한 경우 대안으로 시험. 라인 정지비 배수 아님 |
 | Klosterhalfen et al. 2023, 다계층 공급망 | 평균 약 7%, 최대 약 42% | 급행을 고려하지 않은 안전재고 배치(S-GS)와 급행 포함 2C-GS의 비용 차이 | 안전재고와 급행을 함께 최적화할 근거. 급행 자체의 비용 절감률 아님 |
 | Deng et al. 2026, 다품목 조립 | 최적성 격차의 상당한 감소, 구체 수치 not found | CSBS와 Tailored Base-Surge 벤치마크 비교 | 핵심 부품만 급행하는 구조를 우선 시험 |
-| Shao et al. 2026, 조립 APB 프리프린트 | 평균 6.8%; MILP 7.7% 및 3.5% | 47개 적격 사례에서 APB 대 CSBS, MILP 휴리스틱은 47개·나머지 25개 사례 | 매우 최근 프리프린트. 독립 검증 전 TAKT 성능 가정으로 사용 금지 |
 | van der Haar et al. 2026, ASML | 중요 자재 부족 10% 초과 감소 | DRL에서 얻은 통찰을 기존 NORA 알고리즘에 반영한 후 | 대규모 정책학습의 실무 가능성. TAKT의 비용절감률 아님 |
 | Reiners et al. 2025, 장비 제조사 | MSE 34.84% 개선, 재고자본 약 7% 감소 | 계획 리드타임 예측과 서비스 수준을 유지한 재고 시뮬레이션 | 공급 리드타임 마스터데이터 개선에 참고. 급행 ETA 정확도 아님 |
 | Du et al. 2025, 항공화물 | 평균 최적성 격차 10% 미만, 보강정책 5% 미만 | 항공화물 매출 최대화 MDP 근사정책 | 용량 기회비용과 상태공간 축소만 이전 |
@@ -487,9 +486,9 @@ TAKT로 옮길 수 있는 부분은 급행과 정상 조달 사이에 무조건 
 | Deng et al. (2026) CSBS 보충자료 | 코드·데이터·재현 파일 제공 표시 | https://doi.org/10.1287/opre.2023.0411 ; 별도 재사용 라이선스 not found | 다품목 조립의 critical-set 급행 정책 벤치마크 |
 | van der Haar et al. (2026) ASML DRL | 연구 코드와 수치 실험용 생성 데이터 저장소 | https://github.com/JFvdH/Industrializing-DRL-for-OSPIM ; 저장소 최상위 라이선스 not found. ASML 원시 운영 데이터 공개 not found | 행동공간 분해·교차 SKU 학습·보상 평활화 참고 |
 | Zhao et al. (2026) GM 애프터서비스 연구 | 논문 및 온라인 부록 | https://doi.org/10.1287/msom.2023.0249 ; 파트너 원시데이터 공개 위치 not found | 다계층 재고와 급행을 함께 최적화하는 비교 사례 |
-| Reiners et al. (2025) | 논문과 데이터 수집·모델링 설명 | https://doi.org/10.1177/10591478251328630 ; 기업 데이터는 익명화·비공개, 원시자료 저장소 not found. 공개 논문 저장소는 비상업 조건 표시 | 구매 리드타임 예측의 데이터 특성과 모델 검증 설계 |
+| Reiners et al. (2025) | 논문과 데이터 수집·모델링 설명 | https://doi.org/10.1177/10591478251328630 ; 기업 데이터는 익명화·비공개, 원시자료 저장소 not found. 논문은 Open Access로 제공되며 정확한 라이선스 버전은 not found | 구매 리드타임 예측의 데이터 특성과 모델 검증 설계 |
 | Du et al. (2025) 항공화물 | 논문, 현실 항공사 데이터 기반 실험 설명 | https://doi.org/10.1016/j.tre.2025.104088 ; 실제 항공사 데이터 다운로드 링크 not found | 다차원 적재용량·기회비용 모델링 참고 |
-| Shao et al. (2026) APB·배송위험 프리프린트 | 공개 SSRN 프리프린트 | APB: https://doi.org/10.2139/ssrn.7604122 ; 배송위험: https://doi.org/10.2139/ssrn.7530821. 프리프린트의 독립 재사용 라이선스 not found | 가장 최신 조립·배송위험 정책을 검토할 때 사용. 동료심사 논문과 구분 |
+| Shao et al. (2026) 배송위험 프리프린트 | 공개 SSRN 프리프린트 | https://doi.org/10.2139/ssrn.7530821 ; SSRN 페이지에 CC0 1.0 Universal 표시 | 배송 실패·부분 납품과 이중조달 정책의 최신 참고. 동료심사 논문과 구분 |
 | Zhuang et al. (2023) JD Logistics | 공개 논문 | https://doi.org/10.1007/s42524-022-0240-2 ; 기업 운영 원시데이터·코드 저장소 not found | CVaR와 강건한 배송시간 제약의 참고 구현 |
 
 **공개 벤치마크의 공백:** 자동차 조립공장의 PFA 승인 로그, 급행/정상 운송의 실제 도착시간, 실제 급행 운임, 공급업체/고객 비용 부담, 배치별 생산라인 정지비를 함께 공개하는 데이터셋은 not found. 따라서 기존 공개 데이터로 운송 ETA와 비용 배수를 직접 검증할 수 있다고 주장하면 안 된다.
@@ -673,7 +672,7 @@ E[C_{\text{shortage avoided}}\mid\mathcal F_t]
 - CSBS의 점근적 최적성은 정상 리드타임이 커지는 조건에 대한 결과다. 8.6일 유한기간 시뮬레이터에서 같은 최적성 보장이 성립한다는 뜻은 아니다. 출처: https://doi.org/10.1287/opre.2023.0411
 - 40% conditional lead-time flexibility 임계값은 해당 assemble-to-order 모델의 조정비와 급행 주문비 사이의 비교다. 출처: https://doi.org/10.1287/msom.2023.0520
 - 1.5배 급행비 예제는 단위·기간당 백오더 비용을 사용하는 애프터서비스 재고 모델의 수치다. 생산라인 정지비와 비교할 수 없다. 출처: https://doi.org/10.1287/msom.2023.0249
-- 2026년 APB 및 delivery-risk 결과는 최신 SSRN 프리프린트다. 동료심사 확정 결과와 구분해야 한다. 출처: https://doi.org/10.2139/ssrn.7604122 ; https://doi.org/10.2139/ssrn.7530821
+- 2026년 delivery-risk 결과는 SSRN 프리프린트다. 동료심사 확정 결과와 구분해야 한다. 출처: https://doi.org/10.2139/ssrn.7530821
 - ASML의 10% 초과 중요 자재 부족 감소는 DRL 정책의 통찰을 기존 NORA 알고리즘에 반영한 산업 사례다. TAKT의 성과 예측값이 아니다. 출처: https://doi.org/10.1016/j.ejor.2026.04.006
 
 ### 10.3 not found
