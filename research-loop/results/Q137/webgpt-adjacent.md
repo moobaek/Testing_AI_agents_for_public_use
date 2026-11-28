@@ -75,7 +75,7 @@ T_b^{kit} = \max_{i\in K_b} A_{bi}
 라인/기계가 배치 시작 가능한 시각을 \(T_b^{line}\)이라 하면, 모든 자재가 준비된 뒤 실제 생산 가능 상태가 될 때까지의 자재 동기화 대기는 다음처럼 구분할 수 있다.
 
 \[
-W_b^{join} = \max(0,\ T_b^{kit}-T_b^{line})
+W_b^{kit-hold} = \max(0,\ T_b^{line}-T_b^{kit})
 \]
 
 반대로 라인이 먼저 준비되어 자재를 기다리는 시간은 다음과 같다.
@@ -738,7 +738,7 @@ J_{core}=J_{stop}+J_{tardy}
 - KOT: 계획된 배치 중 완전 키트가 요구 시각까지 준비된 비율
 - \(T_b^{kit}\): 배치별 마지막 필수 부품의 가용 시각
 - \(\Delta_b^{sync}\): 첫 부품과 마지막 부품의 가용 시각 차이
-- \(W_b^{join}\): 라인 준비 시각과 키트 준비 시각의 차이
+- \(W_b^{starve}\): 라인이 준비된 뒤 완전 키트를 기다리는 시간
 - 공장/품목별 재고 부족 빈도와 부족량
 - 전체 시스템 무정지 시나리오 비율
 
@@ -897,9 +897,6 @@ License: MIT
 
 **[R22]** Zhang, Z. et al. (2022). “Restricted survival benefit with right-censored data.” *Biometrical Journal*, 64(4), 696–713.  
 https://doi.org/10.1002/bimj.202000392
-
-**[R33]** Timonina-Farkas, A., Ceryan, O. & Gürler, Ü. (2022). “Limiting the impact of supply chain disruptions in the face of distributional uncertainty in demand.” *Production and Operations Management*, 31(7).  
-https://doi.org/10.1111/poms.13781
 
 ### 공개 구현·벤치마크
 
