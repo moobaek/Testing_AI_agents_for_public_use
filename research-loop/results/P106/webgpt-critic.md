@@ -11,7 +11,7 @@
 - 조사 시각: 2026-11-29
 - 관점: 회의론자·반증·실패 조건·음성/무효 결과·측정 편향
 - 범위: 순환 가열·건조 루프, 공기 혼합체적, 수송 지연, 복귀 공기 수분 부하, 다공성 제품의 흡·탈습, 독립 검증 자료
-- 기존 자료: 같은 경로의 \`research-loop/results/P106/webgpt.md\`를 먼저 읽었다. 그 문서의 일반적인 모델 계열과 표준 설명을 반복하지 않고, 그 문서에서 사용하지 않은 실험·센서·흡착 동역학·RTD 반례를 우선했다.
+- 기존 자료: 같은 경로의 `research-loop/results/P106/webgpt.md`를 먼저 읽었다. 그 문서의 일반적인 모델 계열과 표준 설명을 반복하지 않고, 그 문서에서 사용하지 않은 실험·센서·흡착 동역학·RTD 반례를 우선했다.
 - 주의: 프로젝트 내부 수치와 현재 기능 범위는 사용자가 제공한 브리프를 전제로 한다. 외부 문헌의 계수·시간상수는 해당 연구의 장치·재료·조건에만 적용되는 관측값이지, 프로젝트 장치의 보정값이 아니다.
 
 ---
@@ -48,6 +48,7 @@
 
 - 2021년 fixed-bed regenerator 연구에서는 온도와 습도가 동시에 바뀌는 비등온 과도 구간에서 습도 측정값이 실제보다 크게 나타나는 현상이 보고됐다. [S11]
 - 2016년 실리카겔 코팅 열·에너지 휠 실험에서는 센서 자체와 흡착층의 응답을 분리해야 했고, 유량과 흡·탈착 방향에 따라 두 개의 시간상수가 크게 달라졌다. [S10]
+- 반대로 Fathieh et al. (2016)의 별도 소형 실리카겔 코팅 휠 연구에서는 제한된 재료·운전 범위에서 습도 step 응답을 1차 선형계로 근사하고 표준 시험과 좋은 일치를 얻었다. 즉 1차 모델이 항상 틀린 것도 아니며, 검증 범위를 넘어 일반화하는 것이 문제다. [S10b]
 - 2019년 목재 세포벽 수증기 흡착 동역학 검토는 Fick 확산 가정과 parallel exponential kinetics(PEK) 모델의 물리적 해석에 강한 한계를 제시한다. [S6, S7]
 - 2026년 재순환율 96.7%인 clean/dry room 실험에서는 CO₂ 추적자 농도가 재순환으로 되돌아와 공기 연령을 계산할 수 없었다. 물은 제습기에서 제거되지만 CO₂는 같은 방식으로 제거되지 않으므로, CO₂ 추적자를 수증기 수송의 대리변수로 쓰는 것도 위험하다. [S5]
 
@@ -513,6 +514,7 @@ Petersen, Gorman, Sparrow(2018)는 두 개의 90° 엘보가 가까이 배치될
 
 | 연구·조건 | 보고된 수치 | 단위·분모 | 해석과 전이 한계 |
 |---|---|---|---|
+| Fathieh et al. (2016), 소형 silica-gel 코팅 휠, 입자 55 μm·공극 폭 77.5 Å | step 응답을 1차 선형계로 근사, 표준 시험과 좋은 일치 | 해당 소형 휠·재료·운전 범위 | 제한 조건 안에서는 단순 모델이 충분할 수 있다. 저자들은 상관식이 특정 desiccant와 운전범위에만 유효하다고 명시한다. [S10b] |
 | Fathieh(2016), 센서만, 23°C, RH 계단, Re=87 | 상승 시 \(\tau_1=6.4\pm0.3\), \(\tau_2=88.8\pm21.4\); 하강 시 \(\tau_1=7.1\pm0.5\), \(\tau_2=80.9\pm13.4\) | 초(s), 센서 step-response 적합 시간상수 | 센서 자체도 두 시간상수로 나타날 수 있다. 모든 습도 센서에 적용 불가. [S10] |
 | Fathieh(2016), 실리카겔 코팅 열·에너지 휠, RH 계단 상승, Re=26 | \(\tau_1=60.2\), \(\tau_2=469.3\) | 초(s), 시험 장치 응답 | 공기 수송만이 아니라 흡착층의 저장 응답을 포함하는 장치별 결과. [S10] |
 | Fathieh(2016), 같은 장치, Re=174 | 상승 시 \(\tau_1=12.2\), 두 번째 모드 관측 안 됨 | 초(s) | 유량 증가에 따라 응답이 달라졌으며, 낮은 유량의 두 시간상수를 고정해 적용하면 안 된다. [S10] |
@@ -1101,6 +1103,11 @@ https://doi.org/10.1016/j.cemconres.2011.07.009
 ### 센서·건조기·시험 장치
 
 **[S10]** Fathieh, Farhad, 2016. *A Novel Transient Testing Method for Heat/Energy Wheel Components*. PhD thesis, University of Saskatchewan.  
+https://harvest.usask.ca/handle/10388/7381  
+PDF: https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e-2f58129bbd39/content
+
+**[S10b]** Fathieh, Farhad; Rafati Nasr, M.; Sadeh, S.; Besant, R.W.; Evitts, R.W.; Müller, J.; Simonson, C.J., 2016. “Determination of air-to-air energy wheels latent effectiveness using humidity step test data.” *International Journal of Heat and Mass Transfer*, 103, 501–515.  
+https://doi.org/10.1016/j.ijheatmasstransfer.2016.07.046
 https://harvest.usask.ca/handle/10388/7381  
 PDF: https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e-2f58129bbd39/content
 
