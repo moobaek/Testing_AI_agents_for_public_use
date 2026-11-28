@@ -175,7 +175,7 @@ u_\omega\ge x+z_\omega-A(f+d_\omega-s_\omega)
 4. 남은 horizon을 다시 최적화한다.
 5. 이미 출발·확정된 용량은 firm 상태로 고정하고, 아직 확정하지 않은 미래 부분만 재배분한다.
 
-2021년 SteadieSeifi, Dellaert, van Woensel의 perishable multimodal transport 연구는 트럭·철도·바지선과 빈 장비 재배치를 포함한 scenario-based rolling-horizon 프레임워크를 제시한다. 계획 horizon은 며칠이다. 논문은 12시간 간격의 재계획을 예로 설명하고, 실험의 기준 roll은 24시간(90 rolls)이며 6·12·24·48시간 간격을 민감도 비교한다. 20개 위치, 3개 운송수단, 90회의 rolling re-optimization을 포함한 실험에서 stochastic model의 평균 비용은 deterministic benchmark보다 약 4.20~12.24% 낮았고, 시나리오 크기에 따라 66~80%의 roll에서 개선되었다. 전체 재최적화를 하지 않는 부분 계획은 fixed cost 약 10.57%, total cost 약 12.18% 증가했다. [S3]
+2021년 SteadieSeifi, Dellaert, van Woensel의 perishable multimodal transport 연구는 트럭·철도·바지선과 빈 장비 재배치를 포함한 scenario-based rolling-horizon 프레임워크를 제시한다. 계획 horizon은 며칠이다. 논문은 6·12·24·48시간 roll interval을 비교하며, main scenario experiment는 24시간 interval로 90회 rolling re-optimization을 수행한다. 20개 위치, 3개 운송수단, 90회의 rolling re-optimization을 포함한 실험에서 stochastic model의 평균 비용은 deterministic benchmark보다 약 4.20~12.24% 낮았고, 시나리오 크기에 따라 66~80%의 roll에서 개선되었다. 전체 재최적화를 하지 않는 부분 계획은 fixed cost 약 10.57%, total cost 약 12.18% 증가했다. [S3]
 
 이 숫자는 농산물·다중운송·빈 장비가 포함된 논문 시나리오의 결과이지 자동차 부품의 보장된 절감률이 아니다. 전이 가능한 것은 **매번 모든 미래를 고정하지 않고, 새 정보가 들어올 때 남은 계획을 재계산하는 구조**다. 12시간을 TAKT의 정답 주기로 복사하면 안 된다.
 
