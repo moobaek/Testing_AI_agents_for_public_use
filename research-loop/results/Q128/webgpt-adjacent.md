@@ -412,7 +412,7 @@ https://doi.org/10.1016/j.ejor.2026.04.006
 
 TAKT에 대한 이전 가능성이 높은 요소는 행동공간 분해와 부품·공장 간 공유 학습이다. 다만 ASML의 서비스 부품망은 자동차 생산라인의 30초 틱, BOM 동시충족, 차량 법규, 8.6일 유한기간과 다르다. 10% 초과 부족 감소를 TAKT에서 기대할 수 있는 성과로 쓰면 안 된다.
 
-연구 코드 저장소는 공개되어 있다: https://github.com/JFvdH/Industrializing-DRL-for-OSPIM . 저장소의 최상위 라이선스 파일 또는 GitHub의 명시적 라이선스 메타데이터는 not found. 따라서 코드가 공개되어 있다는 이유만으로 상업적 재사용이 허용된다고 간주하지 않는다. 저장소의 실험용 생성 데이터와 ASML의 원시 운영 데이터도 구분해야 한다. 원시 ASML 거래 데이터의 공개 다운로드는 not found. 논문 PDF는 TU/e 저장소에서 TAVERNE 조건과 2027-04-01 엠바고가 표시된다. 출처: https://research.tue.nl/en/research-outputs/industrializing-deep-reinforcement-learning-for-operational-spare
+연구 코드 저장소는 공개되어 있다: https://github.com/JFvdH/Industrializing-DRL-for-OSPIM . 저장소의 최상위 라이선스 파일 또는 GitHub의 명시적 라이선스 메타데이터는 not found. 따라서 코드가 공개되어 있다는 이유만으로 상업적 재사용이 허용된다고 간주하지 않는다. 저장소의 실험용 생성 데이터와 ASML의 원시 운영 데이터도 구분해야 한다. 원시 ASML 거래 데이터의 공개 다운로드는 not found. 논문 PDF는 TU/e 저장소에서 TAVERNE 조건과 2027-04-01 엠바고가 표시된다. 출처: https://research.tue.nl/nl/publications/industrializing-deep-reinforcement-learning-for-operational-spare/
 
 ### 4.3 예측을 거쳐 최적화하지 않고, 의사결정을 직접 학습
 
