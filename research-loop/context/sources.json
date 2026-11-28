@@ -1,0 +1,49 @@
+{
+ "base": "../platform_all/factory_automation_mvp_web/claude",
+ "files": [
+  {
+   "from": "leipzig-backward-graph-20261127.md"
+  },
+  {
+   "from": "logistics-research-crosscheck-20261127.md"
+  },
+  {
+   "from": "math-first-batch-review-20261128.md"
+  },
+  {
+   "from": "math-second-batch-review-20261128.md"
+  },
+  {
+   "from": "math-third-batch-review-20261128.md"
+  },
+  {
+   "from": "backward-graph-boards-20261128.md"
+  },
+  {
+   "from": "backward-graph-ontology-mapping-20261128.md"
+  },
+  {
+   "from": "leipzig-return-choice-result-20261128.md"
+  },
+  {
+   "from": "logistics-next-checklist-20261128.md"
+  },
+  {
+   "from": "objective-formula-all-levers-20261123.md"
+  },
+  {
+   "from": "objective-args-lever-roles-review-20261124.md"
+  },
+  {
+   "from": "ams-funnel-root-cause-20261110.md"
+  },
+  {
+   "from": "../docs/factory_scene/COMMON_ENGINE_PROCESS_AUDIT_20261123.md"
+  }
+ ],
+ "local": [
+  "00-PROJECT-BRIEF.md",
+  "01-FACTORY-SIM-BRIEF.md",
+  "02-COMMON-ENGINE-BRIEF.md"
+ ]
+}

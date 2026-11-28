@@ -1,0 +1,8 @@
+{
+ "chatgpt_project": "연구 루프 · TAKT 물류·공장·공통 물리",
+ "project_url": "https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13/project",
+ "created": "2026-11-28 09:02 KST",
+ "uploaded_sources": ["00-PROJECT-BRIEF.md", "01-FACTORY-SIM-BRIEF.md", "02-COMMON-ENGINE-BRIEF.md"],
+ "not_uploaded": "context/files 의 나머지 한국어 문서 13개 — 파일 선택 창을 Claude 가 못 다뤄 요약 세 개만 넣음. 무백이 프로젝트의 「소스」 탭에 끌어다 놓으면 된다",
+ "submit_note": "프로젝트 화면에서 + → 심층 리서치를 켜고 보낸다. H1 – H3 은 프로젝트를 만들기 전이라 일반 채팅에 있다"
+}

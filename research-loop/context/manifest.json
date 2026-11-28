@@ -1,0 +1,98 @@
+[
+ {
+  "name": "leipzig-backward-graph-20261127.md",
+  "from": "leipzig-backward-graph-20261127.md",
+  "bytes": 9827,
+  "sha256": "08698e4a889e76dca3faede39103a540b10a57b5a9016ee273dfae124c19173f"
+ },
+ {
+  "name": "logistics-research-crosscheck-20261127.md",
+  "from": "logistics-research-crosscheck-20261127.md",
+  "bytes": 18434,
+  "sha256": "dd72112e19cd6c89bba7f6e659a5911686e687134e4db02cd9823dcc7f5fbe20"
+ },
+ {
+  "name": "math-first-batch-review-20261128.md",
+  "from": "math-first-batch-review-20261128.md",
+  "bytes": 6932,
+  "sha256": "5948750c6d871101f567d1f2db12c60caf3ec5aef585bc45ad688d291d8cacec"
+ },
+ {
+  "name": "math-second-batch-review-20261128.md",
+  "from": "math-second-batch-review-20261128.md",
+  "bytes": 5004,
+  "sha256": "51566d82892dd2d65d961c2c5ceb5fb1bfaca2ebd01cbf130f6f6a1d96ac8304"
+ },
+ {
+  "name": "math-third-batch-review-20261128.md",
+  "from": "math-third-batch-review-20261128.md",
+  "bytes": 9049,
+  "sha256": "f93c6bb84aefd8ae0397b9506300fa2aa7e8b91d5f3e093f0bf622eef88b129d"
+ },
+ {
+  "name": "backward-graph-boards-20261128.md",
+  "from": "backward-graph-boards-20261128.md",
+  "bytes": 6248,
+  "sha256": "2e04917b38d5878658b1da1a7def7840164a2af23d36a1a156ba67ffaa1a65c1"
+ },
+ {
+  "name": "backward-graph-ontology-mapping-20261128.md",
+  "from": "backward-graph-ontology-mapping-20261128.md",
+  "bytes": 8334,
+  "sha256": "1220f90f2ff7a0d7338d2373d0a8bd8b9c54eebe0dd5178abd90834dd79d134c"
+ },
+ {
+  "name": "leipzig-return-choice-result-20261128.md",
+  "from": "leipzig-return-choice-result-20261128.md",
+  "bytes": 5166,
+  "sha256": "50a5c981d3ff6f63f67e9eea37d10161a4f78f589e9c5b5ce48440d6a6cc0acf"
+ },
+ {
+  "name": "logistics-next-checklist-20261128.md",
+  "from": "logistics-next-checklist-20261128.md",
+  "bytes": 11657,
+  "sha256": "3c199cd7f6e098a9e3e482bd1bf63457f24750323f289410be0a34eea3eb7998"
+ },
+ {
+  "name": "objective-formula-all-levers-20261123.md",
+  "from": "objective-formula-all-levers-20261123.md",
+  "bytes": 15231,
+  "sha256": "25b52746af7de5b55b3c26c6fcd22b3f9ddcc33cf65925cbec8551390cb1db7d"
+ },
+ {
+  "name": "objective-args-lever-roles-review-20261124.md",
+  "from": "objective-args-lever-roles-review-20261124.md",
+  "bytes": 9025,
+  "sha256": "f564213c32336a18f408ccdbc5c2e4e8194de0b35c8f18a1808538e315f9bbd0"
+ },
+ {
+  "name": "ams-funnel-root-cause-20261110.md",
+  "from": "ams-funnel-root-cause-20261110.md",
+  "bytes": 3136,
+  "sha256": "e78636f79e14192a172eafb7249fae012e9c6b9c3f7ef854eecc9afcbed0477f"
+ },
+ {
+  "name": "COMMON_ENGINE_PROCESS_AUDIT_20261123.md",
+  "from": "../docs/factory_scene/COMMON_ENGINE_PROCESS_AUDIT_20261123.md",
+  "bytes": 45440,
+  "sha256": "6e515b15fa1b9c9239be9108eb310ffea66fcadc8acee0dccd8a6a925ed499cd"
+ },
+ {
+  "name": "00-PROJECT-BRIEF.md",
+  "from": "(이 폴더에서 직접 씀)",
+  "bytes": 4297,
+  "sha256": "45f1f79ab77e5630387ee29e22a116aa1a2a4ac2c218cb080016494c16017aa4"
+ },
+ {
+  "name": "01-FACTORY-SIM-BRIEF.md",
+  "from": "(이 폴더에서 직접 씀)",
+  "bytes": 3086,
+  "sha256": "1365bb84226d713b4044ec1539bf5ce0948c3afb8d684e6a21845a6805fefdf1"
+ },
+ {
+  "name": "02-COMMON-ENGINE-BRIEF.md",
+  "from": "(이 폴더에서 직접 씀)",
+  "bytes": 3402,
+  "sha256": "0f8bac856219874f8a277c4239801416bb114aa8aae4599405199be3c518d8bb"
+ }
+]
