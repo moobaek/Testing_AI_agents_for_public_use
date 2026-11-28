@@ -440,8 +440,8 @@ source_url은 주장의 근거 원문(프로젝트 내부 실행은 commit 및 �
 
 ## 11. 2021–2026 진전의 요약 및 이전 경계
 
-| 연도 | 분야와 관찰/방법의 진전 | 이번 과제에서 추가된 요소 | 그대로 옮기면 안 되는 것 |
-|---|---|---|---|
+| 연도 | 분야와 관찰/방법의 진전 | 이번 과제에서 추가된 요소 | 그대로 옮기면 안 되는 것 | 출처 URL |
+|---|---|---|---|---|
 | 2021 | L2RPN 순차 운영 benchmark; WILDS OOD; RL 소표본 불확실성; 양측 IO 제약 | 시나리오/정책 분리, 미본 판·원인, 합법적인 제약 할당 | 전력 물리·이미지 데이터·경제의 외부 수요 변화 | https://proceedings.mlr.press/v133/marot21a.html ; https://proceedings.mlr.press/v139/koh21a.html ; https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html ; https://doi.org/10.1080/09535314.2021.1926934 |
 | 2022 | Dong et al. 복합 도로망 장애; Diem et al. 기업별 시스템 위험; Renesas 지진 회복 발표 | 대체경로의 기능 손실, 규모/중심성 기준의 반증, 복구와 적체 구분 | 연결성 감소율을 OTIF로, 경제손실 비율을 부품비로 변환 | https://www.nature.com/articles/s43247-022-00366-0 ; https://www.nature.com/articles/s41598-022-11522-z ; https://www.renesas.com/en/about/newsroom/update-4-final-impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation-1 |
 | 2023 | Feng et al. 희귀 안전 사건 가속; MacKinnon et al. 군집 추론 지침 | 반례 발견과 확률 추정 분리, 재사용 기준의 공분산 보존 | 자연 주행 데이터의 가속 효과·분포, 소군집 무조건 유효성 | https://doi.org/10.1038/s41586-023-05732-2 ; https://doi.org/10.1016/j.jeconom.2022.04.001 |
