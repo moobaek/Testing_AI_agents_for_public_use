@@ -1,0 +1,330 @@
+[
+  {
+    "title_ko": "대화 발화에서 요구사항 추출",
+    "common": "requirements-engineering",
+    "question": "Question: How can informal chat utterances become atomic, verifiable requirements without losing their original intent? Cover (1) definitions of request, requirement, acceptance criterion, source span and extraction precision/recall/F1; (2) 2022–2026 conversational RE and dialogue extraction studies with dataset sizes, annotation agreement, baselines and measured errors; (3) practical segmentation, coreference resolution, typed extraction and source-span linking; (4) omissions, inferred commitments, compound requests and domain shift; and (5) propose a reproducible utterance-to-requirement schema and extraction benchmark for our named knowledge graphs.",
+    "why": "대화 원문과 검증 가능한 요구사항 사이에 출처가 보존되는 변환 절차를 마련한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2411.19552",
+      "https://werpapers.dimap.ufrn.br/proceedings/WER2025/wer202511.html",
+      "https://doi.org/10.1016/j.dte.2026.100098"
+    ]
+  },
+  {
+    "title_ko": "다중 대화의 의도 변경과 확정",
+    "common": "requirements-engineering",
+    "question": "Question: How should requirements be reconstructed from a conversation in which the user revises, rejects or narrows earlier requests? Cover (1) dialogue-state, intent revision, supersession, commitment and turn-level accuracy definitions; (2) measured results and corpus statistics from real coding-agent conversations and multi-turn requirements benchmarks; (3) an event-sourced representation of proposed, corrected, withdrawn and confirmed intent with source-turn identifiers; (4) recency bias, contradictory turns, context truncation and mistaken assent; and (5) propose a deterministic procedure that derives the current approved requirement set while preserving earlier versions in our graph.",
+    "why": "사용자의 마지막 확정 의도와 에이전트가 임의로 해석한 중간 제안을 구별할 수 있게 한다.",
+    "seeds": [
+      "https://huggingface.co/datasets/SALT-NLP/SWE-chat/blob/main/README.md",
+      "https://arxiv.org/abs/2606.13995",
+      "https://arxiv.org/abs/2610.13022"
+    ]
+  },
+  {
+    "title_ko": "요구사항 도출 면담과 후속 질문",
+    "common": "requirements-engineering",
+    "question": "Question: How effectively can LLMs elicit requirements rather than merely rewrite what stakeholders already say? Cover (1) elicitation completeness, relevant-question rate, redundancy and stakeholder effort definitions; (2) human interview and follow-up-question experiments with sample sizes, expert comparisons and quantitative results; (3) interview plans, scenario prompts and systematic probing for actors, exceptions and constraints; (4) leading questions, simulated-stakeholder validity, repetitive probing and missed tacit needs; and (5) propose an elicitation interview protocol that records candidate requirements and unresolved questions separately for our one-human workflow.",
+    "why": "요청에서 드러나지 않은 필요한 조건을 체계적으로 묻되 확인되지 않은 내용을 확정하지 않게 한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2307.07381",
+      "https://conf.researchr.org/details/RE-2025/RE-2025-Research-Papers/10/Requirements-Elicitation-Follow-up-Question-Generation",
+      "https://www.jstage.jst.go.jp/article/jssst/42/2/42_2_45/_article/-char/en"
+    ]
+  },
+  {
+    "title_ko": "질문할지 가정할지 결정하는 기준",
+    "common": "requirements-engineering",
+    "question": "Question: When should a coding agent ask for clarification instead of choosing a default or acting on an underspecified task? Cover (1) ambiguity, answerability, abstention, expected value of information and cost-sensitive error definitions; (2) underspecified coding and interactive-agent benchmarks with success rates, question counts and comparisons against no-question policies; (3) uncertainty estimation, question selection and explicit assumption logging; (4) unnecessary interruptions, overconfident defaults, artificial user simulators and distribution shifts; and (5) design a risk-based ask/assume/defer rule and evaluation set for our approval queue.",
+    "why": "사람에게 묻는 횟수를 줄이면서 중요한 미확정 조건은 실행 전에 드러내는 판정 규칙을 얻는다.",
+    "seeds": [
+      "https://aclanthology.org/2026.findings-emnlp.15/",
+      "https://arxiv.org/abs/2610.13022",
+      "https://yanyiwei.github.io/projects/underspecified-coding-tasks/index.html"
+    ]
+  },
+  {
+    "title_ko": "요구사항 유형 자동 분류",
+    "common": "requirements-engineering",
+    "question": "Question: How reliably can LLMs classify requirements into functional, quality, constraint, interface and domain-specific subtypes? Cover (1) taxonomy definitions, multi-label confusion matrices, macro/micro F1 and inter-annotator agreement; (2) comparative 2022–2026 studies on established and domain-specific datasets with model, prompt, split and per-class results; (3) controlled labels, few-shot examples, confidence thresholds and human fallback; (4) class imbalance, annotation ambiguity, leakage and cross-domain degradation; and (5) propose a typed requirement classifier mapped to our ontology with an explicit unknown class.",
+    "why": "요구사항의 종류에 따라 후속 설계 조각과 검증 항목을 기계적으로 배정할 수 있게 한다.",
+    "seeds": [
+      "https://doi.org/10.1007/s00766-025-00451-8",
+      "https://arxiv.org/abs/2510.23055",
+      "https://www.sciencedirect.com/science/article/pii/S1877050925031631"
+    ]
+  },
+  {
+    "title_ko": "검증 가능한 명세 문장 작성",
+    "common": "requirements-engineering",
+    "question": "Question: What structured requirement-writing method should agents use to produce precise specifications from approved intent? Cover (1) atomicity, necessity, feasibility, verifiability, EARS patterns and measurable quality attributes with field definitions; (2) LLM specification-writing and quality experiments with dataset sizes, reviewer scores and comparisons with human or template baselines; (3) practical templates for actor, trigger, response, boundary, exception and measurable acceptance conditions; (4) superficially well-formed but infeasible statements, missing quality constraints and over-prescription; and (5) provide a versioned template and transformation rules for our staged design documents.",
+    "why": "약한 에이전트도 요구사항 종류별 필수 항목을 채우고 검증 가능한 문장을 작성하도록 한다.",
+    "seeds": [
+      "https://link.springer.com/article/10.1007/s00766-026-00462-z",
+      "https://www.iso.org/standard/72089.html",
+      "https://kiro.dev/docs/specs/feature-specs/"
+    ]
+  },
+  {
+    "title_ko": "모호성과 요구사항 악취 검출",
+    "common": "requirements-engineering",
+    "question": "Question: Which requirement smells and ambiguities can be detected reliably by rules, contextual LLMs or their combination? Cover (1) lexical, syntactic, referential and pragmatic ambiguity categories and detection precision/recall; (2) benchmark sizes, human agreement and measured performance for rule-based and LLM approaches; (3) glossary-aware detection, context retrieval, localized explanations and correction suggestions; (4) false positives in technical terminology, implicit ambiguity, adversarial wording and unjustified automatic rewrites; and (5) specify a linter and severity-based clarification workflow for our requirement nodes.",
+    "why": "용어 자체의 오해와 실제로 설계 선택이 갈리는 모호성을 구분해 수정 대상으로 표시한다.",
+    "seeds": [
+      "https://orbilu.uni.lu/handle/10993/57739",
+      "https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/contextaware-large-language-models-for-ambiguity-detection-in-requirements/E3685BED3A8F7EC801E42CA699D392A7",
+      "https://arxiv.org/abs/2403.17479"
+    ]
+  },
+  {
+    "title_ko": "LLM 요구사항 품질 심사의 신뢰도",
+    "common": "requirements-engineering",
+    "question": "Question: Can an LLM judge whether another agent's requirements are good enough, and how should the judge be calibrated? Cover (1) intrinsic writing quality versus stakeholder correctness, rubric scales, agreement, sensitivity, specificity and calibration error; (2) controlled studies of LLM requirement assessment and judge bias with sample sizes, human baselines and negative results; (3) blinded rubric-based evaluation, independent gold labels and uncertainty-aware escalation; (4) verbosity preference, self-preference, correlated errors and inability to establish domain truth from wording; and (5) propose a calibrated multi-criterion checker that returns evidence and abstains when facts are unavailable.",
+    "why": "품질 점수와 실제 사용자 의도 일치 여부를 분리하고 자동 심사의 한계를 계측한다.",
+    "seeds": [
+      "https://link.springer.com/article/10.1007/s00766-026-00462-z",
+      "https://arxiv.org/abs/2406.07791",
+      "https://arxiv.org/abs/2608.21298"
+    ]
+  },
+  {
+    "title_ko": "환각 요구사항과 근거 검증",
+    "common": "requirements-engineering",
+    "question": "Question: How can a requirements pipeline prevent plausible but unsupported obligations from being invented by an LLM? Cover (1) explicit, derived, proposed and unsupported requirements, entailment and unsupported-claim rates; (2) empirical findings on hallucinated requirements and atomic factuality assessment, with error counts and annotation methods; (3) source-span verification, explicit derivation premises, contradiction checks and approval of genuinely new proposals; (4) circular citations, false entailment, missing source information and hallucinated acceptance thresholds; and (5) specify a provenance-backed evidence contract and unsupported-requirement quarantine for our graph.",
+    "why": "근거가 없는 요구사항은 확정 집합에 들어가지 못하고 별도 제안으로 남도록 한다.",
+    "seeds": [
+      "https://doi.org/10.1016/j.dte.2026.100098",
+      "https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695426/SWE-051%2B-%2BSoftware%2BRequirements%2BAnalysis",
+      "https://aclanthology.org/2023.emnlp-main.741/"
+    ]
+  },
+  {
+    "title_ko": "명세 주도 개발 도구의 산출물 비교",
+    "common": "requirements-engineering",
+    "question": "Question: Which artifacts and transitions in GitHub Spec Kit, Kiro Specs, OpenSpec and comparable spec-driven development tools are useful for an agent-operated development system? Cover (1) precise definitions and boundaries of specification, plan/design, task, acceptance scenario and change proposal; (2) documented workflows and available measured adoption or outcome data, distinguishing vendor claims from independent evidence; (3) concrete file formats, commands, approval points and change/delta handling; (4) conflicting artifacts, stale specs, over-documentation and portability limitations; and (5) propose a minimal interoperable artifact mapping to our graph and staged design pieces.",
+    "why": "도구별 명세·설계·작업 파일을 공통 그래프 산출물과 상태 전이로 연결할 기준을 얻는다.",
+    "seeds": [
+      "https://github.github.com/spec-kit/",
+      "https://kiro.dev/docs/specs/quick-plan/",
+      "https://github.com/Fission-AI/OpenSpec"
+    ]
+  },
+  {
+    "title_ko": "명세가 코딩 에이전트 성과를 개선하는 조건",
+    "common": "requirements-engineering",
+    "question": "Question: Under what conditions does providing a task specification causally improve coding-agent output rather than merely increase documentation? Cover (1) treatment definitions, task success, requirement satisfaction, rework, token cost and paired effect-size formulas; (2) 2022–2026 controlled experiments, observational studies and vendor benchmarks with sample sizes, uncertainty and null or negative results; (3) a fair comparison of raw request, planning-only, concise spec and detailed executable spec with fixed models and budgets; (4) confounding from issue quality, oracle leakage, self-written specs and task complexity; and (5) propose a preregistered ablation that determines when our pipeline should require a spec.",
+    "why": "명세 단계의 도입 효과를 추정이 아니라 동일 작업 짝 비교로 검증할 실험을 설계한다.",
+    "seeds": [
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84",
+      "https://arxiv.org/abs/2610.07534",
+      "https://uvik.net/blog/spec-driven-development-benchmark/"
+    ]
+  },
+  {
+    "title_ko": "저장소 지시와 작업 명세의 경계",
+    "common": "requirements-engineering",
+    "question": "Question: How should AGENTS.md-style instructions be separated from task-specific requirements and agent context? Cover (1) repository policy, scoped instruction, task requirement, precedence and context-cost definitions; (2) empirical studies of agent instruction/context files with task success, tokens, runtime and uncertainty; (3) path-scoped rules, minimal task packets, explicit precedence and conflict resolution; (4) stale instructions, irrelevant context, contradictory guidance and undocumented assumptions; and (5) design a graph-derived instruction compiler that delivers only relevant approved rules and requirements to each worker agent.",
+    "why": "공통 개발 규칙과 개별 요청을 분리해 에이전트가 필요한 문맥만 받도록 한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2602.11988",
+      "https://aclanthology.org/2026.realm-1.5/",
+      "https://arxiv.org/abs/2611.02383"
+    ]
+  },
+  {
+    "title_ko": "요구사항에서 실행 가능한 인수시험 생성",
+    "common": "requirements-engineering",
+    "question": "Question: How can an agent translate approved requirements into executable acceptance specifications and tests before implementation? Cover (1) acceptance criterion, Given-When-Then scenario, test oracle, positive/negative boundary case and semantic test correctness; (2) studies of LLM requirements-to-test or contract-grounded test generation with executable rates, accuracy and defect detection; (3) practical generation of Gherkin or structured cases, fixtures, expected outcomes and immutable requirement identifiers; (4) weak oracles, invented expected values, omitted exceptions and implementation-derived rather than requirement-derived tests; and (5) propose an independent pre-implementation acceptance-test generation workflow for our graph.",
+    "why": "요구사항의 검증 조건을 코드 작성 전에 실행 가능한 시험으로 만들어 사후 합리화를 줄인다.",
+    "seeds": [
+      "https://doi.org/10.1109/AST66626.2025.00007",
+      "https://arxiv.org/abs/2608.17177"
+    ]
+  },
+  {
+    "title_ko": "요구사항 시험의 결함 검출력",
+    "common": "requirements-engineering",
+    "question": "Question: How can we establish that requirement-derived tests actually distinguish compliant from noncompliant implementations rather than merely execute successfully? Cover (1) requirement-specific fault models, mutation score, equivalent mutants, false pass and false fail definitions; (2) measured evidence from specification-grounded test-generation and coding-evaluation studies including weak or invalid oracles; (3) mutation operators for missing constraints, wrong boundaries, exceptions and state transitions plus independent oracle review; (4) unrealistic mutants, overconstrained tests, hidden acceptance assumptions and gaming; and (5) propose a requirement-level test-strength gate with explicit uncertainty and counterexamples.",
+    "why": "시험 실행 여부가 아니라 요구사항을 어기는 구현을 실제로 잡아내는지 측정한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2610.13065",
+      "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+      "https://arxiv.org/abs/2608.17177"
+    ]
+  },
+  {
+    "title_ko": "FRET 기반 시간 요구사항 명세",
+    "common": "requirements-engineering",
+    "question": "Question: Which temporal and event-driven requirements can be captured with NASA FRET or other controlled-natural-language approaches without asking ordinary agents to hand-write temporal logic? Cover (1) scope, condition, component, timing, response, temporal operators, units and formal semantics; (2) published case studies and tool evaluations with requirement counts, verification results and measured authoring effort where available; (3) a workflow for FRETish authoring, visualization, realizability checking and monitor generation; (4) vacuity, unrealizable obligations, discrete-time assumptions and unsupported expressions; and (5) propose a compact temporal-requirement profile and executable examples for our system.",
+    "why": "시간 제한·선행 조건·지속 조건을 사람이 읽을 수 있으면서 기계가 검사할 수 있는 형태로 표현한다.",
+    "seeds": [
+      "https://ntrs.nasa.gov/citations/20220009659",
+      "https://ntrs.nasa.gov/citations/20260003596",
+      "https://www.sciencedirect.com/science/article/pii/S0950584926003666"
+    ]
+  },
+  {
+    "title_ko": "자연어에서 형식 명세로의 번역 검증",
+    "common": "requirements-engineering",
+    "question": "Question: How reliable is LLM-assisted translation of natural-language requirements into LTL, temporal monitors, invariants or pre/postcondition contracts? Cover (1) syntax validity, semantic equivalence, satisfiability, realizability and exact-match versus behavioral metrics; (2) 2022–2026 datasets and translation studies with accuracy, counterexample rates and baselines; (3) constrained generation, bidirectional paraphrase, solver checking and human inspection of witness traces; (4) valid syntax with wrong semantics, ambiguous source text, vacuity and inconsistent assumptions; and (5) propose a translation-and-counterexample verification protocol with human escalation for high-impact requirements.",
+    "why": "형식 문법을 통과했더라도 사용자 의도와 다른 논리식을 만드는 오류를 검출한다.",
+    "seeds": [
+      "https://proceedings.mlr.press/v267/english25a.html",
+      "https://doi.org/10.1016%2Fj.infsof.2025.107697",
+      "https://arxiv.org/abs/2608.17177"
+    ]
+  },
+  {
+    "title_ko": "요구사항 온톨로지와 추적 관계 설계",
+    "common": "requirements-engineering",
+    "question": "Question: What minimum requirements ontology and provenance vocabulary should represent our request-to-design-to-code-to-test lifecycle? Cover (1) requirement identity/version, stakeholder source, refinement, allocation, satisfaction, verification and PROV-O derivation semantics; (2) published ontology-based RE and OSLC use cases, with measurable adoption or evaluation results where available; (3) RDF examples using stable identifiers, named graphs, canonical glossary terms and typed edges across schema and instance levels; (4) overloaded relations, identifier collisions, provenance mistaken for proof and version ambiguity; and (5) propose an implementable TBox/RBox/ABox profile and migration mapping for our system.",
+    "why": "문자열 일치 대신 의미가 정의된 관계와 안정적인 식별자로 요구사항의 경로를 표현한다.",
+    "seeds": [
+      "https://docs.oasis-open-projects.org/oslc-op/rm/v2.1/requirements-management-vocab.html",
+      "https://www.w3.org/TR/prov-o/",
+      "https://link.springer.com/article/10.1007/s00766-025-00447-4"
+    ]
+  },
+  {
+    "title_ko": "역량 질문으로 요구사항 범위 정의",
+    "common": "requirements-engineering",
+    "question": "Question: Can competency questions define what a requirements ontology must be able to represent and answer before implementation begins? Cover (1) competency question, answerability, scope, competency coverage and competency-test success definitions; (2) ontology engineering studies and benchmarks on CQ generation, evaluation and query translation with measured accuracy; (3) convert stakeholder needs into positive and negative questions, expected answers and versioned SPARQL fixtures; (4) tautological or unanswerable questions, circular gold answers and missing negative cases; and (5) propose a requirements-specific competency-question catalog and acceptance suite for each new ontology module.",
+    "why": "온톨로지가 표현해야 할 요구사항의 범위와 질의를 설계 전에 명시적으로 정의한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S1570826824000088",
+      "https://ojs.aaai.org/index.php/AAAI-SS/article/view/31793",
+      "https://www.w3.org/TR/shacl/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 집합의 누락과 논리 충돌",
+    "common": "requirements-engineering",
+    "question": "Question: How should a requirements set be checked for missing obligations and semantic contradictions using SHACL, OWL and complementary constraint solvers? Cover (1) open-world versus closed-world semantics, consistency, completeness relative to a declared scope, satisfiability and violation metrics; (2) published requirement inconsistency and semantic-checking evaluations with error counts and limitations; (3) examples for mutually exclusive actions, overlapping ranges, missing exception paths and conditional obligations using shapes and logical rules; (4) false confidence from syntactically valid data, unknown facts and expressive limitations; and (5) propose a requirement-set semantic gate that distinguishes inconsistent, incomplete, unknown and valid states.",
+    "why": "그래프 적재 형식 검사와 별개로 요구사항끼리 양립하는지와 필수 조건이 빠졌는지를 판정한다.",
+    "seeds": [
+      "https://www.w3.org/TR/shacl/",
+      "https://www.w3.org/TR/owl2-primer/",
+      "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/sfw2/6714956"
+    ]
+  },
+  {
+    "title_ko": "누락된 요구사항 추적 링크 복원",
+    "common": "requirements-engineering",
+    "question": "Question: How accurately can embeddings, LLMs and graph-aware methods recover missing requirement-to-design, code or test links? Cover (1) typed link relevance, precision, recall, F1, MRR and recall@k with denominators and candidate sets; (2) 2022–2026 trace recovery experiments with dataset sizes, gold links, baselines, cross-project results and cost; (3) candidate generation, graph-neighborhood constraints, reranking and evidence-backed review of proposed links; (4) transitive false links, semantic similarity without satisfaction, incomplete gold sets and data leakage; and (5) specify a link-suggestion pipeline that never silently promotes uncertain links to authoritative graph edges.",
+    "why": "끊어진 추적 관계를 후보로 복원하되 근거와 검토 없이 확정하지 않게 한다.",
+    "seeds": [
+      "https://doi.org/10.1109/ICSE55347.2025.00186",
+      "https://arxiv.org/abs/2501.04810",
+      "https://arxiv.org/abs/2608.21531"
+    ]
+  },
+  {
+    "title_ko": "요구사항·설계·코드의 의미 불일치",
+    "common": "requirements-engineering",
+    "question": "Question: How can semantic drift between approved requirements, design pieces and actual implementation be detected independently of deciding which development stages to rerun? Cover (1) semantic divergence, stale claim, unsatisfied requirement, unauthorized behavior and drift precision/recall; (2) empirical studies of documentation/code or specification/implementation inconsistency, with labeled samples and detection rates; (3) extract behavioral assertions, compare versioned graph facts, inspect code paths and generate counterexample traces; (4) benign refactoring, undocumented semantics, conditional behavior and superficial textual similarity; and (5) propose a drift detector that localizes the conflicting claim and distinguishes stale documentation from an implementation violation.",
+    "why": "설계도와 코드가 달라졌을 때 어느 요구사항의 어떤 의미가 깨졌는지 구체적으로 표시한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2604.19400",
+      "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/sfw2/6714956",
+      "https://arxiv.org/abs/2501.04810"
+    ]
+  },
+  {
+    "title_ko": "요구사항에 연결된 설계 근거와 대안",
+    "common": "requirements-engineering",
+    "question": "Question: How can IBIS, QOC, ADR and MADR represent design alternatives and trade-offs as first-class requirements-engineering artifacts? Cover (1) issue, question, option, criterion, argument, rationale and decision-status semantics; (2) 2022–2026 rationale-capture studies and practical ADR evidence, including effort, retrieval or completeness measures where reported; (3) graph representations connecting an approved requirement to alternatives, criteria, evidence and rejected options; (4) post-hoc rationalization, hidden criteria, excessive documentation and obsolete alternatives; and (5) propose a minimal rationale template and typed requirement-to-alternative relations for our staged design pipeline.",
+    "why": "채택한 설계뿐 아니라 요구사항 때문에 검토하고 버린 대안과 판단 기준을 남길 수 있게 한다.",
+    "seeds": [
+      "https://www.cambridge.org/core/journals/design-science/article/feature-specification-and-evidence-framework-for-communicating-design-rationale/324229D6DCBE5CE472AA3F47BC35665D",
+      "https://adr.github.io/madr/",
+      "https://reference-global.com/article/10.2478/fcds-2023-0018"
+    ]
+  },
+  {
+    "title_ko": "다중 에이전트 요구사항 분업",
+    "common": "requirements-engineering",
+    "question": "Question: Which multi-agent requirements-engineering workflows outperform a single agent, and for what types of work? Cover (1) elicitor, analyst, specification writer, domain critic and coordinator roles, handoff contracts and end-to-end requirement accuracy metrics; (2) evaluated multi-agent RE systems and software-agent frameworks with task counts, baselines, ablations, cost and failures; (3) practical role and artifact orchestration, including BMAD and comparable documented methods; (4) compounded misunderstandings, communication overhead, premature consensus and role collapse; and (5) propose a graph-backed workflow that allows weaker agents to complete narrowly scoped, mechanically checkable tasks.",
+    "why": "요구사항 작업을 작은 역할과 산출물로 나누어 약한 에이전트도 분업에 참여할 수 있게 한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2405.03256",
+      "https://github.com/bmad-code-org/BMAD-METHOD",
+      "https://arxiv.org/abs/2503.13657"
+    ]
+  },
+  {
+    "title_ko": "작성자와 심사자의 실질적 독립성",
+    "common": "requirements-engineering",
+    "question": "Question: What maker-checker separation is needed to prevent agents from accepting their own incorrect requirements or design claims? Cover (1) independence of identity, context, authority and error, conditional false-acceptance rate and correlated-error measures; (2) empirical results on multi-agent failures, LLM evaluators and human oversight with sample sizes and comparisons; (3) role permissions, blinded checking against original intent, independent counterexample production and escalation; (4) shared-model blind spots, reviewer imitation, self-approval through delegated identity and ritualistic approvals; and (5) propose an enforceable requirement-review policy and injected-defect experiment for our maker and checker agents.",
+    "why": "작성자와 심사자의 이름만 다르게 하는 것이 아니라 권한과 근거 및 오류의 독립성을 검증한다.",
+    "seeds": [
+      "https://arxiv.org/abs/2503.13657",
+      "https://arxiv.org/abs/2608.21298",
+      "https://link.springer.com/article/10.1007/s43681-026-01147-7"
+    ]
+  },
+  {
+    "title_ko": "사람의 최종 승인 부담과 위험 기반 위임",
+    "common": "requirements-engineering",
+    "question": "Question: How can a single human remain on the loop without becoming the bottleneck of an agent-operated requirements workflow? Cover (1) approval workload, review latency, intervention rate, selective risk and automation-bias metrics; (2) human-AI oversight and agent-workflow studies with measured workload, error detection and trust effects; (3) risk-tiered delegation, batched evidence summaries, exception queues and explicit approval boundaries; (4) rubber-stamping, hidden uncertainty, alert fatigue and correlated unattended errors; and (5) design an approval policy and workload-versus-missed-defect experiment for our single human decision maker.",
+    "why": "사람이 모든 중간 단계에 개입하지 않아도 중요한 미결정 요구사항과 고위험 예외를 놓치지 않도록 한다.",
+    "seeds": [
+      "https://link.springer.com/article/10.1007/s43681-026-01147-7",
+      "https://hdsr.mitpress.mit.edu/pub/nrcn4h7d/release/2",
+      "https://kiro.dev/docs/specs/quick-plan/"
+    ]
+  },
+  {
+    "title_ko": "기계가 검사하는 착수·완료 조건",
+    "common": "requirements-engineering",
+    "question": "Question: How can Definition of Ready and Definition of Done become machine-checkable requirements lifecycle gates rather than subjective checklist slogans? Cover (1) distinction between readiness, completion, acceptance and discretionary approval, plus predicate and applicability semantics; (2) Scrum and spec-driven practice documentation and empirical evidence on readiness or completion criteria, including missing evidence; (3) encode typed fields, required acceptance examples, unresolved-question conditions and evidence references as deterministic predicates with explicit exceptions; (4) checklist gaming, excessive gates, missing domain judgment and blocked work; and (5) propose versioned ready/done gate specifications for our requirement and design-piece transitions, separate from adoption verdicts.",
+    "why": "요구사항 착수와 설계 조각 완료 조건을 객관적인 규칙으로 만들어 에이전트 간 인계를 안정화한다.",
+    "seeds": [
+      "https://www.scrum.org/node/80590",
+      "https://scrumguides.org/scrum-guide.html",
+      "https://github.github.com/spec-kit/"
+    ]
+  },
+  {
+    "title_ko": "요구사항 충족의 보증 사례",
+    "common": "requirements-engineering",
+    "question": "Question: How can a lightweight Goal Structuring Notation assurance case make a requirement-satisfaction claim reviewable without pretending that an evidence graph proves itself? Cover (1) claim, strategy, context, assumption, justification, evidence and defeater semantics; (2) recent assurance-case practice and empirical evaluations with case sizes, review effort and detected gaps where published; (3) construct a small argument rooted in a requirement and decomposed into evidence-supported design and test claims; (4) circular reasoning, unsupported leaf claims, misleading decomposition and unaddressed counterevidence; and (5) propose a graph schema and example assurance case for a high-impact requirement in our system.",
+    "why": "요구사항을 충족한다는 주장의 논리와 근거 및 반대 증거를 한 경로로 확인할 수 있게 한다.",
+    "seeds": [
+      "https://mail.goalstructuringnotation.info/r142",
+      "https://www.argevide.com/documents/assurance-case-guide.pdf"
+    ]
+  },
+  {
+    "title_ko": "규제 산업의 추적 규율 경량 적용",
+    "common": "requirements-engineering",
+    "question": "Question: What lightweight requirements-engineering lessons can a small nonregulated agent team borrow from DO-178C, ISO 26262 and IEC 62304 without claiming certification? Cover (1) applicable concepts of derived requirement, bidirectional traceability, verification objective, independence and safety classification, distinguishing exact accessible text from secondary summaries; (2) regulator guidance, published industry cases and measured implementation or audit effort where available; (3) concrete requirement allocation, anomaly handling and evidence-link practices across the three domains; (4) paywalled or inaccessible normative clauses, process overhead and inappropriate transfer of safety obligations; and (5) propose a minimal risk-tiered traceability and review profile for our system, marking unverified clauses not found.",
+    "why": "규제 산업의 검증 가능한 요구사항 관리 원칙만 선별해 작은 팀에 과도한 절차를 도입하지 않도록 한다.",
+    "seeds": [
+      "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1032046",
+      "https://www.iso.org/standard/68388.html",
+      "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/content-premarket-submissions-device-software-functions"
+    ]
+  },
+  {
+    "title_ko": "요구사항 커버리지 지표의 분모와 단계",
+    "common": "requirements-engineering",
+    "question": "Question: How should requirement coverage be measured separately for design allocation, implementation, acceptance-test specification and demonstrated verification? Cover (1) exact denominators for applicable approved atomic requirements, partial and risk-weighted coverage, orphan artifacts and bidirectional trace completeness; (2) authoritative guidance and empirical studies with coverage measurements and examples of weak test coverage; (3) compute each coverage measure by typed graph paths and verified requirement IDs, including unknown and not-applicable cases; (4) duplicate requirements, trivial link inflation, untested exceptions and coverage mistaken for correctness; and (5) propose a per-stage coverage dashboard, query definitions and labeled fixtures for our design pipeline.",
+    "why": "어떤 단계에서 실제로 요구사항이 누락됐는지 분모와 경로가 명확한 커버리지로 표시한다.",
+    "seeds": [
+      "https://swehb.nasa.gov/pages/viewpage.action?pageId=16456171",
+      "https://swehb.nasa.gov/spaces/7150/pages/16449898/SWE-072%2B-%2BBidirectional%2BTraceability%2BBetween%2BSoftware%2BTest%2BProcedures%2Band%2BSoftware%2BRequirements",
+      "https://arxiv.org/abs/2610.13065"
+    ]
+  },
+  {
+    "title_ko": "설계 문서의 알려진 사실 충족률",
+    "common": "requirements-engineering",
+    "question": "Question: How can the completeness of an assembled design document be measured against known applicable facts rather than word count or generic headings? Cover (1) atomic expected fact, source-grounded fact recall, factual precision, contradiction, duplication and unknown/not-applicable denominators; (2) studies of atomic factuality, information coverage and architecture-description completeness with quantitative results and annotation agreement where available; (3) derive a versioned expected-fact inventory from approved requirements, decisions, glossary and selected viewpoint, then align document claims to it; (4) incomplete gold facts, verbose repetition, incorrect entailment, scope changes and invented filler; and (5) propose a fact-coverage checker that issues bounded missing-fact repair tasks for weaker agents without inventing values.",
+    "why": "이미 확정된 사실이 설계 문서에 얼마나 충실히 반영됐는지 측정하고 빠진 사실만 보충하게 한다.",
+    "seeds": [
+      "https://aclanthology.org/2024.naacl-short.25/",
+      "https://aclanthology.org/2023.emnlp-main.741/",
+      "https://www.iso.org/standard/74393.html"
+    ]
+  }
+]
