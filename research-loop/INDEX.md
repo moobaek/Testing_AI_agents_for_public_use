@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 18:12 KST)
+# 연구 대기열 현황 (2026-11-28 22:47 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -32,9 +32,9 @@
 | G103 | collected | 맵 빌더에서 연결 단절과 생산 불가능 상태 설명 |  |  | astra.md · webgpt.md |
 | G104 | collected | 보호구를 착용한 NPC의 확인·곤란 표정 식별 |  |  | astra.md · webgpt.md |
 | G105 | collected | 미션 도움말이 실제 가능한 다음 행동을 고르는지 평가 |  |  | astra.md · webgpt.md |
-| H1 | collected | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt-critic.md · webgpt-practice.md · webgpt.md |
-| H2 | collected | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt.md |
-| H3 | collected | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt.md |
+| H1 | collected | 지각 비용 가설 · 연구자료 — 지평 끝 효과 · 미완료 작업의 지각 정의 · 기간 누적 비용 · 우측 절단 | 20261127234257-xn5z | https://chatgpt.com/c/6b0a15a7-2c74-83ec-bc01-5e5b603c3fd2 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| H2 | collected | 지각 비용 가설 · 실제 — 라인 정지 청구 · 지연 위약금 · 납품 지표의 기말 미납 처리 · 계획 소프트웨어 벌점 | 20261127234305-uxyl | https://chatgpt.com/c/6b0a15e1-9a04-83ee-abe1-01660034c600 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| H3 | collected | 지각 비용 가설 · 시뮬레이션 — 판 끝 미완료 처리 · 강화학습 보상 설계 · 고칠 방법 다섯 가지 비교 | 20261127234314-bwme | https://chatgpt.com/c/6b0a160a-4594-83e8-8969-67c08d37fc24 | grok.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | K101 | collected | 규칙이 읽을 수 있는 값과 실행에서 실제 읽은 값 |  |  | astra.md · webgpt.md |
 | K102 | collected | 관측 누락을 지식 그래프에 기록하는 방법 |  |  | astra.md · webgpt.md |
 | K103 | collected | 한 질문에 정답 문서가 여럿인 다국어 검색 평가 |  |  | astra.md · webgpt.md |
@@ -157,66 +157,66 @@
 | T107 | collected | 도장 색차의 기준 시편과 허용 오차 |  |  | astra.md · webgpt.md |
 | T108 | collected | 정비 주문이 줄어도 생산량이 감소하는 원인 |  |  | astra.md · webgpt.md |
 | T109 | collected | 배치 간 피드백의 지연과 과보정 |  |  | astra.md · webgpt.md |
-| X001 | ready | 다단계 코플로 배차 |  |  |  |
-| X002 | ready | 초그래프 매칭의 안정성 한계 |  |  |  |
-| X003 | ready | 예약 보장형 백필 배차 |  |  |  |
-| X004 | ready | 트럭 가용시간의 파편화 비용 |  |  |  |
-| X005 | ready | 배차 일괄 매칭 간격 |  |  |  |
-| X006 | ready | 재사용 자원의 온라인 매칭 한계 |  |  |  |
-| X007 | ready | 공용·전용·혼합 차량군 |  |  |  |
-| X008 | ready | 자가차량과 긴급 외부차량 혼합 |  |  |  |
-| X009 | ready | 응급 대응용 마지막 차량 보호 |  |  |  |
-| X010 | ready | 공통 운송 충격과 양방향 파급 |  |  |  |
-| X011 | ready | 생산 소로트와 이송 배치 분리 |  |  |  |
-| X012 | ready | 운송 부하를 반영한 작지 투입 제어 |  |  |  |
-| X013 | ready | 공유 부품 재고의 분리 역설 |  |  |  |
-| X014 | ready | 배차 계획 변경 비용과 동결 구간 |  |  |  |
-| X015 | ready | 의사결정 손실 중심 예측 교정 |  |  |  |
-| X016 | ready | 상관된 운행시간과 키트 도착 확률 |  |  |  |
-| X017 | ready | 운행 중 경로 전환의 손익 |  |  |  |
-| X018 | ready | 최악 지연 보장과 서비스 곡선 |  |  |  |
-| X019 | ready | 객체 중심 물류 사건 계측 |  |  |  |
-| X020 | ready | 동시 부족의 인과 기여 배분 |  |  |  |
-| X021 | ready | 과부하에서의 수락 약속과 납기 여유 |  |  |  |
-| X022 | ready | 동일 틱 사건 순서의 편향 |  |  |  |
-| X023 | ready | 부족 작지 건너뛰기와 재삽입 |  |  |  |
-| X024 | ready | 동시 배차의 군집 쏠림 억제 |  |  |  |
-| X025 | ready | 광역 운송시간의 상관과 꼬리 위험 |  |  |  |
-| X026 | ready | 도로 폐쇄와 복구의 정보 지연 |  |  |  |
-| X027 | ready | 장부 재고와 실물 재고의 불일치 |  |  |  |
-| X028 | ready | 긴급 외주운송의 계약과 가용성 |  |  |  |
-| X029 | ready | 혼적의 하차 접근성과 적층 강도 |  |  |  |
-| X030 | ready | 도크 안전 인터록과 조기 출발 방지 |  |  |  |
-| X031 | ready | 전기트럭 충전 대기와 잔량 제약 |  |  |  |
-| X032 | ready | 희귀 연쇄 정지의 확률 추정 |  |  |  |
-| X033 | ready | 다수 정책 비교의 승자 편향 |  |  |  |
-| X034 | ready | 재진입 팹의 공정 대기시간 제한 |  |  |  |
-| X035 | ready | 교대근무 피로와 작업 오류 |  |  |  |
-| X036 | ready | 알람 폭주와 작업자의 처리 한계 |  |  |  |
-| X037 | ready | 연성 해석의 에너지 누설 검출 |  |  |  |
-| X038 | ready | 단위는 맞지만 물리량이 틀린 연결 |  |  |  |
-| X039 | ready | 수치 해의 격자·시간 수렴 검증 |  |  |  |
-| X040 | ready | 물성치 외삽과 상변화 경계 |  |  |  |
-| X041 | ready | 세정 후 자연산화와 공정 지연 |  |  |  |
-| X042 | ready | 플라즈마 챔버 시즈닝과 첫 장 효과 |  |  |  |
-| X043 | ready | 웨이퍼·패키지 열변형 이력 |  |  |  |
-| X044 | ready | 최종검사 합격품의 잠재 수명 불량 |  |  |  |
-| X045 | ready | 금속 적층 제조의 잔류응력과 변형 |  |  |  |
-| X046 | ready | 식품 열처리 냉점과 누적 치사율 |  |  |  |
-| X047 | ready | 전지 초기 활성화와 후속 수명 |  |  |  |
-| X048 | ready | 측정 불확도와 합격 가드밴드 |  |  |  |
-| X049 | ready | 측정기·작업자 간 반복재현성 |  |  |  |
-| X050 | ready | 예방정비로 절단된 고장 데이터의 평가 |  |  |  |
-| X051 | ready | 자기상관이 있는 공정의 관리도 |  |  |  |
-| X052 | ready | 재이용수 오염 축적과 막 성능 |  |  |  |
-| X053 | ready | 전력 피크요금과 생산 스케줄 |  |  |  |
-| X054 | ready | 시간별 전력 탄소계수의 선택 |  |  |  |
-| X055 | ready | 온톨로지 제약 위반의 적재 전 차단 |  |  |  |
-| X056 | ready | 온톨로지 정렬의 논리 충돌과 버전 |  |  |  |
-| X057 | ready | 검색 자료의 비신뢰 지시 격리 |  |  |  |
-| X058 | ready | 게임 숙련의 실제 작업 전이 |  |  |  |
-| X059 | ready | 색상에 의존하지 않는 상태판 |  |  |  |
-| X060 | ready | 자동 권고에 대한 플레이어 과신 |  |  |  |
-| X061 | ready | 불안정한 회귀시험과 재실행 판정 |  |  |  |
-| X062 | ready | 독립 재빌드와 산출물 출처 검증 |  |  |  |
-| X063 | ready | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  |  |
+| X001 | collected | 다단계 코플로 배차 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X002 | collected | 초그래프 매칭의 안정성 한계 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X003 | collected | 예약 보장형 백필 배차 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X004 | collected | 트럭 가용시간의 파편화 비용 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X005 | collected | 배차 일괄 매칭 간격 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X006 | collected | 재사용 자원의 온라인 매칭 한계 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X007 | collected | 공용·전용·혼합 차량군 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X008 | collected | 자가차량과 긴급 외부차량 혼합 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X009 | collected | 응급 대응용 마지막 차량 보호 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X010 | collected | 공통 운송 충격과 양방향 파급 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X011 | collected | 생산 소로트와 이송 배치 분리 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X012 | collected | 운송 부하를 반영한 작지 투입 제어 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X013 | collected | 공유 부품 재고의 분리 역설 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X014 | collected | 배차 계획 변경 비용과 동결 구간 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X015 | collected | 의사결정 손실 중심 예측 교정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X016 | collected | 상관된 운행시간과 키트 도착 확률 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X017 | collected | 운행 중 경로 전환의 손익 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X018 | collected | 최악 지연 보장과 서비스 곡선 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X019 | collected | 객체 중심 물류 사건 계측 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X020 | collected | 동시 부족의 인과 기여 배분 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X021 | collected | 과부하에서의 수락 약속과 납기 여유 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X022 | collected | 동일 틱 사건 순서의 편향 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X023 | collected | 부족 작지 건너뛰기와 재삽입 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X024 | collected | 동시 배차의 군집 쏠림 억제 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X025 | collected | 광역 운송시간의 상관과 꼬리 위험 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X026 | collected | 도로 폐쇄와 복구의 정보 지연 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X027 | collected | 장부 재고와 실물 재고의 불일치 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X028 | collected | 긴급 외주운송의 계약과 가용성 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X029 | collected | 혼적의 하차 접근성과 적층 강도 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X030 | collected | 도크 안전 인터록과 조기 출발 방지 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X031 | collected | 전기트럭 충전 대기와 잔량 제약 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
+| X032 | collected | 희귀 연쇄 정지의 확률 추정 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt.md |
+| X033 | collected | 다수 정책 비교의 승자 편향 |  |  | webgpt-critic.md · webgpt.md |
+| X034 | collected | 재진입 팹의 공정 대기시간 제한 |  |  | webgpt.md |
+| X035 | collected | 교대근무 피로와 작업 오류 |  |  | webgpt.md |
+| X036 | collected | 알람 폭주와 작업자의 처리 한계 |  |  | webgpt.md |
+| X037 | collected | 연성 해석의 에너지 누설 검출 |  |  | webgpt.md |
+| X038 | collected | 단위는 맞지만 물리량이 틀린 연결 |  |  | webgpt.md |
+| X039 | collected | 수치 해의 격자·시간 수렴 검증 |  |  | webgpt.md |
+| X040 | collected | 물성치 외삽과 상변화 경계 |  |  | webgpt.md |
+| X041 | collected | 세정 후 자연산화와 공정 지연 |  |  | webgpt.md |
+| X042 | collected | 플라즈마 챔버 시즈닝과 첫 장 효과 |  |  | webgpt.md |
+| X043 | collected | 웨이퍼·패키지 열변형 이력 |  |  | webgpt.md |
+| X044 | collected | 최종검사 합격품의 잠재 수명 불량 |  |  | webgpt.md |
+| X045 | collected | 금속 적층 제조의 잔류응력과 변형 |  |  | webgpt.md |
+| X046 | collected | 식품 열처리 냉점과 누적 치사율 |  |  | webgpt.md |
+| X047 | collected | 전지 초기 활성화와 후속 수명 |  |  | webgpt.md |
+| X048 | collected | 측정 불확도와 합격 가드밴드 |  |  | webgpt.md |
+| X049 | collected | 측정기·작업자 간 반복재현성 |  |  | webgpt.md |
+| X050 | collected | 예방정비로 절단된 고장 데이터의 평가 |  |  | webgpt.md |
+| X051 | collected | 자기상관이 있는 공정의 관리도 |  |  | webgpt.md |
+| X052 | collected | 재이용수 오염 축적과 막 성능 |  |  | webgpt.md |
+| X053 | collected | 전력 피크요금과 생산 스케줄 |  |  | webgpt.md |
+| X054 | collected | 시간별 전력 탄소계수의 선택 |  |  | webgpt.md |
+| X055 | collected | 온톨로지 제약 위반의 적재 전 차단 |  |  | webgpt.md |
+| X056 | collected | 온톨로지 정렬의 논리 충돌과 버전 |  |  | webgpt.md |
+| X057 | collected | 검색 자료의 비신뢰 지시 격리 |  |  | webgpt.md |
+| X058 | collected | 게임 숙련의 실제 작업 전이 |  |  | webgpt.md |
+| X059 | collected | 색상에 의존하지 않는 상태판 |  |  | webgpt.md |
+| X060 | collected | 자동 권고에 대한 플레이어 과신 |  |  | webgpt.md |
+| X061 | collected | 불안정한 회귀시험과 재실행 판정 |  |  | webgpt.md |
+| X062 | collected | 독립 재빌드와 산출물 출처 검증 |  |  | webgpt.md |
+| X063 | collected | 코딩 에이전트의 신선한 회귀 벤치마크 |  |  | webgpt.md |
