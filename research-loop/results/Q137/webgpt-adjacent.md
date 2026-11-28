@@ -72,7 +72,7 @@ T_b^{kit} = \max_{i\in K_b} A_{bi}
 \max_{i\in K_b} A_{bi} - \min_{i\in K_b} A_{bi}
 \]
 
-라인/기계가 배치 시작 가능한 시각을 \(T_b^{line}\)이라 하면, 모든 자재가 준비된 뒤 실제 생산 가능 상태가 될 때까지의 자재 동기화 대기는 다음처럼 구분할 수 있다.
+라인/기계가 배치 시작 가능한 시각을 \(T_b^{line}\)이라 하면, 키트가 먼저 준비되어 라인/기계가 준비될 때까지 기다리는 시간은 다음과 같다.
 
 \[
 W_b^{kit-hold} = \max(0,\ T_b^{line}-T_b^{kit})
@@ -84,7 +84,7 @@ W_b^{kit-hold} = \max(0,\ T_b^{line}-T_b^{kit})
 W_b^{starve} = \max(0,\ T_b^{kit}-T_b^{line})
 \]
 
-두 값은 같은 시간 차이를 다른 운영 관점에서 부르는 것이다. 단, 실제 생산 시작 시각은 라인 상태·작업 순서·다른 배치와의 자원 경합까지 반영해야 한다.
+두 값은 서로 보완적이다. 라인이 먼저 준비되면 \(W_b^{starve}\)가 양수이고, 키트가 먼저 준비되면 \(W_b^{kit-hold}\)가 양수다. 단, 실제 생산 시작 시각은 라인 상태·작업 순서·다른 배치와의 자원 경합까지 반영해야 한다.
 
 부품 도착 시각이 서로 독립이라는 강한 가정 아래서는 다음 식이 성립한다.
 
@@ -739,6 +739,7 @@ J_{core}=J_{stop}+J_{tardy}
 - \(T_b^{kit}\): 배치별 마지막 필수 부품의 가용 시각
 - \(\Delta_b^{sync}\): 첫 부품과 마지막 부품의 가용 시각 차이
 - \(W_b^{starve}\): 라인이 준비된 뒤 완전 키트를 기다리는 시간
+- \(W_b^{kit-hold}\): 완전 키트가 준비된 뒤 라인/기계를 기다리는 시간
 - 공장/품목별 재고 부족 빈도와 부족량
 - 전체 시스템 무정지 시나리오 비율
 
@@ -824,6 +825,9 @@ https://doi.org/10.1016/j.omega.2020.102304
 
 **[R05]** Cui, S., Long, D.Z., Qi, J. & Zhang, L. (2023). “Inventory Routing Problem under Uncertainty.” *Operations Research*, 71(1), 378–395.  
 https://doi.org/10.1287/opre.2022.2407
+
+**[R33]** Timonina-Farkas, A., Ceryan, O. & Gürler, Ü. (2022). “Limiting the impact of supply chain disruptions in the face of distributional uncertainty in demand.” *Production and Operations Management*, 31(7).
+https://doi.org/10.1111/poms.13781
 
 **[R13]** Flamini, M., Freda, R. & Nicosia, G. (2026). “Dynamic and multi-resource flexible job shop scheduling in pharmaceutical manufacturing: A MILP-based decision support tool.” *Computers & Operations Research*, 191, 107438.  
 https://doi.org/10.1016/j.cor.2026.107438
