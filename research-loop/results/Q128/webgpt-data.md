@@ -88,9 +88,9 @@ PFA 양식의 예상 비용/실제 비용 필드와 AETC 번호를 동일한 금
 
 ### 2.1 미국 — 2022 Commodity Flow Survey Public Use Microdata (CFS PUMS)
 
-**얻는 방법과 크기.** U.S. Census Bureau의 2022 CFS 공개 다운로드 페이지에서 PUMS와 사용자 가이드를 받을 수 있다. PUMS는 약 3,757만 건의 shipment 레코드, 약 680 MB로 공표되어 있다. 2022 PUMS 가이드는 공개 파일의 변수와 표본 가중치 사용법을 설명한다. [CFS historical datasets](https://www.census.gov/data/datasets/2022/econ/cfs/historical-datasets.html), [2022 CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/technical-documentation/2022-cfs-pums-user-guide.pdf)
+**얻는 방법과 크기.** U.S. Census Bureau의 2022 CFS 공개 다운로드 페이지에서 PUMS와 사용자 가이드를 받을 수 있다. PUMS는 약 3,757만 건의 shipment 레코드, 약 680 MB로 공표되어 있다. 2022 PUMS 가이드는 공개 파일의 변수와 표본 가중치 사용법을 설명한다. [CFS historical datasets](https://www.census.gov/data/datasets/2022/econ/cfs/historical-datasets.html), [2022 CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf)
 
-**포함 정보.** 출발/도착 주 및 대도시권, 산업, SCTG 화물분류, 운송수단, 화물가치, 중량, 대권거리(great-circle distance), 온도관리, 수출, 위험물 여부, 표본 가중치 등을 포함한다. 가중치를 적용한 추정치로 전국 화물 흐름의 규모·품목·수단·거리 분포를 계산할 수 있다. [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/technical-documentation/2022-cfs-pums-user-guide.pdf)
+**포함 정보.** 출발/도착 주 및 대도시권, 산업, SCTG 화물분류, 운송수단, 화물가치, 중량, 대권거리(great-circle distance), 온도관리, 수출, 위험물 여부, 표본 가중치 등을 포함한다. 가중치를 적용한 추정치로 전국 화물 흐름의 규모·품목·수단·거리 분포를 계산할 수 있다. [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf)
 
 **라이선스/접근.** Census 공개용 마이크로데이터로 다운로드할 수 있다. 해당 다운로드 페이지에서 별도의 SPDX/Creative Commons 라이선스 표기는 찾지 못했다. “public use”와 “CC BY”는 같은 뜻이 아니므로, 재배포·상업적 재사용 시 Census 이용조건을 다시 확인한다. [CFS datasets](https://www.census.gov/data/datasets/2022/econ/cfs/historical-datasets.html)
 
@@ -105,7 +105,7 @@ PFA 양식의 예상 비용/실제 비용 필드와 AETC 번호를 동일한 금
 - 개별 OEM 공장·공급사·부품 단위의 납기 또는 라인정지.
 - PUMS의 SHIPMT_VALUE는 화물 자체의 가치이지 운송비가 아니다.
 
-**결함/주의.** PUMS는 표본자료이므로 가중치를 무시한 행 개수 집계를 하면 안 된다. 2022 공개파일에는 분기 정보가 빠져 있고, 도로 거리 대신 대권거리만 제공된다. 원래 CFS 조사에 있던 더 세밀한 정보를 PUMS가 모두 공개하는 것은 아니다. 공개 파일에는 개별 기업을 식별할 수 있는 plant ID가 없으므로 자동차 공장에 직접 매칭할 수 없다. [2022 CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/technical-documentation/2022-cfs-pums-user-guide.pdf)
+**결함/주의.** PUMS는 18개 변수의 표본자료이므로 가중치를 무시한 행 개수 집계를 하면 안 된다. 2022 공개파일에는 분기 정보가 빠져 있고, 출하일/시각·실제 운송시간이 없으며 도로 거리 대신 대권거리만 제공된다. 공개 shipment ID는 무작위 식별자이지 기업의 실제 shipment ID가 아니다. 일부 세부값은 공개·비밀보호를 위해 범주화/억제·노이즈 처리될 수 있다. 개별 기업·공장을 식별할 수 있는 plant ID가 없으므로 자동차 공장에 직접 매칭할 수 없다. [2022 CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf)
 
 재현 가능한 집계식은 다음과 같다.
 
@@ -122,43 +122,43 @@ PFA 양식의 예상 비용/실제 비용 필드와 AETC 번호를 동일한 금
 {\sum_{i\in S}w_i}
 \]
 
-여기서 \(S\)는 분석할 표본 레코드 집합, \(w_i\)는 표본 가중치, SHIPMT_WGHT는 파운드, 2000은 파운드/미국 short ton, SHIPMT_VALUE는 화물가치, SHIPMT_DIST_GC는 마일 단위 대권거리다. 이 식은 물동량·화물가치·대권거리의 추정식이지 운송비나 PFA 비용을 추정하는 식이 아니다. [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/technical-documentation/2022-cfs-pums-user-guide.pdf)
+여기서 \(S\)는 분석할 표본 레코드 집합, \(w_i\)는 표본 가중치, SHIPMT_WGHT는 파운드, 2000은 파운드/미국 short ton, SHIPMT_VALUE는 화물가치, SHIPMT_DIST_GC는 마일 단위 대권거리다. 이 식은 물동량·화물가치·대권거리의 추정식이지 운송비나 PFA 비용을 추정하는 식이 아니다. [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf)
 
 ### 2.2 미국 — Freight Analysis Framework 6 (FAF6)와 FAF5.7.1
 
-**FAF6.** BTS의 최신 FAF6는 2022 기준연도 자료다. 42개 화물군에 대해 지역 간 O/D 흐름을 중량과 가치로 제공한다. 지역 CSV는 약 20 MB, 주 단위 CSV는 약 7 MB, Access 파일은 약 34 MB로 안내된다. [BTS FAF6](https://www.bts.gov/faf/faf6)
+**FAF6.** BTS의 최신 FAF6는 2022 기준연도 자료다. 42개 화물군에 대해 지역 간 O/D 흐름을 중량과 가치로 제공한다. 지역 CSV는 약 20 MB, 주 단위 CSV는 약 7 MB, Access 파일은 약 34 MB로 안내된다. [BTS FAF6](https://www.bts.gov/faf)
 
 **FAF5.7.1.** 연도별 흐름과 ton-miles가 필요한 경우 이전 버전 FAF5.7.1은 2018–2023 추정치를 최종값으로, 2024를 잠정값으로 제공한다. FAF5와 FAF6는 기준연도·구역체계·방법이 다르므로 같은 시계열로 무비판적으로 이어 붙이지 않는다. [BTS FAF5.7.1](https://www.bts.gov/faf/faf5)
 
-**라이선스/접근.** BTS 페이지에서 공개 다운로드를 제공하지만, 별도의 데이터셋 라이선스 표기는 not found. 연방정부 공개자료라는 이유만으로 제3자 원천자료까지 포함한 모든 재배포 권리가 자동으로 생긴다고 가정하지 않는다. [BTS FAF6](https://www.bts.gov/faf/faf6), [BTS FAF FAQ](https://www.bts.gov/faf/faf-faqs)
+**라이선스/접근.** BTS 페이지에서 공개 다운로드를 제공하지만, 별도의 데이터셋 라이선스 표기는 not found. 연방정부 공개자료라는 이유만으로 제3자 원천자료까지 포함한 모든 재배포 권리가 자동으로 생긴다고 가정하지 않는다. [BTS FAF6](https://www.bts.gov/faf), [BTS FAF FAQ](https://www.bts.gov/faf)
 
 **검증할 수 있는 것.** 미국 지역 간 품목별 화물량·가치, 도로·철도·항공·수상 등 운송수단별 거시 흐름의 크기. FAF5.7.1은 ton-miles 기반의 연간 물동량 추세를 보조한다.
 
 **검증할 수 없는 것.** 공장-공급사 간 실제 개별 차로, 차량 출발시각, 운송시간, 정규/긴급 운임, PFA/AETC, 정지비용.
 
-**결함/주의.** FAF는 추정·집계된 지역 O/D 자료이지 개별 선적 원장이 아니다. FAF6는 2022 기준연도이므로 8.6일 시뮬레이션의 일별 변동을 직접 재현하지 못한다. BTS도 지역·로컬 수준의 세부 물류 흐름에는 지역자료 보완이 필요하다고 안내한다. [BTS FAF FAQ](https://www.bts.gov/faf/faf-faqs)
+**결함/주의.** FAF는 추정·집계된 지역 O/D 자료이지 개별 선적 원장이 아니다. FAF6는 2022 기준연도이므로 8.6일 시뮬레이션의 일별 변동을 직접 재현하지 못한다. BTS도 지역·로컬 수준의 세부 물류 흐름에는 지역자료 보완이 필요하다고 안내한다. [BTS FAF FAQ](https://www.bts.gov/faf)
 
 ### 2.3 유럽 — Eurostat European Road Freight Transport Survey (ERFT) Scientific Use Files
 
 **얻는 방법.** Eurostat ERFT 마이크로데이터는 공개 일반 다운로드가 아니라 Scientific Use File(SUF)로 제공된다. 연구기관 인정과 프로젝트 신청·승인 절차가 필요하며, 2026년 데이터 가용성 표에는 2011–2024년 자료가 기재되어 있다. 독일·체코 등 유럽 보드에 대한 차량·여정·화물 통계를 검토할 수 있다. [ERFT microdata page](https://ec.europa.eu/eurostat/web/microdata/collections-research/european-road-freight-transport-survey), [ERFT data availability](https://ec.europa.eu/eurostat/web/microdata/collections-research/european-road-freight-transport-survey)
 
-**크기.** 사용자 안내서는 수백만 레코드 규모의 데이터를 다루며 Excel 행 한계에 걸릴 수 있다고 경고한다. 연도/국가별 정확한 파일 바이트 크기는 not found. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/771732/ERFT_microdata_user_guide.pdf)
+**크기.** 사용자 안내서는 수백만 레코드 규모의 데이터를 다루며 Excel 행 한계에 걸릴 수 있다고 경고한다. 연도/국가별 정확한 파일 바이트 크기는 not found. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/1002119/ERFT+user+guide/9b34cd14-6bf7-c68f-be66-45a6e4c5e195)
 
-**포함 정보.** 안내서의 구조는 A1 차량 특성, A2 여정, A3 운송 화물로 구분된다. 차량의 적재/공차 주행거리, 차량 적재능력, 여정의 출발·도착 지역, 실제 거리, tonne-km, 화물 중량·분류 등을 분석할 수 있다. 국가별·연도별 변수 제공 범위는 달라질 수 있으므로 신청 후 받은 연도별 데이터 사전을 확인해야 한다. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/771732/ERFT_microdata_user_guide.pdf)
+**포함 정보.** 안내서의 구조는 A1 차량 특성, A2 여정, A3 운송 화물로 구분된다. 차량의 적재/공차 주행거리, 차량 적재능력, 여정의 출발·도착 지역, 실제 거리, tonne-km, 화물 중량·분류 등을 분석할 수 있다. 국가별·연도별 변수 제공 범위는 달라질 수 있으므로 신청 후 받은 연도별 데이터 사전을 확인해야 한다. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/1002119/ERFT+user+guide/9b34cd14-6bf7-c68f-be66-45a6e4c5e195)
 
-**라이선스/접근.** SUF는 과학적 연구 목적의 제한된 접근이다. 연구기관 인정과 프로젝트 승인이 필요하고, 자료는 무료로 제공되지만 프로젝트 종료 시 원자료·파생 마이크로데이터의 폐기 등 이용조건이 적용된다. 일반 상업 제품의 무제한 데이터셋으로 취급하면 안 된다. [Eurostat microdata access](https://ec.europa.eu/eurostat/web/microdata/overview)
+**라이선스/접근.** SUF는 과학적 연구 목적의 제한된 접근이다. 연구기관 인정과 프로젝트 승인이 필요하고, 자료는 무료로 제공되지만 프로젝트 종료 시 원자료·파생 마이크로데이터의 폐기 등 이용조건이 적용된다. 일반 상업 제품의 무제한 데이터셋으로 취급하면 안 된다. [Eurostat microdata access](https://ec.europa.eu/eurostat/web/microdata/access)
 
 **검증할 수 있는 것.** 유럽 도로화물 운송의 차량/적재/공차 거리, 여정 거리, 화물중량, 지역 간 이동 분포를 보정하는 것. 정규 운송의 차량·여정 분포를 BMW Leipzig/Regensburg 및 Mladá Boleslav 보드의 거시적 기준선으로 사용할 수 있다.
 
 **검증할 수 없는 것.** PFA/AETC, 계약 운임·긴급 운임, OEM 공장 식별, 개별 공급사 납기, 30초 단위 도착시각. 공개된 익명화 변수 목록에서 실제 비용 필드와 시각 단위 도착/출발 타임스탬프는 확인하지 못했다.
 
-**결함/주의.** 익명화 과정에서 NUTS3 지역이 NUTS2로 낮춰지고, 희귀 O/D는 억제되거나 대체값으로 처리될 수 있다. 차량 ID는 익명화되며 국가·연도별 변수 차이가 있다. 따라서 소수 공장 간 lane을 직접 식별하는 데이터로 쓰지 않는다. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/771732/ERFT_microdata_user_guide.pdf)
+**결함/주의.** 익명화 과정에서 NUTS3 지역이 NUTS2로 낮춰지고, 희귀 O/D는 억제되거나 대체값으로 처리될 수 있다. 차량 ID는 익명화되며 국가·연도별 변수 차이가 있다. 따라서 소수 공장 간 lane을 직접 식별하는 데이터로 쓰지 않는다. [ERFT Microdata User Guide](https://ec.europa.eu/eurostat/documents/203647/1002119/ERFT+user+guide/9b34cd14-6bf7-c68f-be66-45a6e4c5e195)
 
 ### 2.4 일본 — 2021 全国貨物純流動調査(物流センサス)
 
-**얻는 방법과 범위.** 국토교통성은 5년 주기로 전국화물순유동조사를 실시한다. 2021년 조사에는 연간 수송경향 조사와 3일간 유동조사가 포함된다. 3일간 조사는 2021-10-19부터 2021-10-21까지이며, 광업·제조업·도매업·창고업의 사업소 단위로 출하를 조사했다. 약 65,000개 사업소에 조사협조를 요청했다. [MLIT 조사 개요](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [MLIT 2021 조사 발표](https://www.mlit.go.jp/report/press/sogo01_hh_000039.html)
+**얻는 방법과 범위.** 국토교통성은 5년 주기로 전국화물순유동조사를 실시한다. 2021년 조사에는 연간 수송경향 조사와 3일간 유동조사가 포함된다. 3일간 조사는 2021-10-19부터 2021-10-21까지이며, 광업·제조업·도매업·창고업의 사업소 단위로 출하를 조사했다. 약 65,000개 사업소에 조사협조를 요청했다. [MLIT 조사 개요](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [MLIT 2021 조사/이용상 주의](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html)
 
-**포함 정보.** 3일간 조사표는 출하 건별 품목, 화물 중량, 수하인 업종, 도착지, 이용 운송수단/경로, 출하시각, 소요시간, 운송비용을 질문한다. e-Stat의 2021년 집계표에는 품목·대표 운송수단별 물류시간 및 운송단가 표가 제공된다. 도로 운송의 상업용 트럭·자가용 트럭 등 구분을 기준선으로 활용할 수 있다. [MLIT 조사 개요](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [e-Stat 2021 물류센서스 표](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600490)
+**포함 정보.** 3일간 조사표는 출하 건별 품목, 화물 중량, 수하인 업종, 도착지, 이용 운송수단/경로, 출하시각, 소요시간, 운송비용을 질문한다. MLIT의 이용상 주의는 운송비용을 운송사업자에게 지불한 금액으로 설명하며, 자가용 운송은 별도 취급한다. 물류시간에는 적재·하역·환적 등이 포함되고, 응답자가 실제 소요시간을 모르는 경우 예정/추정 시간을 포함할 수 있다. e-Stat의 2021년 집계표에는 품목·대표 운송수단별 물류시간 및 운송단가 표가 제공된다. 도로 운송의 상업용 트럭·자가용 트럭 구분은 기준선으로 활용할 수 있지만, 상업용 트럭 운임을 PFA 프리미엄으로 볼 수 없다. [MLIT 조사 개요/이용상 주의](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [e-Stat 2021 물류센서스 표](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600490)
 
 **크기/라이선스.** 공개 e-Stat 집계표를 내려받을 수 있다. 2021년 전체 원시 마이크로데이터의 공개 여부, 전체 파일 크기, 일괄 다운로드 바이트 크기는 not found. MLIT는 조사 결과의 자유로운 이용을 안내하지만, 개별 표의 명시적 SPDX/CC 라이선스 코드는 찾지 못했다. [MLIT 조사 개요](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [e-Stat](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600490)
 
@@ -170,11 +170,11 @@ PFA 양식의 예상 비용/실제 비용 필드와 AETC 번호를 동일한 금
 
 ### 2.5 한국 — 국가교통DB(KTDB) 화물 O/D 및 전국 화물통행실태조사
 
-**얻는 방법.** KTDB는 화물 O/D 및 화물통행 관련 자료를 자료신청 절차로 제공한다. 신청 후 승인/만족도 절차를 거쳐 다운로드하는 구조이며, KTDB 안내는 자료를 무료로 제공한다고 설명한다. [KTDB 자료신청/제공 안내](https://www.ktdb.go.kr/www/contents.do?key=1332)
+**얻는 방법.** KTDB는 화물 O/D 및 화물통행 관련 자료를 자료신청 절차로 제공한다. 신청 후 승인/만족도 절차를 거쳐 다운로드하는 구조이며, KTDB 안내는 자료를 무료로 제공한다고 설명한다. [KTDB 자료신청/제공 안내](https://www.ktdb.go.kr/www/contents.do?key=202)
 
-**범위.** 2022년 전국 화물통행실태조사는 17개 시·도와 약 250개 시·군·구를 대상으로 한 5년 주기 조사로 안내된다. 2022년 조사 기간은 5월부터 12월까지였으며, 명절·기상 등 비정상 기간은 조사/분석에서 제외하는 기준이 있다. 화물 O/D, 화물자동차 통행, 물류시설·위험물 등 조사결과는 Asan 보드의 국내 지역 물동량 기준선으로 검토할 수 있다. [KTDB 2022 화물통행실태조사 자료](https://www.ktdb.go.kr/www/selectPblctDataView.do?key=1332), [KTDB 화물 O/D 안내](https://www.ktdb.go.kr/www/contents.do?key=1332)
+**범위.** 2022년 전국 화물통행실태조사는 17개 시·도와 약 250개 시·군·구를 대상으로 한 5년 주기 조사로 안내된다. 2022년 조사 기간은 5월부터 12월까지였으며, 명절·기상 등 비정상 기간은 조사/분석에서 제외하는 기준이 있다. 화물 O/D, 화물자동차 통행, 물류시설·위험물 등 조사결과는 Asan 보드의 국내 지역 물동량 기준선으로 검토할 수 있다. [KTDB 2022 화물통행실태조사 자료](https://www.ktdb.go.kr/www/selectPblctDataView.do?key=1332), [KTDB 화물 O/D 안내](https://www.ktdb.go.kr/www/selectPblctDataView.do?key=1332)
 
-**크기/라이선스.** 개별 원자료 파일의 행 수·파일 크기는 not found. KTDB 자료는 무료 제공으로 안내되지만, 모든 개별 파일에 적용되는 단일 CC 라이선스는 not found. KTDB가 저작권을 모두 보유한 자료는 출처표시 후 이용할 수 있다는 저작권 안내가 있으므로, 제3자 권리 포함 여부를 파일별로 확인한다. [KTDB 저작권 안내](https://www.ktdb.go.kr/www/contents.do?key=72)
+**크기/라이선스.** 개별 원자료 파일의 행 수·파일 크기는 not found. KTDB 자료는 무료 제공으로 안내되지만, 모든 개별 파일에 적용되는 단일 CC 라이선스는 not found. KTDB가 저작권을 모두 보유한 자료는 출처표시 후 이용할 수 있다는 저작권 안내가 있으므로, 제3자 권리 포함 여부를 파일별로 확인한다. [KTDB 저작권 안내](https://www.ktdb.go.kr/www/contents.do?key=154)
 
 **검증할 수 있는 것.** 한국의 화물 O/D, 지역별 화물차 통행량 및 화물 분포의 거시적 기준선. Asan 보드의 공급사-공장 차로를 지역 단위로 초기화하는 데 활용할 수 있다.
 
@@ -208,7 +208,7 @@ PFA 양식의 예상 비용/실제 비용 필드와 AETC 번호를 동일한 금
 
 **얻는 방법.** DIMACS 12th Implementation Challenge의 Vehicle Routing 페이지에서 IRP 인스턴스, 규칙, 결과표를 받을 수 있다. 별도의 비공식 Python verifier인 sbeyer/dimacs-irp-verifier도 공개되어 있다. [DIMACS VRP Challenge — IRP](https://dimacs.rutgers.edu/programs/implementation-challenges/vehicle-routing/implementation-challenge-vehicle-routing/inventory-routing), [IRP Instance Description PDF](https://dimacs.rutgers.edu/files/6515/9949/2125/IRP-instances-description.pdf), [IRP Rules PDF](https://dimacs.rutgers.edu/files/5516/3754/7001/IRP-Rules.pdf), [Unofficial verifier](https://github.com/sbeyer/dimacs-irp-verifier)
 
-**크기/구성.** 소규모 인스턴스 800개, 대규모 인스턴스 240개가 제공된다. 소규모는 대략 5–50 고객, 기간 3 또는 6개; 대규모는 50/100/200 고객 규모, 6기간 인스턴스를 포함한다. 두 개의 소규모 인스턴스는 infeasible로 확인되었다. 자료는 공개 다운로드지만 전체 압축파일의 바이트 크기는 not found. [DIMACS IRP Instance Description](https://dimacs.rutgers.edu/files/6515/9949/2125/IRP-instances-description.pdf), [DIMACS IRP page](https://dimacs.rutgers.edu/programs/implementation-challenges/vehicle-routing/implementation-challenge-vehicle-routing/inventory-routing)
+**크기/구성.** 소규모 인스턴스 800개, 대규모 인스턴스 240개가 제공된다. 소규모는 대략 5–50 고객, 기간 3 또는 6개; 대규모는 50/100/200 고객 규모, 6기간 인스턴스를 포함한다. 저재고비용(low-cost) 시나리오의 보유비용은 고비용(high-cost) 시나리오의 0.1배다. 이는 재고보유비 민감도 실험값이지 PFA 운임배수가 아니다. 두 개의 소규모 인스턴스는 infeasible로 확인되었다. 자료는 공개 다운로드지만 전체 압축파일의 바이트 크기는 not found. [DIMACS IRP Instance Description](https://dimacs.rutgers.edu/files/6515/9949/2125/IRP-instances-description.pdf), [DIMACS IRP page](https://dimacs.rutgers.edu/programs/implementation-challenges/vehicle-routing/implementation-challenge-vehicle-routing/inventory-routing)
 
 **라이선스.** DIMACS 인스턴스 파일에 적용되는 명시적 SPDX/CC 라이선스는 not found. 별도 verifier 저장소는 CC0로 표시되어 있으나, verifier 코드의 라이선스가 DIMACS 인스턴스 데이터의 라이선스를 대신하지 않는다. [Verifier LICENSE](https://github.com/sbeyer/dimacs-irp-verifier/blob/main/LICENSE)
 
@@ -350,7 +350,7 @@ C_{\mathrm{distribution}}
 ### 4.1 PyVRP
 
 - **얻는 방법:** pip 설치 또는 GitHub 소스. 공개 benchmark 인스턴스와 best-known solutions는 PyVRP/Instances, benchmark 실행 도구는 PyVRP/Bench에서 받을 수 있다. [PyVRP](https://github.com/PyVRP/PyVRP), [Instances](https://github.com/PyVRP/Instances), [Bench](https://github.com/PyVRP/Bench)
-- **라이선스:** PyVRP와 Instances는 MIT. Bench 저장소는 GitHub에서 MIT로 표시된다. [PyVRP LICENSE](https://github.com/PyVRP/PyVRP/blob/main/LICENSE.md), [Instances LICENSE](https://github.com/PyVRP/Instances/blob/main/LICENSE), [Bench repository](https://github.com/PyVRP/Bench)
+- **라이선스:** PyVRP와 Instances는 MIT다. PyVRP/Bench 저장소에서는 별도 LICENSE 파일을 확인하지 못했으므로 Bench 코드의 재배포 라이선스는 not found로 둔다. 공식 benchmark 절차는 문서에서 확인할 수 있다. [PyVRP LICENSE](https://github.com/PyVRP/PyVRP/blob/main/LICENSE), [Instances LICENSE](https://github.com/PyVRP/Instances/blob/main/LICENSE), [Bench repository](https://github.com/PyVRP/Bench), [PyVRP Benchmarking](https://pyvrp.org/stable/dev/benchmarking.html)
 - **지원:** 픽업/배송, 서로 다른 차량 용량·비용·교대시간·운행 프로파일, 시간창, 서비스시간, release time, 다중 depot, reload, 선택 고객(prize)을 지원한다. [PyVRP 0.14.0 docs](https://pyvrp.org/stable/)
 - **중요한 제한:** EU/US 운전시간 규정의 자동 break planning은 Enterprise 기능으로 표기되어 있다. 오픈소스 버전만으로 프로젝트의 540분 운전/90분 휴식/일일 운전·휴식 규칙이 자동 검증된다고 가정하지 않는다. [PyVRP 0.14.0 docs](https://pyvrp.org/stable/)
 - **재현성:** PyVRP 공식 benchmark 절차는 CPU PassMark에 따른 시간 제한 보정, 단일 코어 실행, 서로 다른 10개 seed, 인스턴스별 평균 목적값과 best-known gap을 사용한다. rounding function도 인스턴스군별로 지정한다. [PyVRP Benchmarking](https://pyvrp.org/stable/dev/benchmarking.html)
@@ -515,10 +515,10 @@ r=\frac{\Delta C_{\mathrm{premium}}}
 |---|---|
 | PFA/AETC는 비용배수보다 먼저 요청·승인·실행·정산 상태와 비용 부담자를 기록하는 이벤트 객체로 구현 | [Infor Premium Freight](https://docs.infor.com/se/2026.10/en-us/se/secuhelp/premiumfreightoverview.html), [PFA 상세](https://docs.infor.com/se/2026.10/en-us/se/secuhelp/pfaviewauthdetail.html) |
 | 공개 PFA 데이터가 없으므로 정지비용 대비 배수는 not found로 유지하고 내부 원장으로만 추정 | [Infor AETC 요청](https://docs.infor.com/se/2026.10/en-us/se/secuhelp/qho1576147258179.html), [CFS PUMS](https://www.census.gov/data/datasets/2022/econ/cfs/historical-datasets.html), [MLIT 2021 조사](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html) |
-| 미국 보드의 품목·중량·O/D prior는 CFS PUMS와 FAF6로 초기화하되, 실제 ETA/운임으로 오인하지 않음 | [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/technical-documentation/2022-cfs-pums-user-guide.pdf), [FAF6](https://www.bts.gov/faf/faf6) |
-| 유럽 보드의 차량·여정·적재/공차 거리 분포는 ERFT SUF로 검증하되, 연구 접근조건과 익명화 수준을 지킴 | [Eurostat ERFT](https://ec.europa.eu/eurostat/web/microdata/collections-research/european-road-freight-transport-survey), [ERFT User Guide](https://ec.europa.eu/eurostat/documents/203647/771732/ERFT_microdata_user_guide.pdf) |
+| 미국 보드의 품목·중량·O/D prior는 CFS PUMS와 FAF6로 초기화하되, 실제 ETA/운임으로 오인하지 않음 | [CFS PUMS User Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf), [FAF6](https://www.bts.gov/faf) |
+| 유럽 보드의 차량·여정·적재/공차 거리 분포는 ERFT SUF로 검증하되, 연구 접근조건과 익명화 수준을 지킴 | [Eurostat ERFT](https://ec.europa.eu/eurostat/web/microdata/collections-research/european-road-freight-transport-survey), [ERFT User Guide](https://ec.europa.eu/eurostat/documents/203647/1002119/ERFT+user+guide/9b34cd14-6bf7-c68f-be66-45a6e4c5e195) |
 | Mikawa 보드의 일본 화물시간/운송단가 기준선은 MLIT 2021 집계표로 보정하되, 상업용 트럭 단가를 PFA 프리미엄으로 간주하지 않음 | [MLIT 조사 개요](https://www.mlit.go.jp/statistics/details/t-other-2_tk_000197.html), [e-Stat 2021 tables](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600490) |
-| Asan 보드의 국내 O/D 기준선은 KTDB 신청자료로 보완하고, 개별 공장 수준의 실측이라고 주장하지 않음 | [KTDB 자료신청](https://www.ktdb.go.kr/www/contents.do?key=1332), [KTDB 저작권 안내](https://www.ktdb.go.kr/www/contents.do?key=72) |
+| Asan 보드의 국내 O/D 기준선은 KTDB 신청자료로 보완하고, 개별 공장 수준의 실측이라고 주장하지 않음 | [KTDB 자료신청](https://www.ktdb.go.kr/www/contents.do?key=202), [KTDB 저작권 안내](https://www.ktdb.go.kr/www/contents.do?key=154) |
 | 차량 연료·정차·운행분포는 NREL Fleet DNA를 보조 자료로 쓰되, vocation 표본 크기와 NLR Data License를 보존 | [Fleet DNA](https://www.nrel.gov/transportation/fleettest-fleet-dna.html), [NLR Data License](https://data.nlr.gov/node/42/license) |
 | 재고-경로 수학 구현은 DIMACS IRP로, 운전자·layover·산업형 재고는 ROADEF Set A/B/X로 검증 | [DIMACS IRP](https://dimacs.rutgers.edu/programs/implementation-challenges/vehicle-routing/implementation-challenge-vehicle-routing/inventory-routing), [ROADEF 2016](https://roadef.org/challenge/2016/en/instances.php) |
 | 시간창·픽업배송 solver 회귀는 Solomon/Homberger/Li-Lim으로 검증하고 목적함수/반올림/단위 차이를 고정 | [PyVRP Benchmarks](https://pyvrp.org/stable/dev/benchmarking.html), [SINTEF VRPTW](https://www.sintef.no/projectweb/top/vrptw/), [SINTEF PDPTW](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) |
