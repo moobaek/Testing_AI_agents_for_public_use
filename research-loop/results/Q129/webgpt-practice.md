@@ -190,7 +190,7 @@ SEMI E87은 반도체 장비의 Carrier Management 표준이다. 웨이퍼 캐�
 
 일본 국토교통성의 물류효율화법 포털은 운송 1회 기준 대기·하역 등 시간의 목표를 2시간 이내, 1회 인수인계마다 원칙적으로 1시간 이내로 설정한다. 이는 모든 산업·국가에 적용되는 도크 예약 허용오차가 아니라 일본의 운송·하역 효율화 목표다. [S13]
 
-공식 FAQ의 대기시간 산정은 예약시간과 실제 도착의 관계를 명시한다. [S14]
+공식 FAQ의 대기시간 산정은 예약시간과 실제 도착의 관계를 명시한다. 일본 국토교통성의 별도 가이드라인은 예약 시스템을 단순 설치하는 데 그치지 말고, 운송사 배송 일정에 맞춘 예약시간 조정·예약률 향상, 물량에 맞는 하역 공간, 지게차·작업자 배치를 함께 하라고 안내한다. [S14][S36]
 
 1. 도착시각/시간대 지시가 없으면, 트럭이 집하·배송 장소 또는 주변 장소에 도착한 시각(도착 후 즉시 접수하면 접수시각)부터 하역 시작까지다.
 2. 도착 지시가 있고 트럭이 지시된 시간창보다 일찍 도착하면, 실제 도착시각이 아니라 **지시된 시간창의 시작**부터 하역 시작까지다.
@@ -199,9 +199,13 @@ SEMI E87은 반도체 장비의 Carrier Management 표준이다. 웨이퍼 캐�
 
 하역 등 시간은 하역·검품·포장·입출고·분류·라벨 부착 등 운전 외 부대업무의 시작부터 종료까지로 정의한다. 따라서 물리적 게이트 대기와 정부 보고용 대기시간을 같은 변수로 저장하지 말고, 필요하면 별도 산정해야 한다. [S14]
 
-일본 정부의 2026-07-10 발표는 2025년 4~8월의 통상기 대표 운행을 조사했고, 1회 운행당 평균 대기·하역 등 시간은 2시간 2분이었다. 조사 대상은 실제 운송을 하는 일반 화물 자동차 운송사업자이며, 이는 자동차 공장만의 수치가 아니다. 2024년도 조사 대비 1시간 16분 감소했다고 발표했지만, 조사 시기와 표본이 연도별로 달라 동일 운송을 추적한 패널 비교로 보아서는 안 된다. [S15]
+일본 정부의 2026-07-10 발표는 2025년 4~8월의 통상기 대표 운행을 조사했고, 1회 운행당 평균 대기·하역 등 시간은 2시간 2분이었다. 세부 평균은 대기 1시간, 하역 48분, 부대작업 14분이며, 2025년 조사 표본은 315건이다. 조사 대상은 실제 운송을 하는 일반 화물 자동차 운송사업자이며, 이는 자동차 공장만의 수치가 아니다. 2024년도 조사 대비 1시간 16분 감소했다고 발표했지만, 조사 시기와 표본이 연도별로 달라 동일 운송을 추적한 패널 비교로 보아서는 안 된다. [S15]
 
 시뮬레이터의 30초 틱으로 환산하면 1시간은 120틱, 2시간은 240틱, 2시간 2분은 244틱이다. 일본 보드의 외부 기준 비교에는 사용할 수 있지만, 독일·미국·한국 보드의 법적 기준으로 그대로 복사하면 안 된다.
+
+### 2.8 일본 정부의 예약 시스템 도입 지침
+
+일본 국토교통성은 예약 접수 시스템을 단순 도입하는 것만으로 충분하지 않으며, 관계 운송사의 배송 일정에 맞춘 예약시간 조정과 예약 이용률 향상으로 실제 대기시간을 줄여야 한다고 명시한다. 또한 물량에 맞는 하역 공간 확장, 지게차·작업자 배치를 함께 권고한다. 이는 MD Logis 사례에서 도크 수 증설과 예약제를 함께 적용한 이유와 일치한다. [S36]
 
 ---
 
@@ -229,6 +233,8 @@ SEMI E87은 반도체 장비의 Carrier Management 표준이다. 웨이퍼 캐�
 - 북미 자동차 제조사 현장의 도입 전후 대기시간·라인 정지·OTIF 수치.
 
 따라서 이 사례의 측정 효과는 공개 자료에서 **not found**다. “AI 최적화”라는 제품 설명을 특정 가중합이나 최적성 보장으로 바꾸어 해석해서는 안 된다. [S17]
+
+INFORM의 2026년 일반 도크 스케줄링 안내도 예약 슬롯을 실제 운영에 연결하고, 실시간 상태·ETA·관련 사업자 간 정보 공유를 개선하는 방향을 설명한다. 다만 이 자료 역시 공개 가중치나 라인 커버리지 산식을 제시하지 않는다. [S18]
 
 ### 3.2 SAP Yard Logistics — 야드 작업 큐의 우선순위
 
@@ -589,8 +595,8 @@ Ladier와 Alpan(2016)은 *Cross-docking operations: Current research versus indu
 
 | 자원 | 제공 내용 | 접근·라이선스 | 사용자 모델에 적합한 범위 |
 |---|---|---|---|
-| Ojha & Erera, Cross-Dock Trailer Scheduling with Workforce Constraints 데이터 | 인바운드 트레일러 도착, 하역 도크, 처리시간, 적재 도크/아웃바운드 due, 화물 관계를 가진 크로스도크 벤치마크 | Zenodo 공개 데이터. CC BY 4.0으로 표시된 공개 데이터 카탈로그 [S28][S29] | 작업자·도크·시간창 스케줄링 테스트. 자동차 BOM/재고/라인소비 데이터는 아님 |
-| Melián-Batista 외, New benchmark instances for the Cross-Dock Door Assignment Problem | 8~50개 출발지/목적지, 4~30개 인바운드/아웃바운드 도크, 흐름 밀도 25/35/50/75%, 도크 용량 여유 5~30%의 인스턴스 | Mendeley Data, DOI 10.17632/grr4c9wn2k.1, CC BY 4.0 [S30] | 도크 배정·용량·거리/흐름 조합 검증. 실제 도착·라인 커버리지 데이터는 아님 |
+| Ojha & Erera, Cross-Dock Trailer Scheduling with Workforce Constraints 데이터 | 인바운드 트레일러 도착, 하역 도크, 처리시간, 적재 도크/아웃바운드 due, 화물 관계를 가진 크로스도크 벤치마크 | Zenodo 공개 데이터. 공개 다운로드 가능한 Zenodo record. 640개 인스턴스는 확인되지만 재사용 라이선스는 접근 가능한 레코드 메타데이터에서 not found [S28][S29] | 작업자·도크·시간창 스케줄링 테스트. 자동차 BOM/재고/라인소비 데이터는 아님 |
+| Melián-Bastista 외, New benchmark instances for the Cross-Dock Door Assignment Problem | 8~50개 출발지/목적지, 4~30개 인바운드/아웃바운드 도크, 흐름 밀도 25/35/50/75%, 도크 용량 여유 5~30%의 인스턴스 | Mendeley Data, DOI 10.17632/grr4c9wn2k.1, CC BY 4.0 [S30] | 도크 배정·용량·거리/흐름 조합 검증. 실제 도착·라인 커버리지 데이터는 아님 |
 | APM Terminals API Store | 컨테이너 이벤트, 예약 시간창, 게이트 인, 적재시간 등 항만 이벤트 API | 무료 90일 시험, 계정/API 키·Sandbox 필요. 공개 원시 데이터셋은 아님 [S33] | 예약/게이트/처리 이벤트 스키마 참고. 자동차 공장 데이터가 아님 |
 
 공개 자동차 OEM의 실제 야드 로그(예약·ETA·게이트 인·도크 인·하역 시작/종료·ASN 품목/수량·MES 재고/생산 소비를 연결한 데이터셋)는 **not found**다. 공개 크로스도크 벤치마크는 도크·작업자·시간창 알고리즘을 검증하는 데 쓸 수 있지만, 자동차 라인 정지 위험을 검증하려면 사용자 시뮬레이터의 BOM/작업지시/재고 모델이 필요하다.
@@ -739,7 +745,7 @@ CI_{95\%}=\bar d\pm t_{n-1,0.975}\frac{s_d}{\sqrt n}
 3. **ASN/EDI와 MES를 연결한다:** VDA 4987 출하 통지의 품목·수량을 VDA 4984/4986 수요·JIT/JIS 호출, 재고, BOM, 작업지시 due와 연결한다. [S04][S05][S08]
 4. **라인 커버리지는 파생값으로 계산한다:** 부품별 품절 여유와 작업지시의 배치 잠금 해제를 함께 계산한다. 표준식이 아니라 시뮬레이터의 명시적 정책으로 버전 관리한다.
 5. **우선순위는 계층형으로 시작한다:** 하드 제약 → 생산 위험 → 슬롯 약속 → 대기 노화 → 도크/작업시간 동률 해소. 가중합은 충분한 실험 데이터가 쌓인 뒤에만 검토한다.
-6. **현장 수치를 그대로 성과 목표로 쓰지 않는다:** MD Logis 76%, Transporeon 20~30% 등의 수치는 비교 참고·스트레스 조건으로만 사용하고, 사용자 보드에서 동일 이벤트 정의로 새로 측정한다. [S16][S23]
+6. **현장 수치를 그대로 성과 목표로 쓰지 않는다:** MD Logis 76%, Transporeon 20~30% 등의 수치는 비교 참고·스트레스 조건으로만 사용하고, 사용자 보드에서 동일 이벤트 정의로 새로 측정한다. 예약제만으로 개선된다고 가정하지 말고, 도착 시간대 분산·예약률·도크 용량·인력/지게차 배치를 함께 실험한다. [S16][S23][S36]
 7. **B(예약만)와 C(예약+라인 커버리지)를 반드시 비교한다:** 라인 커버리지의 추가 가치가 검증되지 않으면 복잡도를 늘리지 않는다.
 
 ---
@@ -757,24 +763,26 @@ CI_{95\%}=\bar d\pm t_{n-1,0.975}\frac{s_d}{\sqrt n}
 - [S07] AIAG, *M-8-2 – Key Performance Indicators for Automotive Supply Chain*: https://www.aiag.org/training-and-resources/manuals/details/M-8
 - [S08] Volvo Group, *KEP 7 Logistics Requirements*: https://www.volvogroup.com/content/dam/volvo-group/markets/master/suppliers/Logistics-requirements-KEP7.pdf
 - [S09] Volvo Group, *CVA Delivery Manual – North America*: https://www.edi.volvogroup.com/content/dam/volvo-group/markets/edi/specifications-and-guidelines/transport-label-and-packaging/cva-delivery-manual-na.PDF
-- [S10] ISO, ISO 22400-2:2014, *Key performance indicators (KPIs) for manufacturing operations management – Definitions and descriptions*: https://www.iso.org/standard/54497.html
+- [S10] ISO, ISO 22400-1:2014, *Overview, concepts and terminology*: https://www.iso.org/standard/56847.html ; ISO 22400-2:2014, *Definitions and descriptions of KPIs*: https://www.iso.org/standard/54497.html
 - [S11] IEC, IEC 62264-1, *Enterprise-control system integration – Part 1: Models and terminology*: https://webstore.iec.ch/en/publication/6675
 - [S12] SEMI, SEMI E87, *Specification for Carrier Management (CM)*: https://store-us.semi.org/products/e08700-semi-e87-specification-for-carrier-management-cm
-- [S13] 일본 국토교통성, 개정 물류효율화법 이해 포털: https://www.revised-logistics-act-portal.mlit.go.jp/
+- [S13] 일본 국토교통성, 개정 물류효율화법 이해 포털/목표 안내: https://www.revised-logistics-act-portal.mlit.go.jp/
 - [S14] 일본 국토교통성, FAQ/용어 정의 — 荷待ち時間·荷役等時間의 산정: https://www.revised-logistics-act-portal.mlit.go.jp/faq/
-- [S15] 일본 국토교통성, 2026-07-10, 「トラックドライバーの１運行当たりの平均拘束時間に関する調査結果の公表」: https://www.mlit.go.jp/report/press/tokatsu02_hh_000084.html
+- [S15] 일본 국토교통성, 2026-07-10, 「トラックドライバーの１運行当たりの平均拘束時間に関する調査結果の公表」(2025년 4~8월 조사): https://www.mlit.go.jp/report/press/tokatsu02_hh_000084.html
 
 **벤더·현장 사례**
 
 - [S16] MDロジス 공식 note, 2026-08-17, 자동차 부품 제조공장 예약식 트럭 접수 사례: https://note.com/mdlogis_official/n/nbdf6eb2faa55
 - [S17] INFORM, *SYNCROSUPPLY at automotive manufacturer in North America*: https://www.inform-software.com/en/news/syncrosupply/SYNCROSUPPLY-at-automotive-manufacturer-in-North-America
-- [S18] INFORM SYNCROSUPPLY 제품·야드 운영 소개: https://www.inform-software.com/en/supply-chain/yard-management
-- [S19] SAP Help Portal, SAP Yard Logistics — Queue Management / Yard Task Status documentation: https://help.sap.com/docs/SAP_YARD_LOGISTICS
-- [S20] Oracle Transportation Management, Dock Scheduling / Resource configuration: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/planning/location_manager/resource.htm
-- [S21] Oracle Transportation Management, Appointment Scheduling — Show Options: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/warehouse_flow_mgmt/shedule_appointment_show_options.htm
-- [S22] Oracle Transportation Management, Appointment properties and start-time tolerance: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/properties/glog/appointment.property.htm
+- [S18] INFORM, *Reduce Costs and Improve Turnaround Time with Smarter Dock Scheduling* (2026): https://www.inform-software.com/en/blog/logistics/reduce-costs-and-improve-turnaround-time-with-smarter-dock-scheduling
+- [S19] SAP Help Portal, SAP Yard Logistics — Queue Management: https://help.sap.com/docs/SAP_YARD_LOGISTICS/6b743a3f2b1a4cf3a2b8941d22a4b5c2/cd39b755369b6030e10000000a441470.html ; Yard Logistics process/status documentation: https://help.sap.com/docs/SAP_YARD_LOGISTICS/6b743a3f2b1a4cf3a2b8941d22a4b5c2/85234eb85d2a48c7b4c364d14450193b.html
+- [S20] Oracle Transportation Management 26B, Resource configuration / Dock Scheduling: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/planning/location_manager/resource.htm
+- [S21] Oracle Transportation Management 26B, Appointment Scheduling — Show Options: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/warehouse_flow_mgmt/shedule_appointment_show_options.htm
+- [S22] Oracle Transportation Management 26B, Appointment properties and start-time tolerance: https://docs.oracle.com/en/cloud/saas/transportation/26b/otmol/properties/glog/appointment.property.htm
 - [S23] Transporeon, *Dock Delays: The true costs and how to cut them*, 고객 사례·TSM 운영·익명 내부 연구 인용 PDF: https://engage.transporeon.com/rs/307-ROC-257/images/TSM_Dock-Delays_E-book.pdf
 - [S33] APM Terminals API Store, 예약·게이트·컨테이너 이벤트 API 및 90일 무료 시험 안내: https://developer.apmterminals.com/
+
+- [S36] 일본 국토교통성, 물류효율화법 관련 사업자 판단기준·실천 가이드(예약시간을 운송사 일정에 맞춰 조정하고, 하역 공간·지게차·작업자를 물량에 맞게 배치하라는 안내): https://www.mlit.go.jp/policy/shingikai/content/001765055.pdf ; 일본 국토교통성 지방운輸局, 물류효율화 노력의무 안내: https://wwwtb.mlit.go.jp/hokushin/ishikawa/unsoujigyou/2025/20251121_01.pdf
 
 **학술 참고 — 현장과 학술 모델의 차이 설명에만 사용**
 
@@ -783,14 +791,14 @@ CI_{95\%}=\bar d\pm t_{n-1,0.975}\frac{s_d}{\sqrt n}
 - [S26] A.-L. Ladier & G. Alpan (2018), “Crossdock truck scheduling with time windows: earliness, tardiness and storage policies,” *Journal of Intelligent Manufacturing*, 29, 569–583. DOI: https://doi.org/10.1007/s10845-015-1117-6
 - [S27] D. Fabry et al. (2022), “The complexity of flow time minimization in cross-docking with asymmetric handover relations,” *Operations Research Letters*, 50, 50–56. DOI: https://doi.org/10.1016/j.orl.2021.11.003
 - [S28] R. Ojha & A. Erera (2025), “Cross-Dock Trailer Scheduling with Workforce Constraints: A Dynamic Discretization Discovery Approach,” *Transportation Science*, 59(1), 165–186. DOI: https://doi.org/10.1287/trsc.2023.0406
-- [S29] Ojha & Erera, cross-dock trailer scheduling supplementary benchmark data, Zenodo record linked through the paper and public dataset catalogue. Search/record: https://zenodo.org/
+- [S29] Ojha & Erera, cross-dock trailer scheduling supplementary benchmark data, Zenodo record 13999430 (640 instances; 공개 다운로드 확인, 재사용 라이선스는 접근 가능한 메타데이터에서 not found): https://zenodo.org/records/13999430
 - [S30] B. Melián-Batista, F. Ángel-Bello, V. Dhanwani-Dhanwani, C. Expósito-Izquierdo & J. M. Moreno-Vega (2023), *New benchmark instances for the Cross-Dock Door Assignment Problem*, Mendeley Data, DOI 10.17632/grr4c9wn2k.1, CC BY 4.0: https://data.mendeley.com/datasets/grr4c9wn2k/1
 - [S31] PyJobShop, open-source repository and MIT license: https://github.com/PyJobShop/PyJobShop
 - [S32] L. Lan & J. Berkhout (2025), “PyJobShop: Solving scheduling problems with constraint programming in Python,” arXiv:2502.13483: https://arxiv.org/abs/2502.13483
 
 **시뮬레이션 실험 참고**
 
-- [S34] VDI, VDI 3633 Blatt 3, *Simulation von Logistik-, Materialfluss- und Produktionssystemen – Experimentplanung und Auswertung*: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdi-3633-blatt-3-simulation-von-logistik-materialfluss-und-produktionssystemen-experimentplanung-und-auswertung
+- [S34] VDI, VDI 3633 Blatt 3, *Simulation von Logistik-, Materialfluss- und Produktionssystemen – Experimentplanung und Auswertung*: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdi-3633-blatt-3-simulation-von-logistik-materialfluss-und-produktionssystemen-experimentplanung-und-auswertung-1
 - [S35] VDI, VDI 3633 Blatt 7, *Simulation von Logistik-, Materialfluss- und Produktionssystemen – Kostensimulation*: https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdi-3633-blatt-7-simulation-von-logistik-materialfluss-und-produktionssystemen-kostensimulation
 
 ---
@@ -807,6 +815,8 @@ CI_{95\%}=\bar d\pm t_{n-1,0.975}\frac{s_d}{\sqrt n}
 | 일본 보드는 MLIT 기준에 맞춰 물리적 대기와 공식 산정 대기를 분리 | 일본 국토교통성 FAQ·기본 목표 [S13][S14] |
 | 76% 또는 20~30% 개선을 목표값으로 복사하지 말고, 동일 이벤트 정의로 자체 측정 | MDロジス 및 Transporeon 고객 사례의 개입 혼합·측정 한계 [S16][S23] |
 | FCFS·슬롯 전용·슬롯+라인 커버리지 3단계 비교와 홀드아웃 보드 평가 | VDI 3633 실험계획 지침 및 공개 도크/작업자 벤치마크 [S28][S29][S30][S34] |
+| 예약 시스템만 도입하지 않고 슬롯을 운송사 일정·실제 용량에 맞게 조정 | 일본 국토교통성의 물류효율화 가이드 [S36] |
+
 | 라인 커버리지의 추가 효과가 없으면 복잡도를 제거 | 공개된 벤더 가중치/공식이 not found인 점과 자체 절제 실험 [S17][S20][S21] |
 
 **최종 판단:** 현장 실무는 예약시간과 실제 도착만 보는 FIFO에서 벗어나, 도크·작업자·지게차·운송사·화물 우선도·고객/생산 긴급도를 함께 관리하는 방향이다. 그러나 공개된 표준이나 벤더 자료에는 슬롯 정시성·실제 도착·라인 커버리지를 결합한 보편 공식이 없다. 우리 시뮬레이터의 차별점은 라인 커버리지를 단순한 임의 우선순위가 아니라, 실제 BOM 충족·작업지시 착수·라인 정지비용의 변화로 연결해 독립적으로 검증하는 데 두는 것이 맞다.
