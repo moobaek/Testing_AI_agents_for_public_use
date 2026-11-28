@@ -29,7 +29,7 @@
 
 1. 이 문제의 핵심량은 개별 부품의 평균 ETA가 아니라 **배치에 필요한 모든 부품이 동시에 준비되는 시각**이다. 생산 배치는 AND-join 구조이며 마지막 필수 부품의 도착이 준비 시각을 결정한다. 병원 수술도구와 창고 피킹-배송 연구는 재고·준비 작업·운송을 분리 최적화하지 말아야 한다는 실증적 근거를 제공한다. [R07][R08][R10][R11]
 2. 매트릭스/유연 생산에서는 생산기계 선택, 부품 재고, 운송 자원, 도크, 배치 투입을 한 번에 완전 최적화하려 하기보다 **rolling horizon + terminal inventory/kit 제약**으로 연결하는 편이 실용적이다. 온라인 생산 스케줄링의 종단 재고 제약 연구와 실제 제약 공장의 다중 자원 MILP 연구가 이 방향을 뒷받침한다. [R01][R13]
-3. 수요·공급·운송시간이 불확실할 때 기대 ETA만 쓰는 것은 부족하다. 공항 지상조업은 Monte Carlo 시나리오를 최적화 안에 넣어 시간창 신뢰도를 개선했고, 재고-경로 문제는 분포 불확실성과 재고 위반의 빈도·크기를 함께 고려한다. [R03][R05][R09]
+3. 수요·공급·운송시간이 불확실할 때 기대 ETA만 쓰는 것은 부족하다. 공항 지상조업은 Monte Carlo 시나리오를 최적화 안에 넣어 시간창 신뢰도를 개선했고, 재고-경로 문제는 분포 불확실성과 재고 위반의 빈도·크기를 함께 고려한다. [R05][R09][R33]
 4. 강화학습은 유망하지만, 2026년 생산계획 문헌 검토에서도 산업 배치 성숙도는 낮다. 최근 재고-경로 연구는 PPO에 맡기기보다 MIP로 실행 가능 행동을 보장하고, 학습한 사후결정 상태 가치함수로 미래 비용을 근사하는 제약 RL을 제안한다. [R16][R18][R19]
 5. 통계적으로는 같은 시드 번호를 쓰는 것만으로 충분하지 않다. 정책이 달라져도 수요·공급·교통·고장 시나리오가 같은 의미로 대응되도록 난수 스트림을 설계해야 한다. 완료되지 않은 작지는 0 지각이 아니라 우측 검열 관측이다. [R20][R21][R22]
 6. **not found:** 공급업체-부품공장-조립공장, 다품목 BOM, 배치 AND-join, 도로 트럭, 운전·휴식 규칙, 도크, 재고, 지각/정지 비용을 모두 포함하는 공개 자동차 인바운드 실데이터 또는 공개 종단 간 벤치마크는 찾지 못했다.
@@ -127,7 +127,7 @@ a_t = \pi(\mathcal F_t)
 
 ### 2.1 확률적 재고-경로 통합
 
-재고-경로 문제(Inventory Routing Problem, IRP)는 “언제 어느 고객/공장에 얼마나 보낼지”와 “어떤 차량이 어떤 경로로 갈지”를 결합한다. 확률적 공급·수요를 포함한 최근 연구는 계획 시점의 결정과 시나리오가 관측된 뒤의 조정 결정을 분리한다. [R03][R04]
+재고-경로 문제(Inventory Routing Problem, IRP)는 “언제 어느 고객/공장에 얼마나 보낼지”와 “어떤 차량이 어떤 경로로 갈지”를 결합한다. 확률적 공급·수요를 포함한 최근 연구는 계획 시점의 결정과 시나리오가 관측된 뒤의 조정 결정을 분리한다. [R04][R05]
 
 일반적인 2단계 확률계획 형태는 다음과 같다.
 
@@ -156,7 +156,7 @@ q_\omega^\top y_\omega
 
 ### 2.2 분포 불확실성·강건 최적화
 
-수요의 평균·분산을 알고 있다고 가정하기 어려울 때는 분포 자체의 불확실성을 고려한다. Timonina-Farkas 등은 수요 분포의 불확실성과 공급망 차질 시나리오를 함께 고려하고, Cui 등은 불확실한 재고-경로 문제에서 재고 수준 위반의 빈도와 크기를 측정하는 service-violation 관점을 제시한다. [R02][R05]
+수요의 평균·분산을 알고 있다고 가정하기 어려울 때는 분포 자체의 불확실성을 고려한다. Timonina-Farkas 등은 수요 분포의 불확실성과 공급망 차질 시나리오를 함께 고려하고, Cui 등은 불확실한 재고-경로 문제에서 재고 수준 위반의 빈도와 크기를 측정하는 service-violation 관점을 제시한다. [R33][R05]
 
 일반적인 분포강건 목적식은 다음과 같다.
 
@@ -191,7 +191,7 @@ CVaR_{\alpha}(J)
 
 여기서 \(\alpha\)는 신뢰수준, \(\eta\)는 VaR에 해당하는 임계값이다. CVaR는 평균 비용이 낮지만 드물게 큰 라인 정지가 발생하는 정책을 구분하는 데 유용하다. \(\alpha=0.95\) 또는 \(0.99\)가 자동차 공장에 자동으로 맞는다는 근거는 **not found**. 실제 리스크 허용 수준에 따라 사전 등록해야 한다.
 
-Timonina-Farkas 등의 연구에서는 특정 사례의 높은 서비스 수준 구간에서 안전재고 비용이 급격히 커졌다. 이 결과는 95% 같은 서비스 수준을 모든 공장에 적용하라는 규칙이 아니다. 분포·차질·비용 가정에 따라 서비스 수준을 높이는 한계비용이 비선형일 수 있다는 경고로 해석해야 한다. [R02]
+Timonina-Farkas 등은 공급망 차질과 수요 분포의 불확실성이 겹치는 경우를 다루며, 강건·분포강건 접근이 불확실성에 대해 보수적인 계획을 만들 수 있음을 논의한다. 특정 서비스 수준이나 안전재고 비율을 모든 공장에 적용하라는 결론은 아니다. 논문의 조건부 결과를 자동차 공장에 옮길 때는 수요·공급 분포와 차질 가정을 다시 보정해야 한다. [R33]
 
 Cui 등의 논문은 재고 범위 위반의 빈도와 심각도를 함께 측정하는 service-violation index를 제시한다. 다만 공개 초록에서 그 지표의 정확한 수식은 **not found**. 이 보고서에서는 그 지표를 임의로 재현하지 않고, 별도의 프로젝트 지표를 제안한다.
 
@@ -614,14 +614,14 @@ Kolb, Panzer, Gronau(2024)의 조립 시스템 DRL 일반화 문헌 검토는 38
 
 | 자산 | 공개 범위와 쓸 수 있는 부분 | 접근 조건 | 우리 문제와의 차이 |
 |---|---|---|---|
-| FabricatioRL | 이벤트 기반 생산 스케줄링 RL 환경. 작업장·공정·운송시간을 포함한 생산 실험 기반 | MIT | 공개 README가 설명하는 한계: 제한된 운송 차량 자원/차량 선택이 충분히 모델링되지 않고, 다중 job source/sink를 직접 지원하지 않음. 전체 공급망 인바운드 대체재는 아님. |
-| SCIMAI-Gym | 공급망 재고관리 Gym 환경. 생산/재고 정책과 DRL·다단계 확률계획 혼합을 실험하기 좋음 | MIT | 기본 환경은 단순화된 2단계 재고 네트워크이며, 실제 차량 경로·운송 리드타임·다품목 BOM·도크를 갖춘 자동차 물류 모델은 아님. |
-| Stockpyl | 단일·다단계 재고 최적화 및 시뮬레이션. SSM/GSM 기반 multi-echelon inventory optimization | MIT | 차량 경로·생산 배치·공장 정지의 결합은 없음. 프로젝트용 다품목 BOM/재고 엔진으로 사용하기 전에 제품별 lead time·disruption 제약을 확인해야 함. |
-| SimOpt | 시뮬레이션 최적화 실험 테스트베드. MRG32k3a 난수 스트림, CRN, bootstrap, data farming | MIT | 실제 자동차 인바운드 데이터는 아니며, 실험·정책 파라미터 튜닝 방법의 재사용 자산 |
-| RL4CO | 조합최적화용 RL 벤치마크/라이브러리. 논문은 27개 환경과 23개 baseline을 소개 | MIT | 차량 경로·조합최적화의 알고리즘 비교에는 유용하지만, 생산/재고/배치 AND-join이 통합된 공장 시뮬레이터는 아님. |
-| do-mpc | 비선형·경제적·robust multi-stage MPC와 MHE 도구 | LGPL-3.0 | 연속 동역학 제어에 적합. 트럭 배정·경로·정수 적재 문제의 완성형 MILP 솔버는 아님. |
-| Advance Booking Information case study | 수술 예약정보 기반 재고 연구의 전체 코드와 시뮬레이션 입력 파일 | 코드 MIT. 저장소의 데이터 파일별 별도 권리/재배포 조건은 **not found** | 병원 단일 품목 재고 사례이며 자동차 BOM·차량 경로 데이터는 아님. 데이터 파일은 별도 사용권을 확인해야 함. |
-| HAPPO multi-echelon inventory code | 다단계 재고망 HAPPO 구현을 확장하는 코드 | 저장소 LICENSE **not found** | 코드는 열람 가능하지만 재사용 권한이 명시되지 않아 라이선스 확인 전 복사·배포 금지. |
+| FabricatioRL [R25] | 이벤트 기반 생산 스케줄링 RL 환경. 작업장·공정·운송시간을 포함한 생산 실험 기반 | MIT | 공개 README가 설명하는 한계: 제한된 운송 차량 자원/차량 선택이 충분히 모델링되지 않고, 다중 job source/sink를 직접 지원하지 않음. 전체 공급망 인바운드 대체재는 아님. |
+| SCIMAI-Gym [R15][R26] | 공급망 재고관리 Gym 환경. 생산/재고 정책과 DRL·다단계 확률계획 혼합을 실험하기 좋음 | MIT | 기본 환경은 단순화된 2단계 재고 네트워크이며, 실제 차량 경로·운송 리드타임·다품목 BOM·도크를 갖춘 자동차 물류 모델은 아님. |
+| Stockpyl [R24][R27] | 단일·다단계 재고 최적화 및 시뮬레이션. SSM/GSM 기반 multi-echelon inventory optimization | MIT | 차량 경로·생산 배치·공장 정지의 결합은 없음. 프로젝트용 다품목 BOM/재고 엔진으로 사용하기 전에 제품별 lead time·disruption 제약을 확인해야 함. |
+| SimOpt [R21][R28] | 시뮬레이션 최적화 실험 테스트베드. MRG32k3a 난수 스트림, CRN, bootstrap, data farming | MIT | 실제 자동차 인바운드 데이터는 아니며, 실험·정책 파라미터 튜닝 방법의 재사용 자산 |
+| RL4CO [R29] | 조합최적화용 RL 벤치마크/라이브러리. 논문은 27개 환경과 23개 baseline을 소개 | MIT | 차량 경로·조합최적화의 알고리즘 비교에는 유용하지만, 생산/재고/배치 AND-join이 통합된 공장 시뮬레이터는 아님. |
+| do-mpc [R23][R30] | 비선형·경제적·robust multi-stage MPC와 MHE 도구 | LGPL-3.0 | 연속 동역학 제어에 적합. 트럭 배정·경로·정수 적재 문제의 완성형 MILP 솔버는 아님. |
+| Advance Booking Information case study [R11][R31] | 수술 예약정보 기반 재고 연구의 전체 코드와 시뮬레이션 입력 파일 | 코드 MIT. 저장소의 데이터 파일별 별도 권리/재배포 조건은 **not found** | 병원 단일 품목 재고 사례이며 자동차 BOM·차량 경로 데이터는 아님. 데이터 파일은 별도 사용권을 확인해야 함. |
+| HAPPO multi-echelon inventory code [R17][R32] | 다단계 재고망 HAPPO 구현을 확장하는 코드 | 저장소 LICENSE **not found** | 코드는 열람 가능하지만 재사용 권한이 명시되지 않아 라이선스 확인 전 복사·배포 금지. |
 
 ### 8.1 저장소 URL과 라이선스
 
@@ -655,7 +655,7 @@ Kolb, Panzer, Gronau(2024)의 조립 시스템 DRL 일반화 문헌 검토는 38
 | 인접 분야의 방법 | 이전 가능한 원리 | 이전하면 안 되는 것 / 경계 |
 |---|---|---|
 | 온라인 생산 스케줄링 terminal inventory constraints [R01] | 계획 끝의 재고를 품목별 독립 목표가 아니라 다품목 생산 가능성과 연결 | 논문의 정확한 선형 제약 계수·성능 수치를 자동차 BOM에 그대로 사용 |
-| 확률적/강건 IRP [R03][R05] | 공급·수요·ETA 시나리오와 recourse를 함께 최적화 | 논문 수요분포·차량 용량·고객 수·서비스 지표를 우리 보드에 그대로 이식 |
+| 확률적/강건 IRP [R04][R05][R33] | 공급·수요·ETA 시나리오와 recourse를 함께 최적화 | 논문 수요분포·차량 용량·고객 수·서비스 지표를 우리 보드에 그대로 이식 |
 | max-plus MPC [R02] | 도크·야드·적재·출차 등 선후관계가 명확한 구간 | 전체 도로 운송의 확률적 지연과 운전자 법규를 결정론적 max-plus 하나로 대체 |
 | fork-join queue [R06] | 배치 준비는 마지막 필수 부품 도착에 의해 결정됨 | 부품 도착이 독립이라고 가정해 개별 ETA 분포를 곱함 |
 | PI 허브 동기화 [R07] | 주문·공정·정보 동기화를 한 운영 흐름으로 연결 | 내부 허브 이동거리 절감률을 장거리 트럭 절감률로 해석 |
@@ -794,13 +794,13 @@ Drain-to-completion은 원래 유한 지평 운영과 다른 보조 평가이므
 |---|---|---|
 | 배치의 공급 준비를 AND-join으로 모델링 | SKU별 평균 ETA가 아니라 마지막 필수 부품의 가용 시각과 완전 키트율을 1차 지표로 둔다 | fork-join RMFS [R06], 병원 자재 DES [R08] |
 | 생산·재고·운송의 rolling-horizon 통합 | 차량 경로만 최적화하지 않고 terminal kit coverage와 생산 투입 가능성을 함께 제약한다 | 온라인 생산 terminal inventory [R01], MPC [R02][R03] |
-| 확률적 ETA와 공급 시나리오 | 평균 비용뿐 아니라 chance constraint·CVaR·홀드아웃 신뢰도를 함께 본다 | 강건 IRP [R02][R05], 공항 simheuristics [R09] |
+| 확률적 ETA와 공급 시나리오 | 평균 비용뿐 아니라 chance constraint·CVaR·홀드아웃 신뢰도를 함께 본다 | 강건 IRP [R05][R33], 공항 simheuristics [R09] |
 | 자원 재배분 비용 명시 | 차량을 상류 보충/조립 공급 사이에서 옮길 때 실제 이동·휴식·도크·재배치 비용을 포함한다 | RMFS 동적 자원 재배분 [R06], 연료 터미널 MPC [R02] |
 | 미래 계획 정보의 가치 측정 | 확정 작지·생산계획을 재고·운송에 반영하고, 미확정 예측은 별도 확률로 취급한다 | 병원 ABI [R11], PI 허브 정보 동기화 [R07] |
 | 학습 정책은 제약 안에서만 행동 | MIP 실행 가능 행동 + 사후결정 가치함수로 미래 비용을 근사하고, 순수 PPO는 기준 비교로 둔다 | 제약 RL [R16], 다중 에이전트 재고 [R17] |
 | 정책 비교의 통계 설계 강화 | 공통난수 스트림을 물리 사건에 정렬하고, 튜닝 시드와 최종 홀드아웃 시드를 분리한다 | KG-CRN [R20], SimOpt [R21] |
 | 미완료 작지의 검열을 별도 처리 | 고정 지평 성능과 drain-to-completion 최종 지각비용을 함께 보고한다 | 공항 survival [R09], right-censored survival [R22] |
-| 공개 코드는 구성요소로만 사용 | 재고·RL·MPC·실험 설계의 모듈은 재사용하되 자동차 인바운드 전체 검증으로 간주하지 않는다 | FabricatioRL·Stockpyl·SimOpt·RL4CO·do-mpc [R23–R31] |
+| 공개 코드는 구성요소로만 사용 | 재고·RL·MPC·실험 설계의 모듈은 재사용하되 자동차 인바운드 전체 검증으로 간주하지 않는다 | FabricatioRL·Stockpyl·SimOpt·RL4CO·do-mpc [R21][R23][R24][R25][R26][R27][R28][R29][R30] |
 
 **최종 판단:** 가장 먼저 구현할 것은 새로운 강화학습 알고리즘이 아니다. 배치별 완전 키트 준비 시각과 종단 키트 가능성을 측정하고, 생산·재고·운송의 rolling-horizon 계획을 연결하는 것이다. 그 다음 확률적 시나리오와 constrained RL을 추가한다. 최근 연구의 수치상 개선폭은 대개 특정 병원·창고·공항·연료 터미널·수소 배송 조건에서 나온 것이므로, 우리 보드에서 재현되기 전까지 예상 개선률로 사용하지 않는다.
 
@@ -813,27 +813,25 @@ Drain-to-completion은 원래 유한 지평 운영과 다른 보조 평가이므
 **[R01]** Dong, J. & Maravelias, C.T. (2021). “Terminal inventory level constraints for online production scheduling.” *European Journal of Operational Research*, 295(1), 102–117.  
 https://doi.org/10.1016/j.ejor.2021.02.029
 
+**[R02]** Gonçalves, M.V. & da Cunha, A.E.C. (2021). “Scheduling tank trucks at a fuel distribution terminal using max-plus model-based predictive control.” *Journal of Process Control*, 103, 8–18.  
+https://doi.org/10.1016/j.jprocont.2021.04.007
+
 **[R03]** Tang, L. et al. (2022). “A Model Predictive Control for Lot Sizing and Scheduling Optimization in the Process Industry under Bidirectional Uncertainty.” *Computers & Industrial Engineering*, 172, 108373.  
 https://doi.org/10.1016/j.cie.2022.108373
+
+**[R04]** Alvarez, A. et al. (2021). “An inventory routing problem under stochastic supply and demand.” *Omega*, 102, 102304.  
+https://doi.org/10.1016/j.omega.2020.102304
 
 **[R05]** Cui, S., Long, D.Z., Qi, J. & Zhang, L. (2023). “Inventory Routing Problem under Uncertainty.” *Operations Research*, 71(1), 378–395.  
 https://doi.org/10.1287/opre.2022.2407
 
-**[R04]** Alvarez, A. et al. (2021). “An inventory routing problem under stochastic supply and demand.” *European Journal of Operational Research*.  
-https://doi.org/10.1016/j.ejor.2021.10.013
-
 **[R13]** Flamini, M., Freda, R. & Nicosia, G. (2026). “Dynamic and multi-resource flexible job shop scheduling in pharmaceutical manufacturing: A MILP-based decision support tool.” *Computers & Operations Research*, 191, 107438.  
 https://doi.org/10.1016/j.cor.2026.107438
 
-### 제어·이벤트 스케줄링
-
-**[R02]** Gonçalves, M.V. & da Cunha, A.E.C. (2021). “Scheduling tank trucks at a fuel distribution terminal using max-plus model-based predictive control.” *Journal of Process Control*, 103, 8–18.  
-https://doi.org/10.1016/j.jprocont.2021.04.007
+### 제어 도구
 
 **[R23]** Fiedler, F., Karg, B., Lüken, L., Brandner, D., Heinlein, M., Brabender, F. & Lucia, S. (2023). “do-mpc: Towards FAIR nonlinear and robust model predictive control.” *Control Engineering Practice*, 140, 105676.  
-https://doi.org/10.1016/j.conengprac.2023.105676  
-Code: https://github.com/do-mpc/do-mpc  
-License: LGPL-3.0
+https://doi.org/10.1016/j.conengprac.2023.105676
 
 ### 창고·병원·공항·타 산업 동기화
 
@@ -843,7 +841,7 @@ https://doi.org/10.1016/j.ejor.2021.09.001
 **[R07]** Leung, E.K.H., Lee, C.K.M. & Ouyang, Q. (2022). “From traditional warehouses to Physical Internet hubs: the total inbound synchronization strategy.” *International Journal of Production Economics*, 244, 108353.  
 https://doi.org/10.1016/j.ijpe.2021.108353
 
-**[R08]** Bhosekar, A. et al. (2023). “A discrete event simulation model for coordinating inventory management and material handling in hospitals.” *Annals of Operations Research*.  
+**[R08]** Bhosekar, A., Ekşioğlu, S., Işık, T. & Allen, R. (2023). “A discrete event simulation model for coordinating inventory management and material handling in hospitals.” *Annals of Operations Research*, 320(2), 603–630.  
 https://doi.org/10.1007/s10479-020-03865-5
 
 **[R09]** Guimarans, D. & Padrón, S. (2022). “A stochastic approach for planning airport ground support resources.” *International Transactions in Operational Research*.  
@@ -858,7 +856,7 @@ https://doi.org/10.1287/msom.2021.0063
 Code: https://github.com/surgical-supply-inventory-control/advance-booking-information  
 License: MIT
 
-**[R12]** Bhosekar, A. et al. (2026). “Integrated operating room scheduling and surgical instrument inventory management: Models, algorithms, and cost-saving insights.” *Computers & Operations Research*, 191, 107427.  
+**[R12]** Bhosekar, A., Işık, T. & Ekşioğlu, S.D. (2026). “Integrated operating room scheduling and surgical instrument inventory management: Models, algorithms, and cost-saving insights.” *Computers & Operations Research*, 191, 107427.  
 https://doi.org/10.1016/j.cor.2026.107427
 
 ### 머신러닝·강화학습
@@ -900,6 +898,9 @@ License: MIT
 **[R22]** Zhang, Z. et al. (2022). “Restricted survival benefit with right-censored data.” *Biometrical Journal*, 64(4), 696–713.  
 https://doi.org/10.1002/bimj.202000392
 
+**[R33]** Timonina-Farkas, A., Ceryan, O. & Gürler, Ü. (2022). “Limiting the impact of supply chain disruptions in the face of distributional uncertainty in demand.” *Production and Operations Management*, 31(7).  
+https://doi.org/10.1111/poms.13781
+
 ### 공개 구현·벤치마크
 
 **[R24]** Snyder, L.V. (2023). “Stockpyl: A Python Package for Inventory Optimization and Simulation.” *INFORMS TutORials in Operations Research*, 156–197.  
@@ -916,10 +917,30 @@ GitHub repository metadata license: MIT
 https://github.com/frenkowski/SCIMAI-Gym  
 License: MIT
 
-**[R27]** Berto, F. et al. (2025). “RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark.” *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2025)*.  
+**[R27]** Stockpyl source repository.  
+https://github.com/LarrySnyder/stockpyl  
+License: MIT
+
+**[R28]** SimOpt source repository.  
+https://github.com/INFORMSJoC/2022.0011  
+License: MIT
+
+**[R29]** Berto, F. et al. (2025). “RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark.” *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2025)*.  
 https://doi.org/10.1145/3711896.3737433  
 Code: https://github.com/ai4co/rl4co  
 License: MIT
+
+**[R30]** do-mpc source repository.  
+https://github.com/do-mpc/do-mpc  
+License: LGPL-3.0
+
+**[R31]** Advance Booking Information source repository.  
+https://github.com/surgical-supply-inventory-control/advance-booking-information  
+Code license: MIT; dataset-specific license: not found
+
+**[R32]** HAPPO multi-echelon inventory source repository.  
+https://github.com/xiaotianliu01/Multi-Agent-Deep-Reinforcement-Learning-on-Multi-Echelon-Inventory-Management  
+Repository LICENSE: not found
 
 ---
 
