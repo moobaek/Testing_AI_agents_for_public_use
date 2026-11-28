@@ -76,8 +76,8 @@ Westinghouse의 NASA 공정 매뉴얼은 웨이퍼뿐 아니라 서셉터에도 
 
 실무적으로 중요한 구분은 **웨이퍼 표면 온도와 서셉터·척 설정온도**다.
 
-- VDI/VDE 3511 Blatt 4:2023-07은 산업용 방사 온도계측 지침이다. 방사율과 주변 복사온도가 비접촉 온도측정 오차의 중요한 원인으로 다뤄진다. [__TMP___TMP___TMP___TMP___TMP___TMP_R10____________]
-- VDI/VDE 3511 Blatt 4.4:2025-05는 방사 온도계 교정을 다룬다. Blatt 4.6:2025-04는 교정용 복사체의 구성과 사용을 다룬다. [__TMP___TMP___TMP___TMP___TMP___TMP_R10____________]
+- VDI/VDE 3511 Blatt 4:2023-07은 산업용 방사 온도계측 지침이다. 방사율과 주변 복사온도가 비접촉 온도측정 오차의 중요한 원인으로 다뤄진다. [R16]
+- VDI/VDE 3511 Blatt 4.4:2025-05는 방사 온도계 교정을 다룬다. Blatt 4.6:2025-04는 교정용 복사체의 구성과 사용을 다룬다. [R16]
 - LayTec EpiCurve TT는 웨이퍼 선택형 true-temperature 측정, 방사율 보정, 공인 흑체를 이용한 공장 교정, 현장 시스템 교정을 제품 기능으로 제시한다. [R09]
 - LayTec EpiCurve TT 데이터시트의 온도 범위는 대형 관측창 구성에서 450~약 1300°C, 좁은 관측창 구성에서 500~약 1400°C이며, 제조사 표기 정확도는 두 구성 모두 ±1 K보다 좋다. 이는 해당 제품·광학 구성의 제조사 사양이지 모든 CVD 장비에서 보장되는 값은 아니다. [R09]
 - Westinghouse 매뉴얼은 광학 고온계로 온도를 측정하고, 균일 온도 구간에서 ±5°C 제어를 언급한다. [R01]
@@ -109,11 +109,10 @@ INFICON Transpector MPH 매뉴얼은 센서가 5×10⁻⁴ Torr(6.7×10⁻² Pa)
 
 ### 1.5 막 두께: 두께 측정 방법과 막 종류를 함께 저장한다
 
-- 엘립소미터는 절연막/Si 기판 등 적합한 광학 조건에서 두께와 굴절률을 함께 추정할 수 있다. 적용 가능한 막·기판 조합과 광학 모델을 확인하고, 정식 표준 본문은 사용 조직이 적법하게 확보한 사본으로 확인한다. [R10]
 - SEMI MF576의 현재 카탈로그 명칭은 Si 기판 위 절연막의 두께와 굴절률을 엘립소미터로 측정하는 방법이다. 현재 카탈로그 상태는 MF576-0812, 재승인 1023으로 표시된다. 표준 본문은 이 보고서에서 재현하지 않는다. [R10]
 - 엘립소미터 결과는 막의 굴절률 \(n\), 흡수계수 \(k\), 기판 광학상수, 측정 파장, 모델 층 구조에 의존한다. 따라서 SiNx 조성이 변하는 공정에서는 \(n,k\)를 고정한 채 두께만 맞추는 것이 위험하다. Kim et al.은 NH3/SiH4 비율 변화에 따라 N/Si 조성비가 변한다고 보고한다. [R03]
 - LayTec EpiCurve TT는 다파장 반사율로 성장률을 분석하고, 여러 위치에서 웨이퍼 내 온도·반사율 균일성을 확인하는 제품 기능을 제시한다. 제조사 표기 성장률 정확도는 ±1%보다 좋고 반사율 노이즈는 통상 ±0.5%보다 좋다. 제조사 사양이며 독립적인 CVD 실험실 검증값은 아니다. [R09]
-- NIST의 SiO2/Si 엘립소미터 기준물질 보고서는 54.9 nm, 98.9 nm, 203.3 nm 산화막 두께 수준에 대해 각각 약 ±0.5 nm, ±0.5 nm, ±0.6 nm의 1표준편차 수준 한계를 제시한다. 이는 SiO2/Si 기준물질 결과이지 SiNx 막 두께의 불확도가 아니다. [__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10__________________]
+- NIST의 SiO2/Si 엘립소미터 기준물질 보고서는 54.9 nm, 98.9 nm, 203.3 nm 산화막 두께 수준에 대해 각각 약 ±0.5 nm, ±0.5 nm, ±0.6 nm의 1표준편차 수준 한계를 제시한다. 이는 SiO2/Si 기준물질 결과이지 SiNx 막 두께의 불확도가 아니다. [R19]
 
 **권장 측정 출력**
 
@@ -142,11 +141,10 @@ INFICON Transpector MPH 매뉴얼은 센서가 5×10⁻⁴ Torr(6.7×10⁻² Pa)
 | VDI/VDE | 3511 Blatt 4:2023-07 | 산업 방사 온도계측 | 웨이퍼 온도계측의 방사율·환경복사·계측오차 관리 |
 | VDI/VDE | 3511 Blatt 4.4:2025-05 | 방사 온도계 교정 | pyrometer 교정·추적성 확보 |
 | VDI/VDE | 3511 Blatt 4.6:2025-04 | 교정용 복사체 구성·사용 | 비접촉 온도계 교정 인프라 |
-
 | VDA | VDA 5.3(2024) | 광학 센서 및 이미지 처리 시스템의 측정능력 | 광학 계측의 교차 산업 참고자료. CVD 반응계수 표준은 아님 |
 | ISO/IEC 관련 | ISO/IEC 17025, ILAC P10/P14/G8 | 시험·교정 역량, 측정소급성, 교정 불확도, 의사결정 규칙을 다루는 체계 | 측정값의 추적성과 적합판정 규칙에 사용. CVD 반응속도 상수를 정의하지 않음 |
 
-표준 카탈로그 링크: SEMI E56 [__TMP___TMP_R10____], E17 [__TMP___TMP___TMP_R10______], E16 [__TMP___TMP___TMP___TMP_R10________], F113 [__TMP___TMP___TMP___TMP___TMP_R10__________], MF576 [R10], MF1618 [__TMP_R10__], MF399 [__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10______________________]; ASTM F576 [R10]; VDI/VDE 3511 [__TMP___TMP___TMP___TMP___TMP___TMP_R10____________]; VDA 5.3 [__TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10______________]; ILAC P10/P14/G8 [__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10________________].
+표준 카탈로그 링크: SEMI E56 [R12], E17 [R13], E16 [R14], F113 [R15], MF576 [R10], MF1618 [R11], MF399 [R21]; ASTM F576 [R10]; VDI/VDE 3511 [R16]; VDA 5.3 [R17]; ILAC P10/P14/G8 [R18].
 
 **표준화의 공백:** 이번에 검토한 공개 표준 카탈로그에서 CVD의 전구체 투입량당 막 성장량, 웨이퍼 포집 효율 \(\eta_w\), 표면반응 \(k_0,E_a\), 기체측 전달계수 \(k_g\)를 정해 주는 범용 시험법 또는 계수 표준은 not found. 확인된 표준은 주로 유량계·압력계·온도계·막 두께·균일도·측정능력의 관리에 초점을 둔다.
 
@@ -413,7 +411,7 @@ Y_{h/P}
 | 자료 | 공정 조건 | 공개된 성장률·계수 | 원자료 위치 | 계측 불확도 및 한계 |
 |---|---|---|---|---|
 | Westinghouse, NASA CR 108332 (1970) | Pyrolytic Si3N4, 775~975°C, 3.5% SiH4/N2 혼합가스 37 또는 90 mL/min, NH3 12.4 또는 20.4 L/min, N2 0 또는 8 L/min, 총 유량 20~30 L/min | 서로 다른 SiH4 혼합가스 유량에 대해 온도별 성장률 곡선 2개를 공개 | PDF Fig. 2, 인쇄 쪽수 7 | 광학 고온계 온도 제어 ±5°C. 1.3 inch 웨이퍼의 막 두께 편차 약 ±150 Å 언급. Talysurf/Tolansky 두께 측정. 두께계·유량계의 측정 불확도, 총압·부분압은 not found. 개별 곡선 원시 수치표는 not found |
-| Kim et al., Scientific Reports (2017) | VHF-PECVD SiNx, 홀더 80°C, 200 mTorr, RF 전력밀도 1500 mW/cm², SiH4 100 sccm, NH3 100~350 sccm | NH3/SiH4 = 1.0~3.5에서 335~443 nm/min; 본문은 3.0:1에서 430 nm/min을 별도로 보고 | 본문 표와 Fig. 4, PDF 쪽수 4~5 | 웨이퍼별 5점 평균, 챔버 내 6개 위치의 웨이퍼 측정. 두께 측정 장비·정확도·불확도는 not found. 80°C는 홀더 설정이고 표면은 그보다 낮다고 기술 |
+| Kim et al., Scientific Reports (2017) | VHF-PECVD SiNx, 홀더 80°C, 200 mTorr, RF 전력밀도 1500 mW/cm², SiH4 100 sccm, NH3 100~350 sccm | NH3/SiH4 = 1.0~3.5에서 335~443 nm/min; 본문은 3.0:1에서 430 nm/min을 별도로 보고 | 본문의 성장률 범위와 Fig. 4, PDF 쪽수 4~5; 중간 유량비의 원시 수치표는 not found | 웨이퍼별 5점 평균, 챔버 내 6개 위치의 웨이퍼 측정. 두께 측정 장비·정확도·불확도는 not found. 80°C는 홀더 설정이고 표면은 그보다 낮다고 기술 |
 | Kang et al., Crystals (2020) | Cat-CVD SiNx, 척/기판 온도 150~400°C, 촉매 와이어 1600~1730°C, 압력 2~8 Pa, NH3/SiH4 유량비 약 5~50 | 표 1의 개별 조건에서 0.30~1.20 Å/s, 즉 1.8~7.2 nm/min | Table 1, PDF 쪽수 2; Fig. 2, 쪽수 3 | 절대 sccm, 막 두께 측정기, 계측 불확도는 not found. 여러 조건이 함께 바뀌어 단일 인자 효과를 분리하기 어려움 |
 | OECD ESD No. 35 (2015) | 반도체 CVD 전구체 사용·배출 시나리오 | 일반 CVD 공정 이용률의 대략적 추정 30~50%; PECVD silane 이용률은 문헌에서 6~94%로 넓게 인용 | 본문 CVD utilization 설명, PDF 쪽수 30대 | 공정 이용률이며 웨이퍼 포집 효율이 아님. 30~50%는 공학적 추정치, 6~94%는 인용 문헌의 광범위한 값 |
 | LayTec EpiCurve TT 제조사 자료 | 에피택시/MOCVD 계열의 광학 in-situ 성장률·온도 모니터 | 성장률 정확도 better than ±1%; 온도 정확도 better than ±1 K; 반사율 노이즈 typically better than ±0.5% | 2024 데이터시트 표, 2쪽 | 제조사 사양. 모든 thermal LPCVD/PECVD 반응기에 대한 독립 검증값은 아님 |
@@ -460,7 +458,7 @@ Kim et al. (2017), Scientific Reports 7, 13585는 VHF-PECVD SiNx 공정의 공�
 
 Kang et al. (2020), Crystals 10(9), 842는 AlGaN/GaN-on-Si HEMT용 catalytic-CVD SiNx passivation 공정 사례다. Table 1은 척/기판 온도, 촉매 와이어 온도, 압력, NH3/SiH4 비율과 증착률을 함께 제시한다. [R04]
 
-논문은 0.7 mm 텅스텐 촉매 와이어를 기판에서 약 70 mm 떨어뜨린 장치 구성을 설명하고, 와이어 온도는 저항으로 모니터링한다. 공개 표의 범위는 다음과 같다.
+공개된 표의 범위는 다음과 같다.
 
 - 척/기판 온도: 150~400°C
 - 촉매 와이어 온도: 1600~1730°C
@@ -572,32 +570,26 @@ Kim et al.의 VHF-PECVD 자료는 SiH4 100 sccm 고정, 홀더 80°C, 200 mTorr,
 양 끝점 사이 선형 보간을 사용한다.
 
 \[
-\hat r(3.0)
-=335+(443-335)\frac{3.0-1.0}{3.5-1.0}
-=421.4\ \mathrm{nm/min}
+\hat r(3.0)=335+(443-335)\frac{3.0-1.0}{3.5-1.0}=421.4\ \mathrm{nm/min}
 \]
 
 60초 동안의 예측 두께는,
 
 \[
-\hat h = 421.4\ \mathrm{nm/min}\times 1\ \mathrm{min}
-=421.4\ \mathrm{nm}
+\hat h = 421.4\ \mathrm{nm/min}\times 1\ \mathrm{min}=421.4\ \mathrm{nm}
 \]
 
 논문에 공개된 3.0:1 결과는 430 nm/min이고 1분 증착 결과는 약 430 nm다. 따라서,
 
 \[
-e_h = \hat h-h_{meas}
-=421.4-430
-=-8.6\ \mathrm{nm}
+e_h=\hat h-h_{meas}=421.4-430=-8.6\ \mathrm{nm}
 \]
 
 \[
-e_{rel}=\frac{-8.6}{430}\times100
-\approx -2.0\%
+e_{rel}=\frac{-8.6}{430}\times100\approx -2.0\%
 \]
 
-이 결과는 공개된 양 끝점만으로 중간 유량비의 성장률을 보간하는 간단한 레시피 모델의 문헌 내부 hold-out이다. 중간 유량비의 원시 숫자표는 not found이며, 논문에 보고된 3.0:1 값만 hold-out 관측값으로 사용했다. 하지만 \(k_s\)와 \(k_g\)를 독립적으로 검증하지는 않는다. 논문에서 두께 측정기와 불확도가 not found이므로, 이 오차만으로 물리 모델의 적합/부적합 판정을 내릴 수 없다. [R03]
+이 결과는 공개된 양 끝점만으로 중간 유량비의 성장률을 보간하는 문헌 내부 hold-out이다. 논문에 명시된 3.0:1 값을 hold-out 관측값으로 사용했으며, 중간 유량비의 원시 숫자표는 not found. 하지만 \(k_s\)와 \(k_g\)를 독립적으로 검증하지는 않는다. 논문에서 두께 측정기와 불확도가 not found이므로, 이 오차만으로 물리 모델의 적합/부적합 판정을 내릴 수 없다. [R03]
 
 ### 6.2 실제 독립 검증을 위한 입력 이력
 
@@ -623,12 +615,11 @@ e_{rel}=\frac{-8.6}{430}\times100
 1. 먼저 제품/다음 공정의 허용 두께 편차 \(T_{spec}\)을 정한다. 이 값은 모델 결과를 보기 전에 공정 소유자가 승인한다.
 2. 전체 허용차 중 모델이 사용할 예산 비율 \(\alpha\)를 정한다. 초기 프로젝트 제안값은 \(\alpha=0.25\)이며, 이는 표준이 정한 CVD 수치가 아니라 모델에 허용할 오차 예산의 제안이다.
 3. 모델 허용오차를 \(T_h=\alpha T_{spec}\)로 정한다.
-4. 측정 불확도 \(U_{95,meas}\)를 NIST TN 1297 및 ILAC P14의 측정불확도 원칙에 따라 산출하고, ILAC G8의 의사결정 규칙처럼 guard band를 둔다. [__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10________________][__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10____________________]
-4.5. 두께 측정의 결합표준불확도는 반복성·교정·광학모델·위치 샘플링·입력 계측의 성분을 포함해 전파한다.
+4. 측정 불확도 \(U_{95,meas}\)를 NIST TN 1297 및 ILAC P14의 측정불확도 원칙에 따라 산출하고, ILAC G8의 의사결정 규칙처럼 guard band를 둔다. [R18][R20]
+측정 불확도는 반복성·교정·광학모델·위치 샘플링·입력 계측 성분을 함께 전파한다.
 
 \[
-u_c^2(h)=\sum_i\left(\frac{\partial h}{\partial x_i}\right)^2u^2(x_i)+2\sum_{i<j}\frac{\partial h}{\partial x_i}\frac{\partial h}{\partial x_j}u(x_i,x_j),
-\qquad U_{95}=k u_c(h)
+u_c^2(h)=\sum_i\left(\frac{\partial h}{\partial x_i}\right)^2u^2(x_i)+2\sum_{i<j}\frac{\partial h}{\partial x_i}\frac{\partial h}{\partial x_j}u(x_i,x_j),\qquad U_{95}=k u_c(h)
 \]
 
 여기서 (x_i)는 온도·압력·유량·광학상수 등 입력량, (u(x_i))는 표준불확도, 공분산 항은 상관된 입력에 사용한다. (k)는 유효 자유도와 분포에 맞춰 선택하며, (k\approx2)는 충분한 자유도와 근사 정규분포에서만 약 95% 수준의 근사값이다. [R20]
@@ -641,11 +632,11 @@ u_c^2(h)=\sum_i\left(\frac{\partial h}{\partial x_i}\right)^2u^2(x_i)+2\sum_{i<j
 
 6. 측정 불확도가 \(T_h\)에 비해 너무 크면 모델을 불합격시키는 대신 계측법이 검증 목적에 부적합하다고 판정한다. 기준물질과 교정 이력이 맞지 않으면 허용오차를 넓혀 합격시키지 않는다.
 
-VDA 5.3은 제목상 광학 센서 및 이미지 처리 시스템을 다루는 교차 산업 참고자료다. ILAC G8은 사양 적합판정의 의사결정 규칙을 다루고, ILAC P10/P14는 측정소급성과 교정 불확도를 다룬다. [__TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10______________][__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10________________]
+VDA 5.3은 제목상 광학 센서 및 이미지 처리 시스템을 다루는 교차 산업 참고자료다. ILAC G8은 사양 적합판정의 의사결정 규칙을 다루고, ILAC P10/P14는 측정소급성과 교정 불확도를 다룬다. [R17][R18]
 
 ### 6.4 두께 계측 불확도에 대한 주의
 
-NIST의 SiO2/Si 기준물질은 엘립소미터 두께 측정의 기준으로 쓸 수 있지만, SiNx 공정의 직접적인 인증 기준물질은 아니다. NIST 자료에서 보고된 SiO2 기준 두께 불확도 ±0.5~±0.6 nm를 SiNx 측정 불확도로 복사해서는 안 된다. SiNx에 맞는 광학상수와 독립적인 step-height 기준을 확보해야 한다. [__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10__________________]
+NIST의 SiO2/Si 기준물질은 엘립소미터 두께 측정의 기준으로 쓸 수 있지만, SiNx 공정의 직접적인 인증 기준물질은 아니다. NIST 자료에서 보고된 SiO2 기준 두께 불확도 ±0.5~±0.6 nm를 SiNx 측정 불확도로 복사해서는 안 된다. SiNx에 맞는 광학상수와 독립적인 step-height 기준을 확보해야 한다. [R19]
 
 **진정한 독립 검증의 공개 사례:** 이번에 확인한 공개 자료 중 CVD 입력 이력 전체(실제 웨이퍼 온도·전구체 부분압·유량·압력)와 독립 두께 계측 불확도, 사전등록 허용오차, hold-out 예측값을 모두 공개한 사례는 not found.
 
@@ -753,14 +744,14 @@ NIST의 SiO2/Si 기준물질은 엘립소미터 두께 측정의 기준으로 �
 |---|---|---|
 | 전구체 공급·기화·반응기·웨이퍼·벽면·배기를 하나의 물질수지 경계로 둔다 | OECD의 CVD 장비·공정 경계, NASA 매뉴얼의 웨이퍼·서셉터 증착 | [R01][R02] |
 | MFC 설정값과 챔버 부분압을 분리한다 | Brooks의 기준상태·MFC 성능, INFICON RGA의 고진공 요구·controlled leak·부분압 보정 | [R06][R08] |
-| 실제 웨이퍼 온도를 사용한다 | VDI/VDE 방사온도계측 지침, LayTec true-temperature 사양, NASA pyrometer 사례 | [R01][R09][__TMP___TMP___TMP___TMP___TMP___TMP_R10____________] |
-| 절연막 두께는 엘립소미터와 기준 웨이퍼로 계측한다 | SEMI MF576 카탈로그 메타데이터와 NIST SiO2/Si 기준물질 | [R10][R10][__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10__________________] |
-| 막 균일도와 위치별 측정을 보존한다 | SEMI MF1618 카탈로그, Kim et al.의 5점·6위치 측정 | [R03][__TMP_R10__] |
-| MFC 동특성과 정확도를 계수화한다 | Brooks 9861 데이터시트와 SEMI E17/E56 카탈로그 | [R06][__TMP___TMP_R10____][__TMP___TMP___TMP_R10______] |
-| 총압 센서의 풀스케일별 정확도를 입력 불확도에 반영한다 | MKS 627H 데이터시트와 SEMI F113 카탈로그 | [R07][__TMP___TMP___TMP___TMP___TMP_R10__________] |
+| 실제 웨이퍼 온도를 사용한다 | VDI/VDE 방사온도계측 지침, LayTec true-temperature 사양, NASA pyrometer 사례 | [R01][R09][R16] |
+| 절연막 두께는 엘립소미터와 기준 웨이퍼로 계측한다 | SEMI MF576 카탈로그 메타데이터와 NIST SiO2/Si 기준물질 | [R10][R10][R19] |
+| 막 균일도와 위치별 측정을 보존한다 | SEMI MF1618 카탈로그, Kim et al.의 5점·6위치 측정 | [R03][R11] |
+| MFC 동특성과 정확도를 계수화한다 | Brooks 9861 데이터시트와 SEMI E17/E56 카탈로그 | [R06][R12][R13] |
+| 총압 센서의 풀스케일별 정확도를 입력 불확도에 반영한다 | MKS 627H 데이터시트와 SEMI F113 카탈로그 | [R07][R15] |
 | 공정 이용률과 웨이퍼 포집 효율을 분리한다 | OECD 이용률 추정치와 CVD 장비 경계 | [R02] |
 | 온도·압력·유량비에 따라 공정별 모델을 나눈다 | VHF-PECVD와 Cat-CVD의 서로 다른 공정 조건·성장률 | [R03][R04] |
-| 모델 허용오차를 결과를 보기 전에 고정한다 | VDA 5.3의 측정불확도-허용차 연결, ILAC G8/P10/P14 | [__TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10______________][__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10________________][__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10____________________] |
+| 모델 허용오차를 결과를 보기 전에 고정한다 | VDA 5.3의 측정불확도-허용차 연결, ILAC G8/P10/P14 | [R17][R18][R20] |
 | 계측 불확도가 없는 공개 성장률 곡선은 물리계수 식별에 제한적으로만 사용한다 | NASA·VHF-PECVD·Cat-CVD 공개자료의 계측 불확도 결손 | [R01][R03][R04] |
 
 ---
@@ -800,40 +791,45 @@ https://laytec.de/media/pages/files/72da49710e-1747912444/laytec-data-sheet-epic
 **[R10]** SEMI. *SEMI MF576 — Test Method for Measurement of Insulator Thickness and Refractive Index on Silicon Substrates by Ellipsometry*. 카탈로그 상태: MF576-0812, Reapproved 1023, Current. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/mf057600-semi-mf576-test-method-for-measurement-of-insulator-thickness-and-refractive-index-on-silicon-substrates-by-ellipsometry
 
-**[__TMP_R10__]** SEMI. *SEMI MF1618 — Test Method for Determining the Uniformity of Films on Semiconductor Wafers*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
+**[R11]** SEMI. *SEMI MF1618 — Test Method for Determining the Uniformity of Films on Semiconductor Wafers*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/mf161800-semi-mf1618-test-method-for-determining-the-uniformity-of-films-on-semiconductor-wafers
 
-**[__TMP___TMP_R10____]** SEMI. *SEMI E56 — Test Method for Determining Accuracy, Linearity, Repeatability, Short-Term Reproducibility, Hysteresis, and Deadband of Thermal Mass Flow Controllers*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
+**[R12]** SEMI. *SEMI E56 — Test Method for Determining Accuracy, Linearity, Repeatability, Short-Term Reproducibility, Hysteresis, and Deadband of Thermal Mass Flow Controllers*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/e05600-semi-e56-test-method-for-determining-accuracy-linearity-repeatability-short-term-reproducibility-hysteresis-and-deadband-of-thermal-mass-flow-controllers
 
-**[__TMP___TMP___TMP_R10______]** SEMI. *SEMI E17 — Guide for Mass Flow Controller Transient Characteristics Tests*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
+**[R13]** SEMI. *SEMI E17 — Guide for Mass Flow Controller Transient Characteristics Tests*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/e01700-semi-e17-guide-for-mass-flow-controller-transient-characteristics-tests
 
-**[__TMP___TMP___TMP___TMP_R10________]** SEMI. *SEMI E16 — Guide for Determining and Describing Mass Flow Controller Leak Rates*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
+**[R14]** SEMI. *SEMI E16 — Guide for Determining and Describing Mass Flow Controller Leak Rates*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/e01600-semi-e16-guide-for-determining-and-describing-mass-flow-controller-leak-rates
 
-**[__TMP___TMP___TMP___TMP___TMP_R10__________]** SEMI. *SEMI F113 — Test Method for Pressure Transducers Used in Gas Delivery Systems*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
+**[R15]** SEMI. *SEMI F113 — Test Method for Pressure Transducers Used in Gas Delivery Systems*. 카탈로그 메타데이터 참조. 본문은 인용하지 않음.  
 https://store-us.semi.org/products/f11300-semi-f113-test-method-for-pressure-transducers-used-in-gas-delivery-systems
 
-**[__TMP___TMP___TMP___TMP___TMP___TMP_R10____________]** VDI/VDE. 2023–2025. *VDI/VDE 3511 Blatt 4: Temperature Measurement in Industry — Radiation Thermometry*; *Blatt 4.4: Calibration of Radiation Thermometers*; *Blatt 4.6: Set-up and Use of Calibration Radiators*.  
+**[R16]** VDI/VDE. 2023–2025. *VDI/VDE 3511 Blatt 4: Temperature Measurement in Industry — Radiation Thermometry*; *Blatt 4.4: Calibration of Radiation Thermometers*; *Blatt 4.6: Set-up and Use of Calibration Radiators*.  
 https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-3511-blatt-4-technische-temperaturmessung-strahlungsthermometrie  
 https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-3511-blatt-44-technische-temperaturmessung-strahlungsthermometrie-kalibrierung-von-strahlungsthermometern  
 https://www.vdi.de/mitgliedschaft/vdi-richtlinien/details/vdivde-3511-blatt-46-technische-temperaturmessung-strahlungsthermometrie-aufbau-und-einsatz-von-kalibrierstrahlern
 
-**[__TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10______________]** VDA QMC. 2024. *VDA Volume 5.3 — Capability of Optical Sensors and Image Processing*. 1st edition, May 2024.  
+**[R17]** VDA QMC. 2024. *VDA Volume 5.3 — Capability of Optical Sensors and Image Processing*. 1st edition, May 2024.  
 https://vda-qmc.de/wp-content/uploads/2024/06/Gelbband_VDA_5.3_EN.pdf
 
-**[__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10________________]** International Laboratory Accreditation Cooperation (ILAC). *ILAC P10:07/2020 Policy on Metrological Traceability of Measurement Results; ILAC P14:09/2020 Policy for Measurement Uncertainty in Calibration; ILAC G8:09/2019 Guidelines on Decision Rules and Statements of Conformity*.  
+**[R18]** International Laboratory Accreditation Cooperation (ILAC). *ILAC P10:07/2020 Policy on Metrological Traceability of Measurement Results; ILAC P14:09/2020 Policy for Measurement Uncertainty in Calibration; ILAC G8:09/2019 Guidelines on Decision Rules and Statements of Conformity*.  
 https://ilac.org/publications-and-resources/ilac-policy-series/  
 https://ilac.org/latest_ilac_news/revised-ilac-g8-published/
 
-**[__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10__________________]** G. A. Candela, D. Chandler-Horowitz, J. F. Marchiando, D. B. Novotny, B. J. Belzer, and M. C. Croarkin. 1988. *Ellipsometric Measurement of the Thickness and Refractive Index of Silicon Dioxide Films on Silicon Wafers*. NIST Special Publication 260-109.  
+**[R19]** G. A. Candela, D. Chandler-Horowitz, J. F. Marchiando, D. B. Novotny, B. J. Belzer, and M. C. Croarkin. 1988. *Ellipsometric Measurement of the Thickness and Refractive Index of Silicon Dioxide Films on Silicon Wafers*. NIST Special Publication 260-109.  
 https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-109.pdf
 
-**[__TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP___TMP_R10____________________]** Taylor, B. N. and Kuyatt, C. E. 1994. *Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results*. NIST Technical Note 1297.  
+**[R20]** Taylor, B. N. and Kuyatt, C. E. 1994. *Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results*. NIST Technical Note 1297.  
 https://www.nist.gov/pml/nist-technical-note-1297
 
 
+
+**[R21]** SEMI. *SEMI MF399 — Test Method for Thickness of Heteroepitaxial or Polysilicon Layers*. 카탈로그 상태: MF399-00a, Withdrawn 0710, Historical. 본문은 인용하지 않음.  
+https://store-us.semi.org/products/mf039900-semi-mf399-test-method-for-thickness-of-heteroepitaxial-or-polysilicon-layers
+
+---
 
 ## 최종 판단
 
