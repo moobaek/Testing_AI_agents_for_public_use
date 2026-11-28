@@ -1,0 +1,261 @@
+[
+  {
+    "title_ko": "다단계 코플로 배차",
+    "common": "dispatch-loading",
+    "question": "Question: Can dependent-coflow scheduling from data centers improve transport of a complete five-input assembly batch across upstream production and delivery stages? Cover (1) define a coflow as a set of required deliveries, its DAG precedence, remaining truck-time and completion barrier, using only currently released orders, observed stocks and committed arrivals; (2) derive weighted coflow completion-time and critical-path/least-attained-service rules for nonpreemptible truck tours, contrasting coflow order with individual next-kit scoring; (3) extract reported completion-time and runtime improvements, counterexamples and assumptions about divisible network bandwidth versus indivisible trucks; (4) locate public coflow traces, generators and implementations, including Parrot and non-learning baselines; and (5) replay a two-stage five-input synthetic case and paired Leipzig seeds at 29 trucks against unchanged kit and upstream-value scores; falsify if DAG ordering does not improve completed orders or merely moves starvation upstream. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "다음 키트 하나가 아니라 선행 생산과 후속 배송 전체의 완료 장벽을 배차 우선순위로 삼을 가치가 있는지 확인해야 한다.",
+    "seeds": [
+      "https://repository.hkust.edu.hk/ir/Record/1783.1-109354",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0167739X23001541",
+      "https://ieeexplore.ieee.org/abstract/document/9826834"
+    ]
+  },
+  {
+    "title_ko": "초그래프 매칭의 안정성 한계",
+    "common": "logistics-sim",
+    "question": "Question: Which stochastic hypergraph matching stability results explain whether balancing five complementary inputs can actually stabilize inventories rather than merely shift the missing component? Cover (1) define item classes, feasible batch hyperedges, incidence matrix, observed arrivals and inventory, and distinguish exogenous matching from controllable truck replenishment; (2) derive flow conservation Aμ=λ, stabilizable regions and virtual-queue matching policies, including counterexamples to always matching feasible kits immediately; (3) extract theoretical limits and numerical counterexamples from recent matching work, explaining why steady-state claims cannot directly establish finite-horizon results; (4) locate open proofs, simulation code or minimal hypergraph instances and specify how to generate them when unavailable; and (5) sweep matched and imbalanced arrival vectors and controlled delivery capacity in a five-input toy network and at 29 trucks; falsify applicability if predicted unstable imbalance is absent or stabilization requires impossible decisions or worsens the fixed ledger. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "부족 품목이 균등해졌는데도 생산 기아가 남는 현상이 매칭 구조 자체의 제약인지 구분해야 한다.",
+    "seeds": [
+      "https://www.cambridge.org/core/journals/advances-in-applied-probability/article/abs/stochastic-matching-model-on-hypergraphs/4224343660486E48DE9489C729134439",
+      "https://ideas.repec.org/a/spr/queues/v91y2019i1d10.1007_s11134-018-9593-y.html",
+      "https://arxiv.org/abs/2607.18935"
+    ]
+  },
+  {
+    "title_ko": "예약 보장형 백필 배차",
+    "common": "dispatch-loading",
+    "question": "Question: Can EASY or conservative backfilling from HPC prevent displacement of already promised upstream tours while allowing other trucks to be used productively? Cover (1) define protected start-time promises, a reservation calendar, current truck states, remaining-duty constraints and uncertain nonpreemptive tour durations; distinguish this from a generic minimum-stock guard or dock appointment; (2) derive earliest feasible start calculations, reservation invariants and robust quantile margins for safe backfill, including a policy for missed reservations; (3) extract quantitative backfill versus FIFO gains and documented failures under biased runtime estimates and restrictive reservations; (4) locate Slurm implementation and public scheduler workloads or simulation code; and (5) compare no reservation, one protected tour and conservative protected-tour calendars on identical 29-truck scenarios with duration-error stress tests; falsify if promised starts are not protected, or if fewer missed upstream tours are purchased with worse accepted cost/OTIF or new blocked orders. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "상류 보충을 무조건 먼저 보내지 않고도 이미 약속한 운송 기회를 보존할 수 있는지 검증해야 한다.",
+    "seeds": [
+      "https://slurm.schedmd.com/sched_config.html",
+      "https://www.sciencedirect.com/science/article/pii/S2590005626006971",
+      "https://slurm.schedmd.com/reservations.html"
+    ]
+  },
+  {
+    "title_ko": "트럭 가용시간의 파편화 비용",
+    "common": "dispatch-loading",
+    "question": "Question: Can a fragmentation-gradient measure imported from heterogeneous GPU packing identify wasted usable truck capacity that utilization alone misses? Cover (1) define feasible windows of truck location, remaining legal driving time, payload and compatible stops, and distinguish idle time from unusable fragments given currently known candidate tours; (2) derive a demand-weighted fragmentation functional F(s) and score the marginal change F(s_after)-F(s_before), comparing it with distance, occupied truck-time and pure packing scores; (3) extract the reported Alibaba GPU fragmentation reductions and limitations, and test which assumptions fail for mobile indivisible resources; (4) locate the public GPU-sharing traces and scheduler artifact and design a truck-window equivalent; and (5) compare fragmentation-aware tie-breaking with the same dispatch score without it using paired seeds and controlled equal-capacity fragmentation cases; falsify if fragmentation fails to predict feasible service or if preserving windows cannot improve realized service at fixed fleet size. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "가용 트럭이 적다는 진단과 별개로 남은 운행시간·위치·적재능력이 잘게 쪼개져 실제 투어를 만들지 못하는 문제를 찾아야 한다.",
+    "seeds": [
+      "https://www.usenix.org/conference/atc23/presentation/weng",
+      "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2023/README.md"
+    ]
+  },
+  {
+    "title_ko": "배차 일괄 매칭 간격",
+    "common": "dispatch-loading",
+    "question": "Question: Should the dispatcher jointly assign trucks to waiting requests at adaptive matching epochs instead of choosing each assignment immediately, without changing load-consolidation rules? Cover (1) define a decision epoch, eligible known trucks and released requests, waiting penalty, assignment compatibility and information that arrives during deliberate matching delays; (2) derive maximum-weight bipartite matching or set-packing with a matching-interval stopping rule, including the zero-delay and fixed-interval baselines; (3) extract ride-hailing evidence on near-balance versus severe undersupply, numerical pickup/wait trade-offs and the failure cases of delaying matches; (4) locate public taxi trip records, matching simulators and reference implementations; and (5) hold tour bundles constant and compare event-driven dispatch with 1-, 5- and 15-minute assignment windows and an adaptive trigger at 29 trucks; falsify if joint assignment gains are smaller than waiting losses or upstream service/blocked orders worsen. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "혼적을 위해 출발을 미루는 문제와 달리 동시에 여러 후보를 보고 차와 배송을 짝짓는 의사결정 간격 자체의 가치를 알아야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0191261518311731",
+      "https://www.sciencedirect.com/science/article/pii/S0968090X21002527",
+      "https://www.sciencedirect.com/science/article/pii/S0968090X26001324"
+    ]
+  },
+  {
+    "title_ko": "재사용 자원의 온라인 매칭 한계",
+    "common": "dispatch-loading",
+    "question": "Question: What can competitive analysis of online matching with reusable resources tell us about dispatching a scarce truck that becomes available only after its uncertain tour? Cover (1) define reusable-resource identities, known released requests, occupation duration, location-dependent compatibility, irrevocable assignment and a separately labelled clairvoyant benchmark; (2) derive greedy, periodic ranking and correlated-selection algorithms and competitive-ratio definitions, including large-inventory versus unit-inventory bounds and extensions that do not hold; (3) extract reported theoretical ratios and taxi or synthetic numerical results, explicitly distinguishing independent service times and additive rewards from endogenous BOM complementarity; (4) locate open algorithms, taxi data and implementable small-instance benchmark generators; and (5) exhaustively enumerate tiny networks and replay nonanticipating rules at 29 trucks against the same feasible offline benchmark; falsify transfer if the alternative has no robust advantage or its assumptions require future information. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "트럭을 일회성 자원으로 보는 점수 대신 재사용 가능성이 실제 선택 순위를 바꿀 근거가 있는지 확인해야 한다.",
+    "seeds": [
+      "https://pubsonline.informs.org/doi/10.1287/moor.2022.0242",
+      "https://pubsonline.informs.org/doi/10.1287/opre.2021.0695",
+      "https://digitalcommons.njit.edu/fac_pubs/3835/"
+    ]
+  },
+  {
+    "title_ko": "공용·전용·혼합 차량군",
+    "common": "logistics-sim",
+    "question": "Question: When is a partially dedicated fleet with an overflow pool better than making all 29 trucks compete in a single common pool? Cover (1) define upstream and assembly eligibility classes, dedicated versus flexible capacity, routing/position costs and real-time spillover information; (2) derive parallel-server pooling models, flexible-server graph designs and a threshold overflow policy with capacity counted only once; (3) extract numerical and negative pooling results for heterogeneous workloads, asymmetric demand and delay targets, and distinguish strategic human servers from automated trucks; (4) locate public queueing examples, simulation implementations and analytical benchmarks for two-class pooling; and (5) at a fixed fleet of 29 compare full pooling, dedicated subfleets and a small shared overflow pool across prespecified asymmetric demand mixes; falsify if no feasible split improves service and cost jointly or cross-pool idle time dominates. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "증차 전에 상류와 조립이 차량을 완전히 공유하는 구조 자체가 서비스 악화를 일으키는지 확인해야 한다.",
+    "seeds": [
+      "https://pubsonline.informs.org/doi/10.1287/opre.2019.1976",
+      "https://www.columbia.edu/~jd2736/publication/Flexibility_queues.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S092552731400303X"
+    ]
+  },
+  {
+    "title_ko": "자가차량과 긴급 외부차량 혼합",
+    "common": "logistics-sim",
+    "question": "Question: Could callable spot or charter transport be economically preferable to permanently increasing the owned fleet for intermittent material crises? Cover (1) define owned, dedicated charter and spot capacity, booking lead time, carrier acceptance, cancellation and price information actually known when requesting a vehicle; (2) derive a two-stage make-or-buy and recourse model with fixed owned cost, stochastic callout cost, delay exposure and availability constraints; (3) extract numerical benefits and negative cases from DB Schenker and truckload procurement studies, distinguishing freight contracts from immediate guaranteed emergency capacity; (4) locate transformed pickup-delivery benchmarks, procurement datasets or open implementations and document missing market data; and (5) compare 29 owned trucks plus finite stochastic callout capacity with permanent fleet expansion at comparable full cost under common demand shocks; falsify if no realistic acceptance/price region improves the fixed ledger without hidden outsourcing failures. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "상시 증차보다 부족 순간에만 외부 운송력을 구매하는 것이 경제적인지 비교할 필요가 있다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S2193943822000115",
+      "https://onlinelibrary.wiley.com/doi/10.1111/jbl.12333"
+    ]
+  },
+  {
+    "title_ko": "응급 대응용 마지막 차량 보호",
+    "common": "dispatch-loading",
+    "question": "Question: Can EMS-style preparedness justify deliberately reserving the last available truck for imminent high-consequence raw-material emergencies rather than dispatching every feasible low-consequence tour? Cover (1) define emergency classes by auditable time-to-harm, observable future demand signals, callable vehicles and the distinction between geographic preparedness and material inventory coverage; (2) derive a preparedness-loss metric, threshold reservation or release rule with finite hold time, and a non-work-conserving counterexample, without pretending unknown future calls are known; (3) extract ambulance dispatch trade-offs including cases where late-response fractions improve but mean response worsens, and the assumptions behind transferring them to trucks; (4) locate public EMS models, call-arrival traces or simulators and baseline rules; and (5) compare a last-vehicle reserve, no reserve and equal-capacity priority-only guards on paired 29-truck demand bursts; falsify if idle truck-time is wasted, emergency response fails to improve, or total cost and upstream/assembly protection deteriorate. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "모든 차를 즉시 쓰는 정책보다 일부 가용성을 미래 긴급 보충에 남기는 편이 나은 조건이 있는지 확인해야 한다.",
+    "seeds": [
+      "https://pubmed.ncbi.nlm.nih.gov/27206518/",
+      "https://www.sciencedirect.com/science/article/pii/S0377221719309683",
+      "https://www.sciencedirect.com/science/article/pii/S0305054826000778"
+    ]
+  },
+  {
+    "title_ko": "공통 운송 충격과 양방향 파급",
+    "common": "simulation-evaluation",
+    "question": "Question: How should we stress-test dispatch policies against coupled capacity disruptions that propagate both upstream and downstream through shared trucks? Cover (1) define common-cause outages, their duration, transport and production edges, forward/backward propagation and information visible before versus after an outage; (2) derive agent-based or dynamic Bayesian network propagation equations and time-integrated service-loss/recovery measures, separating ripple effects from order-variance bullwhip; (3) extract reported case-study patterns, recovery durations and network-structure effects, including simultaneous disruption findings and their limits at an 8.6-day horizon; (4) locate open network models, disruption data or reproducible synthetic shock generators; and (5) inject predeclared hub, route and component-plant shocks singly and jointly into the same 29-truck seeds; falsify if the proposed vulnerability ranking cannot predict out-of-sample loss or if its mitigation fails under joint shocks. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "평상시 배차 개선이 공용 트럭·공장에 동시에 충격이 올 때 새로운 취약성을 만드는지 확인해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0377221720308572",
+      "https://doi.org/10.1080/00207543.2019.1661538",
+      "https://www.tandfonline.com/doi/full/10.1080/00207543.2021.1987547"
+    ]
+  },
+  {
+    "title_ko": "생산 소로트와 이송 배치 분리",
+    "common": "logistics-sim",
+    "question": "Question: Can splitting an upstream production lot into transferable sublots reduce assembly starvation when transportation itself is capacity-constrained? Cover (1) define process lots, transfer lots, setups, completion/release timestamps, truck payload and the partially finished quantity observable to dispatch; (2) derive lot-streaming precedence and transfer-resource constraints with setup, inventory and truck-time costs, contrasting immediate sublot release with full-lot release without changing order quantities; (3) extract reported cases where finite transport resources erase makespan benefits, numerical break-even examples and limits for automotive batches; (4) locate public flexible assembly job-shop instances and solver or simulation code; and (5) sweep permissible sublot sizes and setup/transport times on a small upstream-to-assembly network and 29-truck board while preserving all demand and legal constraints; falsify if earlier availability does not offset extra truck trips or if upstream capacity falls. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "상류 부품을 더 빨리 공급하려면 배차 점수만 바꾸지 말고 생산 완료분의 출고 단위도 검토해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0360835224009124",
+      "https://www.sciencedirect.com/science/article/pii/S0952197623019139",
+      "https://www.sciencedirect.com/science/article/pii/S0925527323001901"
+    ]
+  },
+  {
+    "title_ko": "운송 부하를 반영한 작지 투입 제어",
+    "common": "logistics-sim",
+    "question": "Question: Can semiconductor workload control be adapted to regulate the release of internal transport and production tasks rather than just ranking already released shipments? Cover (1) define external demand release (immutable), internal execution authorization, pre-shop pool, remaining transport workload and observable downstream work-in-process; (2) derive CONLOAD, starvation-avoidance and corrected aggregate load or LUMS-COR rules with separate workload limits for transport and production, clarifying conservation of demand and backlogs; (3) extract fab simulation results, cases where release throttling starves equipment, reported tuning ranges and assumptions that differ from a shared mobile fleet; (4) locate public wafer-fab models, order-release algorithms and benchmark input files; and (5) compare fixed demand with immediate internal release versus workload-gated authorization across 29-truck stress levels; falsify if apparent gains disappear when pre-release queues and unchanged due dates are counted or the guard reduces output. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "트럭을 두고 경쟁하는 내부 작업을 언제 실행 가능 상태로 내보낼지 별도 제어할 필요가 있는지 확인해야 한다.",
+    "seeds": [
+      "https://www.tandfonline.com/doi/full/10.1080/00207543.2020.1797208",
+      "https://informs-sim.org/wsc20papers/189.pdf"
+    ]
+  },
+  {
+    "title_ko": "공유 부품 재고의 분리 역설",
+    "common": "logistics-sim",
+    "question": "Question: Could virtual ownership or physical earmarking of truly common BOM components between the two assembly plants outperform unrestricted sharing under a constrained replenishment budget? Cover (1) define common versus plant-specific components, reservation rights, fungibility, inventory budget and what orders and stocks are known at allocation time, distinguishing allocation rights from fictitious lot traceability; (2) derive separate-versus-pooled inventory allocation models and service/reward trade-offs with a borrowing rule, including counterexamples in periodic-review ATO systems; (3) extract reported budget regions, service improvements and negative results, and state when a real common component and feasible transfer are required; (4) locate original ATO instances or code and reconstruct two-product examples if public instances are absent; and (5) compare shared stock, earmarked stock and bounded borrowing at the same physical stock and fleet, including a negative control with no shared component; falsify if separation cannot improve order completion without stranded inventory or merely relabels shortage. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "동일 부품을 두 조립 공장이 공유하는 경우에도 무조건 합쳐 쓰는 편이 유리한지 검증할 필요가 있다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0166218X19302082",
+      "https://ideas.repec.org/a/spr/annopr/v265y2018i1d10.1007_s10479-017-2507-2.html"
+    ]
+  },
+  {
+    "title_ko": "배차 계획 변경 비용과 동결 구간",
+    "common": "dispatch-loading",
+    "question": "Question: Can airline recovery methods reduce instability caused by repeatedly revising previously announced but not-yet-started truck and production assignments? Cover (1) define a published plan, soft versus hard commitments, freeze window, revision count and current ETA updates, distinct from mid-route diversion; (2) derive rolling-horizon recovery with schedule-deviation penalties, limited change budgets and exception rules that preserve legally or physically committed jobs; (3) extract reported airline recovery performance, robustness and trade-offs between local changes and downstream disruption, including cases where commitment reduces flexibility; (4) locate public airline recovery instances, code and reproducible recovery scenarios; and (5) compare unrestricted replanning, frozen near-term assignments and soft change penalties with identical candidate scores and 29 trucks; falsify if stability improves only by deferring unavoidable shortages or accepted cost/OTIF deteriorates. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "계획을 자주 바꾸는 숨은 비용과 공급 약속의 불안정성이 다음 배차의 품질을 낮추는지 확인해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0969699721000041",
+      "https://www.sciencedirect.com/science/article/pii/S0969699719302479",
+      "https://pubsonline.informs.org/doi/pdf/10.1287/trsc.2022.1174"
+    ]
+  },
+  {
+    "title_ko": "의사결정 손실 중심 예측 교정",
+    "common": "dispatch-loading",
+    "question": "Question: Can decision-focused supervised prediction of transport duration or delivery value improve actual dispatch choices even if ordinary prediction accuracy does not improve? Cover (1) define decision-time features, outcome labels, action set and decision regret, with future realized events prohibited as inputs and no reinforcement-learning policy required; (2) derive Smart Predict-then-Optimize loss and SPO+ or interpretable SPO-tree variants, including handling of nonlinearity and shared-resource constraints; (3) extract numerical evidence on regret versus prediction error, model misspecification and settings where decision-focused training fails to transfer; (4) locate public shortest-path data, open implementations and fixed train/test protocols; and (5) train standard MAE or MSE and decision-focused predictors on disjoint training seeds and compare decisions on unseen 29-truck seeds with the same optimizer and compute budget; falsify if regret, fixed cost ledger or service constraints do not improve. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "도착시각 예측 오차를 줄이는 것과 실제 더 좋은 배차를 고르는 것이 같은 목표인지 따로 확인해야 한다.",
+    "seeds": [
+      "https://pubsonline.informs.org/doi/10.1287/mnsc.2020.3922",
+      "https://proceedings.mlr.press/v119/elmachtoub20a.html"
+    ]
+  },
+  {
+    "title_ko": "상관된 운행시간과 키트 도착 확률",
+    "common": "dispatch-loading",
+    "question": "Question: How should the dispatch score account for joint rather than independent delays of the five required inputs when trucks share road segments, shifts and loading resources? Cover (1) define conditional arrival distributions, covariance by shared exposure, earliest batch start and the information available when evaluating a tour; (2) derive joint completion probability P(max_i A_i≤d), covariance-aware sampling or chance constraints and compare with independent marginals and point estimates; (3) extract reported stochastic-VRP feasibility errors, correlation-related savings and cases in which normal or extreme-value approximations fail; (4) locate public travel-time instances or code and specify correlated synthetic shocks with fixed marginal distributions; and (5) hold marginal ETA errors fixed while varying dependence and compare score rankings and calibrated kit completion probabilities on held-out seeds; falsify if covariance-aware estimates do not improve calibration or action outcomes. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "개별 배송의 도착 확률이 높아도 다섯 부품의 동시 도착 위험이 다를 수 있어 결합분포를 검증해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S2192437621000017",
+      "https://link.springer.com/article/10.1007/s10288-021-00476-z",
+      "https://pubsonline.informs.org/doi/10.1287/opre.2020.2037"
+    ]
+  },
+  {
+    "title_ko": "운행 중 경로 전환의 손익",
+    "common": "dispatch-loading",
+    "question": "Question: When should a truck already driving or carrying material be diverted to a newly urgent plant, as opposed to waiting until its current tour ends? Cover (1) define eligible diversion points, cargo ownership and physical loading order, acknowledged next stops, new urgency, legal hours and real-time position/ETA; (2) derive feasible dynamic pickup-delivery insertion with diversion cost, saved starvation cost, hysteresis and a no-diversion fallback that honors committed cargo; (3) extract numerical results and driver-workload or service failures from dynamic vehicle routing, distinguishing reassignment of loaded vehicles from empty repositioning; (4) locate open dynamic VRP instances, diversion algorithms and simulation code; and (5) allow diversion only at legal decision points and compare no-diversion, free diversion and penalized diversion at fixed fleet/loads; falsify if mileage, previously promised service or new blocks worsen enough to offset urgency gains. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "가용 차가 거의 없는 상황에서 운행 중 차량도 안전하게 재할당할 수 있는지 확인해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0305054824000030",
+      "https://doi.org/10.1051/ro/2017030",
+      "https://www.sciencedirect.com/science/article/pii/S0191261515000466"
+    ]
+  },
+  {
+    "title_ko": "최악 지연 보장과 서비스 곡선",
+    "common": "dispatch-loading",
+    "question": "Question: Can deterministic network calculus provide an auditable lower bound on upstream transport service and an upper bound on delay instead of a purely heuristic maximum-wait guard? Cover (1) define cumulative demand and delivered workload curves, burst envelopes, guaranteed truck service and nonpreemptive/legal interruptions known at planning and dispatch time; (2) derive rate-latency service curves, min-plus convolution and horizontal/vertical backlog and delay bounds for shared serial resources, stating when no valid service guarantee exists; (3) extract practical computation costs, conservative bounds and recent negative results under non-FIFO interleaving, distinguishing deterministic envelopes from stochastic fleet-sizing forecasts; (4) locate open network-calculus calculators, examples and code; and (5) derive candidate bounds for a small deterministic two-stage board and stress-test them against feasible bursts and truck disruptions; falsify if any valid-envelope trace violates the bound or if every safe bound is operationally useless. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "경험적으로 정한 최대대기 규칙이 아니라 보장 가능한 최소 운송 서비스와 불가능한 조건을 구분해야 한다.",
+    "seeds": [
+      "https://leboudec.github.io/netcal/",
+      "https://drops.dagstuhl.de/storage/00lipics/lipics-vol375-ecrts2026/html/LIPIcs.ECRTS.2026.6/LIPIcs.ECRTS.2026.6.html",
+      "https://arxiv.org/abs/2305.18036"
+    ]
+  },
+  {
+    "title_ko": "객체 중심 물류 사건 계측",
+    "common": "simulation-evaluation",
+    "question": "Question: Can object-centric process mining distinguish transport waiting, material readiness, vehicle contention and actual blocking without double-counting events shared by trucks, docks and orders? Cover (1) define observable object identities (truck, tour, stop, order and plant-item stock account), event timestamps, relations and decision-time versus retrospective fields; do not invent material lot identities; (2) derive object-centric synchronization, waiting, pooling and conformance metrics, with denominators and explicit convergence/divergence handling; (3) extract quantitative lessons from port and procurement cases and limitations of flattened single-case logs; (4) locate OCEL datasets, schemas and open process-mining tooling, including container logistics and dwelling-time logs; and (5) instrument a small board with known simultaneous events and compare flattened and object-centric analyses against ground-truth waits and blocked-order classifications; falsify if identities or durations cannot be conserved or diagnosis does not improve. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "작지·트럭·하역 사건을 한 사건표에서 연결해 상류 배송 감소가 어느 대기에서 비롯됐는지 중복 없이 계측해야 한다.",
+    "seeds": [
+      "https://www.mdpi.com/2227-7390/11/12/2691",
+      "https://zenodo.org/records/8289900",
+      "https://www.sciencedirect.com/science/article/pii/S2352340924008692"
+    ]
+  },
+  {
+    "title_ko": "동시 부족의 인과 기여 배분",
+    "common": "simulation-evaluation",
+    "question": "Question: Can intervention-based Shapley or causal-mechanism attribution quantify the contribution of simultaneously missing parts and upstream delivery displacement to actual lost assembly output without assigning every stopped tick to one arbitrary component? Cover (1) define the causal unit, physically feasible interventions, coupled resource constraints, event history and which variables are observed at decisions versus inferred retrospectively; (2) derive a counterfactual value function, Shapley marginal contributions and interaction effects with an explicit conservation rule, distinguishing causal attribution from correlation and physical material tracing; (3) extract simulation and empirical evidence, computational costs, causal assumptions and negative examples for infeasible or misspecified interventions; (4) locate public causal-attribution implementations and benchmark data, including DoWhy, and specify a small exact coalition oracle; and (5) construct two jointly necessary missing-part cases with known causes and replay feasible interventions on paired saved states; falsify if attribution is order-dependent, double-counts total loss, or does not identify the true injected mechanism. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "동시에 모자란 부품 때문에 발생한 정지 비용을 특정 품목이나 배송에 자의적으로 몰아주는 오류를 줄여야 한다.",
+    "seeds": [
+      "https://proceedings.mlr.press/v162/budhathoki22a.html",
+      "https://www.amazon.science/publications/why-did-the-distribution-change",
+      "https://www.pywhy.org/dowhy/main/user_guide/causal_tasks/root_causing_and_explaining/distribution_change.html"
+    ]
+  },
+  {
+    "title_ko": "과부하에서의 수락 약속과 납기 여유",
+    "common": "dispatch-loading",
+    "question": "Question: When capacity cannot meet all deadlines, can slack-aware online admission and commitment rules separate impossible delivery promises from jobs that can still be rescued? Cover (1) define release, deadline, remaining multi-stage processing and travel time, slack, accepted versus deferred internal transport and decision-time feasibility; external work orders and due dates must never be erased; (2) derive online throughput-maximization commitment tests and compare EDF, slack-based selection and explicit deferral under nonpreemptive shared trucks, noting impossibility bounds for weighted jobs; (3) extract competitive ratios and overload counterexamples for different commitment times, explaining why preemptive single-server assumptions do not directly transfer; (4) locate public online scheduling algorithms and reproducible adversarial instances; and (5) create overload cases with a known maximum feasible on-time cohort and compare policies while charging every deferred or unserved external order in the original ledger; falsify if improvements result solely from hidden rejection, or if feasible urgent jobs are abandoned. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "이미 지킬 수 없는 약속과 구할 수 있는 작지를 구분하되 미납을 숨겨 정시율을 올리는 편법을 막아야 한다.",
+    "seeds": [
+      "https://link.springer.com/article/10.1007/s10107-020-01469-2",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2020.41",
+      "https://epubs.siam.org/doi/10.1137/S0097539792236882"
+    ]
+  },
+  {
+    "title_ko": "동일 틱 사건 순서의 편향",
+    "common": "simulation-evaluation",
+    "question": "Question: Do simultaneous truck-release, unloading, inventory-consumption and dispatch events at 30-second resolution introduce order-dependent policy advantages or artificial starvation? Cover (1) define same-tick event semantics, causally mandated versus incomparable events, decision snapshot and independent tie-break randomness, distinct from matching random streams across policies; (2) derive event partial orders, deterministic tie-break and atomic phase-update schemes, measuring sensitivity over admissible permutations and finer time resolutions; (3) extract numerical or qualitative results from DES simultaneity studies, including reproducibility versus unbiased ordering and performance cost; (4) locate open ROSS or DEVS implementations and benchmark simultaneous-event cases; and (5) hold exogenous events and decisions fixed while swapping only incomparable event order, then rerun paired policies with randomized tie-break and a finer tick; falsify a claimed policy advantage if it changes sign or creates blocks solely under arbitrary order. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "30초 틱에서 같은 시각의 하역과 생산 착수 순서가 배차 성능 차이로 잘못 계측되는지 확인해야 한다.",
+    "seeds": [
+      "https://ieeexplore.ieee.org/abstract/document/9715459",
+      "https://ieeexplore.ieee.org/abstract/document/10305602",
+      "https://scholar.afit.edu/etd/2249/"
+    ]
+  },
+  {
+    "title_ko": "부족 작지 건너뛰기와 재삽입",
+    "common": "logistics-sim",
+    "question": "Question: Would a limited ability to resequence or reinsert blocked assembly work orders reduce starvation without shifting shortages to other plants or violating original customer commitments? Cover (1) define released work orders, distinct BOM or batch requirements, feasible sequence changes, production setups, communicated JIS commitments and which material readiness is known; distinguish production resequencing from adding a line-side buffer; (2) derive stochastic mixed-model resequencing or reinsertion constraints with overload, due-date, displacement and replenishment effects; (3) extract reported automotive case-study improvements and reinsertion failures, including the homogeneous-BOM condition in which resequencing cannot help; (4) locate public car-sequencing or assembly benchmark instances, models and code; and (5) compare a frozen sequence with bounded lookahead/reinsertion at 29 trucks on heterogeneous orders plus a homogeneous negative control, preserving all due dates and demand; falsify if gains depend on skipping overdue orders indefinitely or are absent at the same total cost. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "배차가 모든 부족을 해결할 수 없을 때 생산 순서 자체를 제한적으로 바꾸는 것이 유효한지 확인해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0377221720308638",
+      "https://www.tandfonline.com/doi/full/10.1080/00207543.2024.2343819",
+      "https://www.sciencedirect.com/science/article/pii/S0377221724004673"
+    ]
+  },
+  {
+    "title_ko": "동시 배차의 군집 쏠림 억제",
+    "common": "dispatch-loading",
+    "question": "Question: Could concurrent dispatchers or multiple truck assignments made from the same inventory snapshot cause herding toward a newly critical part even if the individual kit score is correct? Cover (1) define snapshot age, simultaneous candidate decisions, in-flight reservations, intended versus committed deliveries and the case where a single atomic dispatcher already prevents this mechanism; (2) derive provisional-load updates, coordinated water-filling or power-of-two randomized assignment and compare sequential atomic reservation with stale parallel scoring, including oscillation metrics; (3) extract cloud load-balancing results on incast, information paradoxes, stale estimates and conditions for stability versus poorer service; (4) locate open algorithms, queueing benchmarks and reproducible multi-dispatcher traces or generators; and (5) compare identical scores under atomic sequential assignment, deliberately stale batch scoring and coordinated batch assignment with controlled update delays; falsify if there is no duplicated destination pressure or oscillation under actual engine semantics or coordination does not reduce it. Cite primary or authoritative sources with authors, year, venue and URLs; report not found for unavailable evidence, distinguish assumptions from established findings, and preserve the existing ledger, legal constraints and external demand in any proposed comparison unless an explicitly identified alternative is being tested.",
+    "why": "개별 점수의 문제가 아니라 여러 차량이 같은 부족 신호에 동시에 반응하는 구조가 쏠림을 만드는지 확인해야 한다.",
+    "seeds": [
+      "https://ieeexplore.ieee.org/abstract/document/9953976",
+      "https://ieeexplore.ieee.org/abstract/document/9051660",
+      "https://pubsonline.informs.org/doi/10.1287/stsy.2019.0045"
+    ]
+  }
+]
