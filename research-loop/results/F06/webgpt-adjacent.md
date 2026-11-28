@@ -256,9 +256,9 @@ t_{k+1}=t_k+h_k
 
 ### 3.2 제조업에서의 이벤트 기반 데이터 획득
 
-Gutiérrez-Rojas et al. (2022)은 “Improving Fault Detection in Industrial Processes by Event-Driven Data Acquisition”에서 Tennessee Eastman Process 데이터를 사용해 고정 시간 샘플링과 이벤트 기반 획득을 비교했다. IEEE Access 10:80918–80931: https://doi.org/10.1109/ACCESS.2022.3194861
+Gutiérrez-Rojas et al. (2022)은 “Improving Fault Detection in Industrial Processes by Event-Driven Data Acquisition”에서 Tennessee Eastman Process 데이터를 사용해 고정 시간 샘플링과 이벤트 기반 획득을 비교했다. IEEE Access 10:80918–80931: https://doi.org/10.1109/ACCESS.2022.3192972
 
-저자들은 이벤트 기반 방식으로 전송되는 데이터 양을 고정 시간 방식의 약 20% 수준으로 줄일 수 있었고, 일부 고장에서 missed detection rate를 크게 개선했다고 보고했다. 그러나 이 결과는 **센서 데이터 전송량**에 관한 것이며, AMS의 expensive what-if 엔진 실행시간이 80% 줄어든다는 증거는 아니다. 또한 이벤트 임계값에 따라 false-alarm rate가 달라졌다. 데이터 획득을 줄였다는 이유만으로 false alarm과 missed detection이 자동으로 개선되는 것은 아니다.
+저자들은 threshold rule이 고정 시간 방식과 비슷한 검출 성능을 훨씬 적은 데이터로 달성했고, delta rule은 평균 전송량을 약 20% 수준으로 낮추면서 6개 hard-to-detect fault 중 5개에서 missed detection rate를 최대 74%, 3개 very-hard-to-detect fault 중 2개에서 최대 69% 개선했다고 보고했다. 그러나 이 결과는 **센서 데이터 전송량**에 관한 것이며, AMS의 expensive what-if 엔진 실행시간이 80% 줄어든다는 증거는 아니다. 또한 이벤트 임계값에 따라 false-alarm rate가 달라졌다. 데이터 획득을 줄였다는 이유만으로 false alarm과 missed detection이 자동으로 개선되는 것은 아니다.
 
 ### 3.3 Value of Information(VoI): 정보량이 아니라 결정 손실 감소량
 
@@ -632,8 +632,8 @@ AMS에 적용하면 다음 순서를 권장한다.
 
 | 연구·분야 | 계산/데이터 절감 | 품질 영향 | 해석 및 제한 |
 |---|---|---|---|
-| Gutiérrez-Rojas et al. (2022), Tennessee Eastman 산업 공정 | 이벤트 기반 데이터 전송량이 고정 시간 방식의 약 20% 수준 | 일부 고장의 missed detection rate 개선; threshold에 따라 false alarm 변화 | 데이터 전송 절감이지 expensive what-if 실행시간 절감은 아님. https://doi.org/10.1109/ACCESS.2022.3194861 |
-| Webert, Simons & McGibney (2026), 실제 제조 릴레이 커플러 press | 이벤트 기반 데이터는 시간 기반의 약 1/8; 시간 기반 학습은 더 많은 계산·메모리 사용 | 시간 기반 F1이 대체로 1~5% 높음; 최적 window는 해당 실험에서 3~10; stuck sensor에는 주기적 time-driven refresh 필요(최적 주기는 not found) | 실제 제조 현장이지만 한 press 시스템의 17개 fault 유형·51개 feature 기반. 엔진 재실행 스케줄링 실험은 아님. https://doi.org/10.1007/s10845-026-02983-4 |
+| Gutiérrez-Rojas et al. (2022), Tennessee Eastman 산업 공정 | 이벤트 기반 데이터 전송량이 고정 시간 방식의 약 20% 수준 | 일부 고장의 missed detection rate 개선; threshold에 따라 false alarm 변화 | 데이터 전송 절감이지 expensive what-if 실행시간 절감은 아님. https://doi.org/10.1109/ACCESS.2022.3192972 |
+| Webert, Simons & McGibney (2026), 실제 제조 릴레이 커플러 press | 이벤트 기반 데이터는 시간 기반의 약 1/8; 시간 기반 학습은 더 많은 계산·메모리 사용 | 시간 기반 F1이 대체로 1~5% 높음; 최적 window는 해당 실험에서 3~10; stuck sensor에는 주기적 time-driven refresh 필요(4~5초 구간 사례, 최적 주기는 not found) | 실제 제조 현장이지만 한 press 시스템의 17개 fault 유형·51개 feature 기반. 엔진 재실행 스케줄링 실험은 아님. https://doi.org/10.1007/s10845-026-02983-4 |
 | Domenighini et al. (2025), 자원 제한 MPC | resource cost 5에서 2.19로 약 56.2% 감소 | 상태 오차 약 0.23%, 입력 오차 약 0.94% 증가 | cart-pole 제어 시뮬레이션이며 AMS의 원인 진단 정확도와는 다름. https://doi.org/10.23919/ECC65951.2025.11187027 |
 | Domenighini et al. (2026), 예측 계산 자원 배분 MPC | one-step dynamic 대비 resource cost 약 6.6% 감소 | 상태 오차 약 4.0%, 입력 오차 약 8.7% 개선 | 세 제어기 시뮬레이션. 실제 공장 진단이나 대규모 엔진 의존성의 검증은 아님. https://doi.org/10.1109/CCTA62090.2026.11684228 |
 | Li & Parlikad (2026), value-based active sensing | Cambridge 연구의 한 replay에서 288개 관측 기회 중 107개를 선택(약 62.8% 감소) | 해당 replay에서는 잘못된 조치 선택 구간이 발생하지 않았다고 보고 | 단일 센서·단계적 제어 의사결정 사례. 48시간 현장 shadow mode에서는 실제 샘플을 제거하지 않고 전체를 수집한 상태에서 선택 시점만 평가. https://doi.org/10.17863/CAM.136663 |
@@ -889,11 +889,11 @@ S_C=1-\frac{C_{\mathrm{info}}}{C_{\mathrm{fixed}}}
 7. Manis, G., Platakis, D., & Sassi, R. (2024). “Sample Entropy Computation on Signals with Missing Values.” Entropy 26(8), 704. https://doi.org/10.3390/e26080704
 8. Purkayastha, S., & Song, P. X.-K. (2024). “fastMI: A Fast and Consistent Copula-Based Nonparametric Estimator of Mutual Information.” Journal of Multivariate Analysis 201, 105270. https://doi.org/10.1016/j.jmva.2023.105270
 9. Ince, R. A. A., et al. (2017). “A Statistical Framework for Neuroimaging Data Analysis Based on Mutual Information Estimators with Bias Correction.” PLOS Computational Biology 13(4), e1005668. https://doi.org/10.1371/journal.pcbi.1005668
-10. Gutiérrez-Rojas, D., et al. (2022). “Improving Fault Detection in Industrial Processes by Event-Driven Data Acquisition.” IEEE Access 10, 80918–80931. https://doi.org/10.1109/ACCESS.2022.3194861
+10. Gutiérrez-Rojas, D., Räsänen, P., Belisário, A. B., Dzaferagic, M., de Almeida, G. M., & Nardelli, P. H. J. (2022). “Improving Fault Detection in Industrial Processes by Event-Driven Data Acquisition.” IEEE Access 10, 80918–80931. https://doi.org/10.1109/ACCESS.2022.3192972
 11. Zhao, C., et al. (2022). “Perspectives on Nonstationary Process Monitoring in the Era of Industrial Artificial Intelligence.” Journal of Process Control 116, 255–267. https://doi.org/10.1016/j.jprocont.2022.06.011
-12. Chiariotti, F., et al. (2022). “Scheduling of Sensor Transmissions Based on Value of Information for Summary Statistics.” IEEE Networking Letters. https://doi.org/10.1109/LNET.2022.3172591
+12. Chiariotti, F., Kalør, A. E., Holm, J., Soret, B., & Popovski, P. (2022). “Scheduling of Sensor Transmissions Based on Value of Information for Summary Statistics.” IEEE Networking Letters 4(2), 92–96. https://doi.org/10.1109/LNET.2022.3172591
 13. Maatouk, A., Assaad, M., & Ephremides, A. (2023). “The Age of Incorrect Information: An Enabler of Semantics-Empowered Communication.” IEEE Transactions on Wireless Communications 22(4), 2621–2635. https://doi.org/10.1109/TWC.2022.3213227
-14. Stamatakis, et al. (2024). “Semantics-Aware Active Fault Detection in Status Updating Systems.” IEEE Open Journal of the Communications Society. https://doi.org/10.1109/OJCOMS.2024.3363731
+14. Stamatakis, C., et al. (2024). “Semantics-Aware Active Fault Detection in Status Updating Systems.” IEEE Open Journal of the Communications Society. https://doi.org/10.1109/OJCOMS.2024.3363731
 15. Xu, C., & Xie, Y. (2023). “Conformal Prediction for Time Series.” Proceedings of ICML 2023. https://proceedings.mlr.press/v202/xu23r.html
 16. Sun, S., & Yu, R. (2024). “Copula Conformal Prediction for Multi-Step Time Series.” ICLR 2024. https://openreview.net/forum?id=K5X4u2ckzq
 17. Yurdakul, B., & Naranjo, J. (2021). “The Statistical Properties of the Population Stability Index.” Journal of Risk Model Validation 14(4). https://doi.org/10.21314/JRMV.2020.227
@@ -922,7 +922,7 @@ S_C=1-\frac{C_{\mathrm{info}}}{C_{\mathrm{fixed}}}
 | 샘플링 간격과 AMI 임베딩 지연을 분리하고, Nyquist·anti-alias·고장 지속시간을 먼저 만족시킨다 | Shannon(1949): https://doi.org/10.1109/JRPROC.1949.232969 ; Fraser & Swinney(1986): https://doi.org/10.1103/PhysRevA.33.1134 |
 | MSE는 여러 시간 척도의 특징으로 쓰고, 짧은 윈도·결측·scale bias를 보정한다 | Lu et al.(2021): https://doi.org/10.3390/e23060659 ; Manis et al.(2024): https://doi.org/10.3390/e26080704 |
 | 정보량만으로 샘플링·엔진 실행을 결정하지 말고, fault/decision loss와 연결한다 | Chiariotti et al.(2022): https://doi.org/10.1109/LNET.2022.3172591 ; Li & Parlikad(2026): https://doi.org/10.1109/TSMC.2026.3745855 |
-| 이벤트 기반 샘플링을 쓰더라도 stuck sensor와 짧은 이벤트를 위한 heartbeat·fast path를 유지한다 | Gutiérrez-Rojas et al.(2022): https://doi.org/10.1109/ACCESS.2022.3194861 ; Webert et al.(2026): https://doi.org/10.1007/s10845-026-02983-4 |
+| 이벤트 기반 샘플링을 쓰더라도 stuck sensor와 짧은 이벤트를 위한 heartbeat·fast path를 유지한다 | Gutiérrez-Rojas et al.(2022): https://doi.org/10.1109/ACCESS.2022.3192972 ; Webert et al.(2026): https://doi.org/10.1007/s10845-026-02983-4 |
 | inside ratio는 독립 calibration과 시간 의존성 보정 없이 재학습 임계값으로 사용하지 않는다 | Lukats et al.(2025): https://doi.org/10.1007/s41060-024-00620-y ; Shin et al.(2024): https://doi.org/10.51387/23-NEJSDS51 |
 | PSI·ADWIN·Page-Hinkley는 상태별 잔차·오류율에 적용하고, 여러 detector의 false alarm을 함께 보정한다 | Yurdakul & Naranjo(2021): https://doi.org/10.21314/JRMV.2020.227 ; Bifet & Gavaldà(2007): https://doi.org/10.1137/1.9781611972771.42 ; Page(1954): https://doi.org/10.1093/biomet/41.1-2.100 |
 | 정상 운전 모드 전환과 실제 concept drift를 분리하고, 반도체 공정의 단기·장기 drift를 별도로 감시한다 | Zhao et al.(2022): https://doi.org/10.1016/j.jprocont.2022.06.011 ; Lin et al.(2025): https://doi.org/10.3390/app15126500 |
