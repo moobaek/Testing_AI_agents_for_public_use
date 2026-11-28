@@ -15,8 +15,8 @@
 | E102 | ready | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  |  |
 | E103 | ready | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  |  |
 | E104 | ready | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  |  |
-| F01 | submitted | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bf8-cf84-83ee-8cc7-61f4c1e82a78 |  |
-| F02 | submitted | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c07-21c8-83ee-9766-3f9910e55ce3 |  |
+| F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bf8-cf84-83ee-8cc7-61f4c1e82a78 | astra.md |
+| F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c07-21c8-83ee-9766-3f9910e55ce3 | astra.md |
 | F03 | submitted | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c15-79b0-83ee-bda6-1b913c79655f |  |
 | F04 | submitted | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c24-1d3c-83ee-93b8-b55121c8a9ad |  |
 | F05 | submitted | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c3a-62c8-83e8-90ef-b40e2016372b |  |
@@ -74,7 +74,7 @@
 | M128 | ready | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  |  |
 | M129 | ready | 임시 건조와 본 건조의 경화도 판정 |  |  |  |
 | M130 | ready | 도장품 냉각의 재도장·취급 가능 온도 |  |  |  |
-| P01 | submitted | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c57-3efc-83ec-9c29-267d7c269764 |  |
+| P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c57-3efc-83ec-9c29-267d7c269764 | astra.md |
 | P02 | submitted | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c6d-b2f0-83ee-a4a9-27cba900891f |  |
 | P03 | submitted | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c7c-0f68-83ee-b6e4-9518df01f491 |  |
 | P04 | submitted | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c8a-3c70-83e8-9c86-57ac5a2ff6e3 |  |
