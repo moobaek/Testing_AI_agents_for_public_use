@@ -1,0 +1,420 @@
+[
+  {
+    "title_ko": "광역 운송시간의 상관과 꼬리 위험",
+    "common": "logistics-sim",
+    "question": "Question: How should a milk-run simulator represent correlated travel-time shocks rather than independent link draws? Cover (1) departure-time information, link travel time and corridor-level delay; (2) conditional quantile models, common-factor sampling and TTTR equations; (3) measured reliability ratios and dependence by time of day and road class, including transfer limits across countries; (4) public FHWA reliability evidence and accessible routing matrices, distinguishing planned matrices from realized trajectories; and (5) replay withheld congested days and reject independence if it understates joint late-arrival probabilities beyond a preregistered tolerance.",
+    "why": "같은 도로망을 쓰는 차량들이 동시에 늦어지는 위험을 과소평가하지 않기 위해 필요하다.",
+    "seeds": [
+      "https://www.fhwa.dot.gov/policyinformation/pubs/traffic-data-applications-highlights/traffic-data-for-performance-management.cfm",
+      "https://ops.fhwa.dot.gov/Publications/fhwahop16089/chp4.htm",
+      "https://registry.opendata.aws/amazon-last-mile-challenges/"
+    ]
+  },
+  {
+    "title_ko": "도로 폐쇄와 복구의 정보 지연",
+    "common": "logistics-sim",
+    "question": "Question: When should an inbound dispatcher reroute after an incident when closure and reopening information arrives late? Cover (1) actual versus reported closure, message timestamp, detour availability and decision-time knowledge; (2) time-dependent network equations, conditional reopening hazards and expected detour regret; (3) reported closure durations and warning delays by incident class, and when US evidence transfers to automotive boards; (4) public WZDx feeds, storm-event records and their spatial or temporal coverage limitations; and (5) replay disruptions with deliberately delayed alerts and falsify clairvoyant or immediate-recovery assumptions using late-arrival tails.",
+    "why": "도로가 실제로 막힌 시각과 배차자가 그 사실을 아는 시각을 구분해야 복구 전략을 공정하게 비교할 수 있다.",
+    "seeds": [
+      "https://ops.fhwa.dot.gov/wz/wzdx/",
+      "https://www.ncei.noaa.gov/access/storm-events-database/?id=1000232"
+    ]
+  },
+  {
+    "title_ko": "장부 재고와 실물 재고의 불일치",
+    "common": "logistics-sim",
+    "question": "Question: How should replenishment behave when inventory records are inaccurate even though physical quantities are conserved? Cover (1) physical stock, book stock, event time, record time and observations before dispatch; (2) latent-state inventory balances, Bayesian count updates and expected shortage cost equations; (3) published discrepancy and audit rates with transfer caveats from retail to component logistics; (4) public EPCIS event schema, empirical studies and any downloadable inventory audit records; and (5) inject delayed, duplicated and missing receipts into a sealed trace and reject a policy that improves reported coverage while physical shortages worsen.",
+    "why": "실물 재고와 화면에 보이는 재고를 분리하면 데이터 오류가 실제 결품으로 이어지는 과정을 검증할 수 있다.",
+    "seeds": [
+      "https://ideas.repec.org/a/inm/ormnsc/v54y2008i4p627-641.html",
+      "https://pubsonline.informs.org/doi/10.1287/msom.1070.0203",
+      "https://ref.gs1.org/standards/epcis/2.0.0/"
+    ]
+  },
+  {
+    "title_ko": "긴급 외주운송의 계약과 가용성",
+    "common": "logistics-sim",
+    "question": "Question: When is buying emergency third-party capacity preferable to using the owned fleet, if quoted capacity may be refused? Cover (1) owned, contracted and spot capacity, quote expiry and acceptance information available before booking; (2) two-stage capacity reservation, acceptance probability and expected cost equations including cancellation; (3) reported spot rate dispersion, availability indicators and carrier cost ranges, separating produce-market evidence from automotive costs; (4) public USDA spot-rate datasets and ATRI cost reports, with missing automotive contract terms identified; and (5) replay rate spikes and refusals with held-out weeks and reject the policy if it depends on guaranteed spot availability or unrealized savings.",
+    "why": "트럭을 늘리는 것 외에 외주로 피크 수요를 흡수할 선택지가 실제 비용과 공급 제약을 갖도록 하기 위해 필요하다.",
+    "seeds": [
+      "https://www.ams.usda.gov/services/transportation-analysis/agricultural-refrigerated-truck-quarterly-datasets",
+      "https://truckingresearch.org/about-atri/atri-research/operational-costs-of-trucking/"
+    ]
+  },
+  {
+    "title_ko": "혼적의 하차 접근성과 적층 강도",
+    "common": "dispatch-loading",
+    "question": "Question: How can a dispatcher prevent a geometrically feasible load from being impossible to unload or unsafe to stack? Cover (1) item dimensions, orientation, support strength, unloading order and data known before loading; (2) 3D non-overlap, support-area, load-bearing and unload-accessibility constraints with equations; (3) reported packing utilization and infeasibility under practical constraints and limits of transferring parcel benchmarks to racks; (4) public Q4RealBPP and BED-BPP instances and solver code availability; and (5) construct multi-stop cases with identical weight and volume but different blocking arrangements and reject any algorithm accepting an infeasible unload or stack.",
+    "why": "적재율과 축중만 만족하는 계획이 현장에서 재적재를 요구하거나 화물을 손상시키지 않도록 하기 위해 필요하다.",
+    "seeds": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10300079/",
+      "https://floriankagerer.github.io/dataset/",
+      "https://data.mendeley.com/datasets/y258s6d939/3"
+    ]
+  },
+  {
+    "title_ko": "도크 안전 인터록과 조기 출발 방지",
+    "common": "dispatch-loading",
+    "question": "Question: What state-machine constraints keep simulated loading docks safe when dispatchers and loaders act asynchronously? Cover (1) vehicle restraint, dock plate, forklift presence, clearance signal, sensor failure and what each actor knows; (2) formal interlock transition guards, temporal safety invariants and delay-cost equations; (3) reported premature-departure risks and safety requirements, separating jurisdiction-specific rules from design assumptions; (4) public OSHA operating guidance, directives, incident records if accessible and reusable state-machine examples; and (5) model-check all short event sequences including missing acknowledgements and reject any reachable departure while loading remains unsafe.",
+    "why": "도크 체류시간을 줄이는 정책이 안전 확인 절차를 생략하지 못하게 하기 위해 필요하다.",
+    "seeds": [
+      "https://www.osha.gov/etools/powered-industrial-trucks/operating-forklift/load-handling",
+      "https://www.osha.gov/enforcement/directives/std-01-11-007"
+    ]
+  },
+  {
+    "title_ko": "전기트럭 충전 대기와 잔량 제약",
+    "common": "dispatch-loading",
+    "question": "Question: How should electric-truck dispatch couple route feasibility to a shared depot charger without assuming a constant charging rate? Cover (1) usable state of charge, payload, duty cycle, charger occupancy and arrival-time information; (2) energy-per-segment balance, SOC-dependent charging power and charger queue constraints; (3) observed duty-cycle energy and dwell distributions, with vehicle class, climate and battery transfer limits; (4) public Fleet DNA, drive-cycle tools and depot vehicle datasets; and (5) replay held-out duty cycles with charger outages and falsify schedules that violate reserve SOC or overpredict available truck-hours.",
+    "why": "전기트럭을 도입했을 때 운송 능력과 전력 설비 병목을 함께 계산할 수 있어야 한다.",
+    "seeds": [
+      "https://www.nlr.gov/transportation/fleettest-fleet-dna",
+      "https://www.nlr.gov/transportation/drive-cycle-tool",
+      "https://data.nlr.gov/submissions/231"
+    ]
+  },
+  {
+    "title_ko": "동시 사건 순서와 30초 틱 편향",
+    "common": "simulation-evaluation",
+    "question": "Question: Can a fixed 30-second tick change the winning policy solely by the ordering of simultaneous events? Cover (1) event timestamps, tie-breaking priorities, available observations and continuous-time reference; (2) event-calendar semantics, timestamp quantization error and order-dependent KPI difference equations; (3) reported discretization or scheduler effects and the event-density conditions under which they transfer; (4) public SimPy and OMNeT++ scheduling implementations and reproducible minimal event traces; and (5) compare 30, 15, 5-second and event-driven runs with tie permutations and reject a ranking that reverses outside the declared numerical tolerance.",
+    "why": "입고·생산·배차가 같은 틱에 겹칠 때 구현 순서가 정책 우열을 결정하는 일을 방지해야 한다.",
+    "seeds": [
+      "https://simpy.readthedocs.io/en/stable/topical_guides/time_and_scheduling.html",
+      "https://docs.omnetpp.org/manual/index"
+    ]
+  },
+  {
+    "title_ko": "희귀 연쇄 정지의 확률 추정",
+    "common": "simulation-evaluation",
+    "question": "Question: How can a finite-horizon simulator estimate rare cascading stockouts without misrepresenting their probability? Cover (1) rare-event threshold, observation horizon, failure event and information used to guide sampling; (2) importance sampling likelihood ratios, splitting estimators and effective sample size equations; (3) published variance reductions, underestimation failures and assumptions about dependence and black-box models; (4) public rare-event examples, code and distributions with analytically known probabilities; and (5) compare ordinary Monte Carlo and accelerated estimators on exact small networks before held-out larger boards and reject biased or under-covering estimates.",
+    "why": "평균 비용이 좋아도 드물게 발생하는 대규모 정지 위험을 놓치지 않기 위해 필요하다.",
+    "seeds": [
+      "https://www.jorsc.shu.edu.cn/EN/Y2025/V13/I3/750",
+      "https://www.its.caltech.edu/~zuev/papers/RareEventSim.pdf"
+    ]
+  },
+  {
+    "title_ko": "다수 정책 비교의 승자 편향",
+    "common": "simulation-evaluation",
+    "question": "Question: How should a team select one of dozens of dispatch or maintenance candidates without overstating the selected improvement? Cover (1) candidate family, shared seed blocks, selection budget, locked holdout and information available at selection; (2) ranking-and-selection, indifference zones, multiplicity-adjusted simultaneous intervals and selection-bias equations; (3) reported probability-of-correct-selection and sample budgets, with correlated-output and heavy-tail transfer limits; (4) public ranking-and-selection procedures and benchmark implementations; and (5) simulate known equal and near-equal arms, then confirm the selected winner on untouched seeds and reject a procedure exceeding its declared false-selection rate.",
+    "why": "여러 후보 중 우연히 좋아 보인 하나를 채택하는 오류를 줄이기 위해 필요하다.",
+    "seeds": [
+      "https://pubsonline.informs.org/doi/10.1287/opre.43.4.633",
+      "https://pubsonline.informs.org/doi/10.1287/mnsc.41.12.1935"
+    ]
+  },
+  {
+    "title_ko": "재진입 팹의 공정 대기시간 제한",
+    "common": "factory-sim",
+    "question": "Question: How should a fab simulator represent maximum inter-operation queue times and the subsequent hold, rework or scrap decision? Cover (1) reentrant route, queue-time clock, engineering hold and remaining time known when releasing lots; (2) precedence and queue-time constraints, violation probability and throughput-loss equations; (3) reported queue-time limits and benchmark dispatch performance, distinguishing model parameters from actual process specifications; (4) public SMT2020 and PySCFabSim instances plus any documented industrial traces; and (5) compare ordinary FIFO with queue-time-aware release on withheld product mixes and reject if violation reductions disappear once rework and capacity are charged.",
+    "why": "단순 생산량 최적화가 공정 사이 허용 대기시간 위반으로 수율을 떨어뜨리는 상황을 모델링해야 한다.",
+    "seeds": [
+      "https://cris.bgu.ac.il/en/publications/smt2020-a-semiconductor-manufacturing-testbed-3/",
+      "https://github.com/prosysscience/PySCFabSim-release",
+      "https://github.com/kwoo-lee/SMAT2022/blob/main/README.md"
+    ]
+  },
+  {
+    "title_ko": "교대근무 피로와 작업 오류",
+    "common": "factory-sim",
+    "question": "Question: How should a factory simulator model operator fatigue without treating every worker or hour as equally productive? Cover (1) shift length, break, task exposure, recovery and information known to the scheduler without private health inference; (2) fatigue accumulation and recovery, exposure-dependent error hazard and labor-cost equations; (3) reported shift-related error and injury estimates, with evidence quality and transfer limits from healthcare or other industries; (4) public OSHA and NIOSH guidance, available shift-error datasets and validated model code; and (5) compare staffing plans under matched workload and test held-out shifts; reject universal multipliers that fail task-specific error calibration.",
+    "why": "잔업으로 늘어난 가용 인력이 품질과 안전에 미치는 역효과까지 반영할 필요가 있다.",
+    "seeds": [
+      "https://www.osha.gov/worker-fatigue",
+      "https://www.cdc.gov/niosh/fatigue/about/",
+      "https://www.cdc.gov/niosh/learning/safetyculturehc/module-2/9.html"
+    ]
+  },
+  {
+    "title_ko": "알람 폭주와 작업자의 처리 한계",
+    "common": "factory-sim",
+    "question": "Question: When does a technically accurate fault detector overload the operator with too many alarms to support safe action? Cover (1) alarm, event, acknowledgment, standing alarm, priority and operator-visible information at each instant; (2) alarm arrival/service queues, flood metrics, delay and missed-critical-alarm equations; (3) ISA and HSE guidance, reported alarm loads and response evidence with process-industry transfer limits; (4) public alarm-management examples, openly available alarm sequences or synthetic generators; and (5) replay matched fault cascades under grouped and ungrouped alarms and reject any scheme that hides critical alarms or increases response delay.",
+    "why": "AMS 탐지 건수보다 작업자가 제때 처리할 수 있는 중요 알람이 무엇인지 확인해야 한다.",
+    "seeds": [
+      "https://www.isa.org/standards-and-publications/isa-standards/isa-18-series-of-standards",
+      "https://www.hse.gov.uk/humanfactors/topics/alarm-management.htm"
+    ]
+  },
+  {
+    "title_ko": "연성 해석의 에너지 누설 검출",
+    "common": "common-engine",
+    "question": "Question: How can FMI co-simulation detect artificial energy creation at coupled solver boundaries during normal uninterrupted integration? Cover (1) power bonds, effort and flow variables, communication step and exchanged data available before the next step; (2) energy residual integration, normalized conservation error and adaptive communication-step equations; (3) published ECCO and related coupling accuracy/stability results and conditions on stiffness and feedback; (4) public FMI specification, reference cases and ECCO implementations or test examples; and (5) couple known thermal and mechanical conservation systems, refine communication steps and reject if residuals or state errors fail to converge.",
+    "why": "각 해석기가 정상 종료해도 연결 경계에서 비물리적인 에너지가 생길 수 있으므로 검증이 필요하다.",
+    "seeds": [
+      "https://fmi-standard.org/docs/3.0.2/",
+      "https://www.sintef.no/en/publications/publication/2365962/",
+      "https://arxiv.org/abs/1602.06434"
+    ]
+  },
+  {
+    "title_ko": "단위는 맞지만 물리량이 틀린 연결",
+    "common": "common-engine",
+    "question": "Question: How should the engine reject semantically incorrect unit connections even when their dimensions agree? Cover (1) quantity kind, absolute versus differential temperature, gauge versus absolute pressure, and metadata known before connection; (2) affine conversions, dimensional vectors, reference-state transformations and typed compatibility predicates; (3) reported interoperability failures or conformance coverage and conditions under which conversion tables transfer; (4) public QUDT ontology, NIST SI conversion guidance and FMI cross-check cases; and (5) build positive and negative fixtures for offsets, pressure reference and torque versus energy and reject any silent invalid conversion.",
+    "why": "단위 차원만 검사하면 절대온도나 압력 기준처럼 뜻이 다른 물리량을 연결하는 오류를 놓칠 수 있다.",
+    "seeds": [
+      "https://qudt.org/doc/2026/02/DOC_SCHEMA-QUDT.html",
+      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+      "https://github.com/modelica/fmi-cross-check"
+    ]
+  },
+  {
+    "title_ko": "수치 해의 격자·시간 수렴 검증",
+    "common": "common-engine",
+    "question": "Question: How should a compact or spatial solver demonstrate numerical convergence separately from agreement with physical measurements? Cover (1) code verification, solution verification, discretization scale and information available before calibration; (2) manufactured solutions, Richardson extrapolation, observed order and grid convergence index equations; (3) reported convergence orders and failures at discontinuities or boundaries with applicability to lumped and spatial models; (4) public NASA verification tutorials and canonical reproducible test equations or solver code; and (5) freeze coefficients, refine mesh and time independently and reject claimed numerical accuracy if error stagnates or observed order contradicts the scheme.",
+    "why": "실측값에 우연히 맞춘 모델과 수치 오차가 통제된 모델을 구별해야 한다.",
+    "seeds": [
+      "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html",
+      "https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html"
+    ]
+  },
+  {
+    "title_ko": "물성치 외삽과 상변화 경계",
+    "common": "common-engine",
+    "question": "Question: When must the common engine refuse a property lookup rather than extrapolate a convenient correlation across a phase boundary? Cover (1) fluid identity, phase, thermodynamic state, reference conventions and validity metadata known before solving; (2) equations of state, phase equilibrium, mixture quality and thermodynamic consistency residuals; (3) published property uncertainties and operating ranges by fluid and phase, distinguishing reference formulations from approximate tables; (4) public CoolProp code and reference database documentation with access and licensing distinctions; and (5) sweep a predefined temperature-pressure grid across saturation and critical regions and reject silent extrapolation, inconsistent derivatives or negative physical properties outside allowed regimes.",
+    "why": "물성치 표가 적용 범위를 벗어났는데도 그럴듯한 온도와 압력 결과를 내는 문제를 막기 위해 필요하다.",
+    "seeds": [
+      "https://coolprop.org/contents",
+      "https://www.nist.gov/programs-projects/reference-fluid-thermodynamic-and-transport-properties-database-refprop"
+    ]
+  },
+  {
+    "title_ko": "세정 후 자연산화와 공정 지연",
+    "common": "semiconductor-processes",
+    "question": "Question: How should a wafer retain a time-dependent surface state between cleaning and the next process rather than being permanently clean? Cover (1) native oxide thickness, termination, ambient exposure and timestamps known at dispatch; (2) initial oxidation kinetics, saturation or logarithmic growth and surface-state update equations; (3) measured growth rates and their dependence on surface preparation, humidity, temperature and ambient chemistry; (4) publicly accessible thickness-time plots or data and code, with missing raw measurements noted; and (5) fit one exposure condition, predict held-out exposure and reject the model if it misses thickness or the direction of ambient dependence.",
+    "why": "공정 사이 대기가 표면 상태를 변화시키므로 세정 완료 여부만으로 후속 공정 적합성을 판단할 수 없다.",
+    "seeds": [
+      "https://www.ieice.org/publications/search/summary.php?id=e75-c_7_764&lang=en&tbl=info_eng",
+      "https://www.sciencedirect.com/science/article/pii/S0169433202009236",
+      "https://tohoku.repo.nii.ac.jp/record/47715/files/JApplPhys_79_4373.pdf"
+    ]
+  },
+  {
+    "title_ko": "플라즈마 챔버 시즈닝과 첫 장 효과",
+    "common": "semiconductor-processes",
+    "question": "Question: How can a compact plasma-process model retain chamber wall history and predict first-wafer effects after cleaning or recipe changes? Cover (1) wall state, chamber clean, seasoning, processed wafer history and observables available before the next lot; (2) wall coverage deposition/removal balance and etch response or transient relaxation equations; (3) reported seasoning-dependent etch or plasma variations with gas chemistry and chamber-specific transfer limits; (4) public chamber-conditioning experiments, sequence plots and any available source code or raw data; and (5) train on one clean-to-steady sequence and predict independent recipe-switch sequences; reject a memoryless model if systematic first-wafer residuals remain.",
+    "why": "식각 레시피가 같아도 직전 챔버 이력에 따라 결과가 달라지는 현상을 반영해야 한다.",
+    "seeds": [
+      "https://cpseg.eecs.umich.edu/pub/articles/jvsta_26_498_2008.pdf",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0040609006011965"
+    ]
+  },
+  {
+    "title_ko": "웨이퍼·패키지 열변형 이력",
+    "common": "semiconductor-processes",
+    "question": "Question: What reduced thermo-mechanical model predicts wafer or package warpage across heating and cooling, including residual curvature? Cover (1) layer thickness, stress-free temperature, material history and measured curvature available before each step; (2) laminate force and moment balance, thermal-expansion mismatch, viscoelastic relaxation and curvature equations; (3) reported warpage values and temperature-dependent material parameters with geometry and package transfer limits; (4) public warpage-temperature experiments, digitizable curves and finite-element reference cases; and (5) fit heating data, predict withheld cooling and thickness variants and reject the model if curvature sign, hysteresis or handling-clearance limits are missed.",
+    "why": "열 이력을 반영한 변형 예측이 없으면 후공정의 이송·정렬 실패를 물리적으로 설명하기 어렵다.",
+    "seeds": [
+      "https://www.frontiersin.org/journals/electronics/articles/10.3389/felec.2024.1515860/full",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304058/"
+    ]
+  },
+  {
+    "title_ko": "최종검사 합격품의 잠재 수명 불량",
+    "common": "semiconductor-processes",
+    "question": "Question: How should passed packages retain latent reliability risk from assembly damage instead of equating electrical pass with lifetime quality? Cover (1) initial pass, latent damage, thermal-cycle failure, censoring and information available at shipment; (2) Coffin-Manson or competing-risk acceleration equations and conditional survival given pass; (3) reported failure cycles and acceleration exponents with material, package, temperature range and mechanism limits; (4) public NASA package reliability reports, failure-time tables and any open reliability datasets; and (5) calibrate on one stress condition and predict a lower-stress holdout; reject acceleration laws that change failure mechanism or miss survival intervals.",
+    "why": "최종검사 합격률과 출하 이후 신뢰성을 분리해야 공정 선택의 장기 비용을 평가할 수 있다.",
+    "seeds": [
+      "https://ntrs.nasa.gov/citations/20130010581",
+      "https://www.sciencedirect.com/science/article/pii/S0026271403004268"
+    ]
+  },
+  {
+    "title_ko": "금속 적층 제조의 잔류응력과 변형",
+    "common": "manufacturing-processes",
+    "question": "Question: What compact layerwise thermo-mechanical model can predict residual stress and part distortion in laser powder-bed fusion? Cover (1) scan history, layer geometry, material properties and measurements known before each layer; (2) moving heat-source or inherent-strain approximations, thermal balance and equilibrium equations; (3) reported error and speed of reduced models against measured stress, strain and displacement, with geometry and alloy transfer limits; (4) public AM-Bench 2022 measurement files and reference challenge definitions; and (5) calibrate on one specimen, blind-predict another geometry and reject if stress or deflection errors exceed declared measurement-aware tolerances.",
+    "why": "다른 제조 산업에서도 축약 물리 모델이 실측 잔류응력과 형상 오차를 예측하는지 시험할 수 있다.",
+    "seeds": [
+      "https://www.nist.gov/ambench/direct-am-bench-data-links-and-referencing-guidance",
+      "https://www.nist.gov/ambench/am-bench-2022-challenge-problems-and-measurement-results",
+      "https://catalog.data.gov/dataset/am-bench-2022-residual-elastic-strain-residual-stress-and-part-deflection-measurements-for"
+    ]
+  },
+  {
+    "title_ko": "식품 열처리 냉점과 누적 치사율",
+    "common": "manufacturing-processes",
+    "question": "Question: How can a simulator represent food thermal processing with a moving or uncertain cold spot without implying that simulation alone authorizes a safe process? Cover (1) product temperature versus vessel temperature, cold spot, target organism and sensor data at decision time; (2) heat conduction or convection equations and cumulative D, z and F-value lethality definitions; (3) published heat-penetration and inactivation ranges, their product and organism dependence, and regulatory validation limits; (4) public FDA technical guidance, experimental temperature histories or accessible digitizable studies; and (5) predict independently measured cold-spot histories and reject any model that overestimates lethality beyond uncertainty; distinguish engineering tests from actual process approval.",
+    "why": "안전 한계가 있는 제조 공정에서 평균 온도만으로 충분한 처리가 됐다고 판단하는 오류를 검증하기 위해 필요하다.",
+    "seeds": [
+      "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f",
+      "https://www.fda.gov/files/food/published/Kinetics-of-Microbial-Inactivation-for-Alternative-Food-Processing-Technologies.pdf"
+    ]
+  },
+  {
+    "title_ko": "전지 초기 활성화와 후속 수명",
+    "common": "manufacturing-processes",
+    "question": "Question: Can a reduced battery formation model capture the tradeoff between formation time, early indicators and later cell lifetime? Cover (1) formation protocol, initial capacity, irreversible loss, temperature and observations known before grading; (2) charge and energy integrals, compact SEI-growth and degradation equations; (3) reported formation durations and subsequent lifetime effects with chemistry, temperature and test-protocol limits; (4) public Battery Data Commons and Sandia fast-formation datasets, with license and measured variables checked; and (5) train on selected formation protocols and blind-predict lifetime distributions for unseen protocols; reject gains that vanish at equal quality and safety criteria.",
+    "why": "전극 제조 이후 활성화 공정의 생산능력과 제품 수명이 서로 연결되도록 하기 위해 필요하다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S2542435124003532",
+      "https://batterydatacommons.org/find-data/?category=performance",
+      "https://www.sandia.gov/raiice/2026/09/29/battery-test-data-fast-formation-study/"
+    ]
+  },
+  {
+    "title_ko": "측정 불확도와 합격 가드밴드",
+    "common": "quality-metrology-maintenance",
+    "question": "Question: How should inspection convert uncertain measurements near specification limits into accept, reject or indeterminate decisions? Cover (1) true value, measurement result, specification, uncertainty and information available before disposition; (2) JCGM conformity probabilities, consumer and producer risk, guard-band and cost equations; (3) published decision rules and quantified risk examples with distribution and calibration assumptions; (4) public JCGM guides, worked examples and open implementations if available; and (5) simulate known near-limit populations and verify nominal risk and yield; reject rules that silently exceed agreed consumer risk.",
+    "why": "계측 오차가 있는 경계 제품의 합격 판정을 수율과 고객 위험 관점에서 일관되게 계산해야 한다.",
+    "seeds": [
+      "https://www.bipm.org/en/doi/10.59161/JCGM106-2012",
+      "https://www.bipm.org/en/web/guest/publications/guides"
+    ]
+  },
+  {
+    "title_ko": "측정기·작업자 간 반복재현성",
+    "common": "quality-metrology-maintenance",
+    "question": "Question: How can a simulator distinguish actual process variation from gauge repeatability and operator-to-operator reproducibility? Cover (1) part, operator, instrument, replicate, measurement order and calibration data available before inspection; (2) crossed or nested random-effects ANOVA, variance components, percent gauge R&R and uncertainty equations; (3) reported gauge-study acceptance conventions and limitations for destructive measurement and nonconstant error; (4) public NIST gauge-study examples, ASQ definitions and downloadable worked data or code; and (5) recover known variance components from blinded synthetic and real repeat studies and reject designs confounding part and operator effects.",
+    "why": "측정기의 차이를 공정 이상으로 잘못 진단하면 AMS가 불필요한 정비와 조정을 추천할 수 있다.",
+    "seeds": [
+      "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+      "https://asq.org/quality-resources/gage-repeatability"
+    ]
+  },
+  {
+    "title_ko": "예방정비로 절단된 고장 데이터의 평가",
+    "common": "quality-metrology-maintenance",
+    "question": "Question: How should prognostic algorithms be evaluated when preventive intervention removes high-risk assets before observed failure? Cover (1) failure, intervention, informative censoring, prediction time and maintenance information then available; (2) survival likelihood, inverse-probability-of-censoring weights and time-dependent calibration or Brier-score equations; (3) reported prediction and censoring sensitivity, separating synthetic run-to-failure benchmarks from operational fleets; (4) public NASA or PHM prognostic datasets, including N-CMAPSS and known limitations of censoring labels; and (5) impose logged intervention policies on complete benchmark trajectories and compare corrected estimates to hidden full-data truth; reject complete-case scoring if rankings reverse.",
+    "why": "정비 때문에 고장이 관측되지 않는 설비를 정상 표본으로 간주해 예지 모델을 과대평가하지 않도록 해야 한다.",
+    "seeds": [
+      "https://www.mdpi.com/2306-5729/6/1/5",
+      "https://data.phmsociety.org/nasa/"
+    ]
+  },
+  {
+    "title_ko": "자기상관이 있는 공정의 관리도",
+    "common": "quality-metrology-maintenance",
+    "question": "Question: When do conventional control charts misfire on autocorrelated factory signals and what should replace them? Cover (1) sampling interval, in-control baseline, serial correlation and data known at alarm time; (2) AR or state-space residual models, EWMA and CUSUM recursions and average run length equations; (3) reported false-alarm and detection-delay results by autocorrelation strength, shift size and estimation error; (4) public NIST comparison studies, ISO guidance and accessible time series or reproducible generators; and (5) freeze the baseline model, compare false alarms and detection delay on held-out correlated streams and reject nominal limits that fail their in-control calibration.",
+    "why": "센서가 연속적으로 비슷한 값을 내는 공정에서 허위 경보가 늘어나는 원인을 분리하기 위해 필요하다.",
+    "seeds": [
+      "https://www.nist.gov/publications/comparisons-control-charts-autocorrelated-data",
+      "https://www.iteh.us/catalog/standards/iso/464070b6-00be-4159-8463-705bc35a9d50/iso-7870-9-2020"
+    ]
+  },
+  {
+    "title_ko": "재이용수 오염 축적과 막 성능",
+    "common": "environment-energy",
+    "question": "Question: How should a semiconductor water-reuse loop balance freshwater savings against contaminant accumulation and treatment capacity? Cover (1) freshwater intake, recovery, reject, contaminant species, membrane state and quality data at routing time; (2) water and solute mass balances, rejection and fouling equations and water-quality constraints; (3) reported pilot recovery, residual contaminants and energy or cost values, with feedwater and membrane transfer limits; (4) public pilot-study tables, industrial case reports and raw data availability, distinguishing request-only data; and (5) replay feedwater spikes and reduced rejection against measured concentrations; reject savings that violate water quality or mass conservation.",
+    "why": "재이용률을 높여도 오염물 축적이나 막 성능 저하가 발생할 수 있어 물 수지와 품질을 함께 계산해야 한다.",
+    "seeds": [
+      "https://www.sciencedirect.com/science/article/pii/S0011916425005910",
+      "https://www.xylem.com/ko-kr/resources/blog-posts/making-waves/liquid-assets-boosting-semiconductor-industry-resilience/",
+      "https://www.sciencedirect.com/science/article/pii/S2214714426000395"
+    ]
+  },
+  {
+    "title_ko": "전력 피크요금과 생산 스케줄",
+    "common": "environment-energy",
+    "question": "Question: How should a short factory simulation account for demand charges that depend on monthly metered peak power? Cover (1) energy rate, demand window, billing-period maximum, ratchet and past peak known when scheduling; (2) interval-average power, incremental peak charge and tariff bill equations including carry-in state; (3) reported industrial tariff structures and demand-window examples with geographical and contract transfer limits; (4) public OpenEI utility rates and SAM billing implementation or worked examples; and (5) reproduce a full billing cycle with a known tariff then compare short-window incremental costs; reject any accounting that rewards shifting the same peak outside the run.",
+    "why": "전력 사용량이 같아도 순간 부하 집중으로 요금이 달라지는 실제 원가 구조를 반영해야 한다.",
+    "seeds": [
+      "https://samrepo.nlr.gov/help/electricity_rates.html",
+      "https://apps.openei.org/services/doc/rest/util_rates/",
+      "https://www.eia.gov/tools/faqs/faq.php?id=20&t%3B=3"
+    ]
+  },
+  {
+    "title_ko": "시간별 전력 탄소계수의 선택",
+    "common": "environment-energy",
+    "question": "Question: Can a production schedule that reduces energy cost increase carbon emissions, depending on the emissions factor used? Cover (1) location-based average, short-run and long-run marginal factors, time zone and forecast availability at scheduling; (2) energy-weighted accounting and incremental avoided-emission equations, separating attributional and consequential metrics; (3) reported hourly variation and differences among factors, with grid-region and scenario transfer limits; (4) public eGRID data and Cambium hourly scenario files, clearly distinguishing modeled futures from actuals; and (5) score identical load-shift traces under frozen factors and withheld periods and reject universal carbon-saving claims when the appropriate metric reverses.",
+    "why": "전기료 절감과 탄소 배출 감소를 같은 효과로 오인하지 않도록 하기 위해 필요하다.",
+    "seeds": [
+      "https://www.epa.gov/egrid/summary-data",
+      "https://scenarioviewer.nlr.gov/",
+      "https://data.nlr.gov/submissions/289"
+    ]
+  },
+  {
+    "title_ko": "온톨로지 제약 위반의 적재 전 차단",
+    "common": "knowledge-retrieval",
+    "question": "Question: Which ontology constraints should be enforced before graph publication rather than left to open-world inference? Cover (1) TBox, RBox, ABox, closed-world validation scope, entailment regime and schema version available at ingest; (2) SHACL cardinality, datatype and path predicates, plus violation precision and recall equations; (3) published conformance coverage and performance under inference, with limits on transferring small test suites to production graphs; (4) W3C SHACL specification, pySHACL and publicly available test cases; and (5) mutate valid graph fixtures with wrong units, orphan links and conflicting cardinalities and reject validators that miss known violations or block valid optional data.",
+    "why": "그래프에 자료가 들어갔다는 사실과 자료가 의미·구조 제약을 충족한다는 사실을 구별해야 한다.",
+    "seeds": [
+      "https://www.w3.org/TR/shacl/",
+      "https://github.com/rdflib/pyshacl"
+    ]
+  },
+  {
+    "title_ko": "온톨로지 정렬의 논리 충돌과 버전",
+    "common": "knowledge-retrieval",
+    "question": "Question: How can separately curated manufacturing ontologies be aligned without turning approximate or obsolete mappings into false logical equivalences? Cover (1) class and relation identity, mapping predicate, provenance, confidence and version visible before merging; (2) alignment precision/recall, coherence checks, conflict detection and confidence calibration equations; (3) reported OAEI performance by relation type and domain, with transfer limits from biomedical and general benchmarks; (4) public OAEI 2025 tracks, SSSOM specification and accessible mapping tools; and (5) merge withheld ontology versions containing deliberately conflicting equivalences and reject any method that creates unintended unsatisfiable classes or hides provenance.",
+    "why": "서로 다른 산업의 용어를 연결할 때 비슷한 뜻을 완전한 동치로 바꾸어 잘못된 추론을 만들지 않도록 해야 한다.",
+    "seeds": [
+      "https://oaei.ontologymatching.org/2025/results/",
+      "https://doi.org/10.1093/database/baac035"
+    ]
+  },
+  {
+    "title_ko": "검색 자료의 비신뢰 지시 격리",
+    "common": "knowledge-retrieval",
+    "question": "Question: How should a research knowledge base preserve useful retrieved evidence while preventing untrusted document instructions from controlling the research agent? Cover (1) trusted policy, document data, tool authorization and provenance available at query time; (2) capability boundaries, allow/deny predicates, benign task utility and unsafe-action rate equations; (3) reported AgentDojo and related defense performance with limitations for read-only versus tool-enabled agents; (4) public AgentDojo evaluation artifacts and OWASP risk guidance; and (5) run isolated synthetic adversarial document fixtures with harmless dummy tools and reject a defense if it permits unauthorized actions or destroys normal evidence retrieval utility.",
+    "why": "외부 연구 자료와 개발 기록을 읽는 비서가 문서 속 지시를 실행 권한으로 오인하지 않게 해야 한다.",
+    "seeds": [
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html",
+      "https://genai.owasp.org/llm2026/llm012026-prompt-injection/"
+    ]
+  },
+  {
+    "title_ko": "게임 숙련의 실제 작업 전이",
+    "common": "game-design",
+    "question": "Question: Does success in the factory game transfer to novel troubleshooting tasks, or does the player merely learn the game's scoring shortcuts? Cover (1) near and far transfer, fidelity, prior skill, baseline and information available before a decision; (2) randomized pre/post and delayed-retention designs, standardized effect size and transfer-regret equations; (3) reported serious-game and troubleshooting-training effects by prior skill and fidelity, with industry transfer limits; (4) public study materials, meta-analysis data where accessible and reproducible task designs; and (5) compare matched training time across game and conventional instruction on blinded novel scenarios and reject transfer claims if only familiar-map scores improve.",
+    "why": "게임에서 높은 점수를 얻는 능력과 실제 공장 문제를 해결하는 능력이 같은지 확인해야 한다.",
+    "seeds": [
+      "https://pubmed.ncbi.nlm.nih.gov/35815520/",
+      "https://doi.org/10.1037/a0031311"
+    ]
+  },
+  {
+    "title_ko": "색상에 의존하지 않는 상태판",
+    "common": "game-design",
+    "question": "Question: How should a dense factory map communicate machine, inventory and alarm states when players cannot reliably distinguish status colors? Cover (1) status semantics, luminance contrast, redundant cues, visual task and information shown at decision time; (2) contrast-ratio equations, confusion matrices, error and task-completion metrics; (3) WCAG and Xbox accessibility criteria and reported task-performance evidence, with transfer limits from web interfaces to moving game maps; (4) public WCAG criteria, Xbox guidelines, accessibility simulators and test assets if available; and (5) compare color-only and redundant icon/text encodings in randomized identification and response tasks with affected users; reject if critical states remain confused.",
+    "why": "상태판 색상만으로 설비 정상·주의·위험을 전달할 때 발생하는 접근성 문제를 줄이기 위해 필요하다.",
+    "seeds": [
+      "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color",
+      "https://learn.microsoft.com/gaming/accessibility/guidelines",
+      "https://www.section508.gov/create/making-color-usage-accessible/"
+    ]
+  },
+  {
+    "title_ko": "자동 권고에 대한 플레이어 과신",
+    "common": "game-design",
+    "question": "Question: How should a game expose fallible AMS recommendations so players learn when to override them instead of blindly following advice? Cover (1) advice, independent judgment, correct override, information and uncertainty visible before player action; (2) appropriate-reliance rates, human-alone versus AI-alone versus combined expected loss and time-cost equations; (3) reported cognitive-forcing and second-opinion effects with participant expertise and task transfer limits; (4) public experiment protocols, available datasets and reproducible advice-error fixtures; and (5) randomize advice timing and explanation formats with identical injected errors and reject an interface if it improves speed while worsening costly wrong-advice acceptance.",
+    "why": "권고 자체의 정확도와 별개로 사용자가 틀린 권고를 거부할 수 있는지 평가해야 한다.",
+    "seeds": [
+      "https://www.iis.seas.harvard.edu/papers/2021/bucinca2021trust.shtml",
+      "https://doi.org/10.1145%2F3653708",
+      "https://doi.org/10.1038/s41562-024-02024-1"
+    ]
+  },
+  {
+    "title_ko": "불안정한 회귀시험과 재실행 판정",
+    "common": "development-management",
+    "question": "Question: How should VCCA distinguish nondeterministic test failures from genuine regressions without treating rerun-until-green as evidence of correctness? Cover (1) flaky test, unchanged revision, order/environment dependence and evidence available at adoption time; (2) binomial failure-rate intervals, rerun detection probability and false-green/false-red cost equations; (3) reported flaky-test prevalence and detection results with language and CI transfer limits; (4) public IDoFT dataset and iDFlakies tools with applicability to Node, Python and simulator tests checked; and (5) inject order dependence and real deterministic regressions, blind the adjudicator and reject a rerun policy that increases false adoption beyond tolerance.",
+    "why": "시험 결과의 우연한 통과를 실제 결함 수정으로 착각하지 않기 위해 필요하다.",
+    "seeds": [
+      "https://ieeexplore.ieee.org/abstract/document/8730188/",
+      "https://mir.cs.illinois.edu/winglam/software.html"
+    ]
+  },
+  {
+    "title_ko": "독립 재빌드와 산출물 출처 검증",
+    "common": "development-management",
+    "question": "Question: How can a development record prove that a deployed simulator artifact actually corresponds to the reviewed source and build inputs? Cover (1) source digest, artifact digest, dependency, builder identity and attestations visible before deployment; (2) cryptographic digest equality, provenance verification predicates and reproducibility-rate equations; (3) reported rebuild mismatch causes and SLSA assurance requirements, distinguishing reproducibility from trust; (4) public reproducible-builds documentation, SLSA provenance schema and independent rebuild tooling; and (5) build the same pinned revision in two isolated environments and vary timestamps, dependency versions and paths; reject provenance claims that cannot detect a changed input or unexplained artifact mismatch.",
+    "why": "검토한 소스와 실제 실행한 산출물이 동일한 계보를 갖는지 독립적으로 검증해야 한다.",
+    "seeds": [
+      "https://reproducible-builds.org/docs/definition/",
+      "https://slsa.dev/spec/v1.2/build-provenance",
+      "https://slsa.dev/spec/v1.2/faq"
+    ]
+  },
+  {
+    "title_ko": "코딩 에이전트의 신선한 회귀 벤치마크",
+    "common": "development-management",
+    "question": "Question: How should a solo developer benchmark agent-assisted repository changes without contamination or tests that reward a known patch rather than correctness? Cover (1) task creation date, allowed context, hidden tests, scaffold, human effort and information available before execution; (2) pass-at-k, cost per accepted change, regression escape rate and uncertainty equations; (3) reported 2025-2026 benchmark contamination and scaffold effects, with transfer limits from public Python issues to mixed TypeScript and physics work; (4) public SWE-rebench tasks, benchmark reviews and mutation methodology with license checks; and (5) construct sealed post-cutoff tasks and independently adjudicate alternative valid fixes; reject rankings that depend on leaked patches or overly narrow tests.",
+    "why": "모델이나 에이전트를 교체할 때 공개 점수보다 우리 저장소에서의 실제 수정 품질과 비용을 비교할 수 있어야 한다.",
+    "seeds": [
+      "https://proceedings.neurips.cc/paper_files/paper/2025/hash/21bec6ace947b1b58967b945c8ac0f10-Abstract-Datasets_and_Benchmarks_Track.html",
+      "https://epoch.ai/benchmarks/swe-bench-verified/review",
+      "https://www.microsoft.com/en-us/research/publication/saving-swe-bench-a-benchmark-mutation-approach-for-realistic-agent-evaluation/?lang=fr-ca"
+    ]
+  }
+]
