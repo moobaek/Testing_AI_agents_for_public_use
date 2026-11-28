@@ -9,7 +9,7 @@
 
 - 조사 기준일: 2026-11-29
 - 관점: 회의론자. 표준 방법이 실패하는 조건, 음성·무효 결과, 복제·전이 실패, 숨은 가정, 반대 결론이 성립하는 조건만 다룬다.
-- 범위: 자동차 부품 입고·공장 간 운송·조립 라인의 보완재(BOM) 동시 가용성. 기존 일반 조사 파일인 \`research-loop/results/Q132/webgpt.md\`의 U1/U2 예시, 일반 방법론 설명, 기존 출처 목록은 반복하지 않는다. 여기서는 새로 확인한 반대 증거와 그 적용 한계를 추가한다.
+- 범위: 자동차 부품 입고·공장 간 운송·조립 라인의 보완재(BOM) 동시 가용성. 기존 일반 조사 파일인 `research-loop/results/Q132/webgpt.md`의 U1/U2 예시, 일반 방법론 설명, 기존 출처 목록은 반복하지 않는다. 여기서는 새로 확인한 반대 증거와 그 적용 한계를 추가한다.
 
 ## 0. 판정 요약
 
@@ -149,7 +149,7 @@ SS_i=z_\alpha\sigma_{L,i}
 
 문제는 이 단순화가 예측 오차를 독립으로 취급한다는 점이다. Prak, Teunter & Syntetos (2017)는 예측된 수요에서 리드타임 수요 분산을 계산할 때 기간별 예측 오차가 양의 상관을 가질 수 있음을 보였다. 단순히 한 기간 분산에 리드타임을 곱하는 전통적 절차는 안전재고를 최대 30% 낮게 계산하고 목표 서비스 수준보다 최대 10%p 낮은 결과를 낼 수 있었다. 이 논문은 일정 리드타임·정상 수준 주위의 stationary i.i.d. 수요를 다루므로, 자동차 수요에 그대로 적용할 수 있는 수치는 아니다. 다만 ‘평균 소비율로 계산한 coverage가 충분하다’는 주장을 약화시키는 근거다. https://doi.org/10.1016/j.ejor.2016.06.035
 
-Babai et al. (2022)는 리드타임 수요 분산을 추정하는 방법을 수요 자기상관과 stochastic lead time 조건에서 비교했다. 개별 기간의 예측오차 분산을 단순 합산하는 방식은 높은 양의 자기상관과 확률적 리드타임에서 가장 부정확할 수 있었고, 재고 비용과 서비스 수준을 악화시켰다. 높은 음의 자기상관에서는 상대적 순위가 달라지는 예외도 보고했다. 즉, 분산 추정 방법의 우열도 수요의 상관 구조에 따라 바뀐다. https://doi.org/10.1016/j.ejor.2021.10.026
+Babai et al. (2022)는 리드타임 수요 분산을 추정하는 방법을 수요 자기상관과 stochastic lead time 조건에서 비교했다. 개별 기간의 예측오차 분산을 단순 합산하는 방식은 높은 양의 자기상관과 확률적 리드타임에서 가장 부정확할 수 있었고, 재고 비용과 서비스 수준을 악화시켰다. 높은 음의 자기상관에서는 상대적 순위가 달라지는 예외도 보고했다. 즉, 분산 추정 방법의 우열도 수요의 상관 구조에 따라 바뀐다. https://doi.org/10.1016/j.ejor.2021.04.017
 
 일반식으로 보면
 
@@ -169,7 +169,7 @@ Babai et al. (2022)는 리드타임 수요 분산을 추정하는 방법을 수�
 
 Zhou & Viswanathan (2011)은 service-parts 재고에서 bootstrap 방식이 긴 수요 이력의 생성 데이터에서 parametric 방식보다 나은 결과를 보일 수 있다고 보고했다. 그러나 Hasni et al. (2019)은 더 넓은 수요 분포·리드타임·파라미터 조건과 7,000 SKU의 경험 자료로 비교를 확장했고, 높은 간헐성과 짧은 리드타임에서는 SBA(parametric)가 VZ bootstrap보다 나은 결과를 보였다. 앞선 결과의 우위가 제한된 통제 변수·분포 가정에 의존할 수 있다는 복제·확장 결과다. 이것은 SCF 자체의 직접 복제 실패는 아니지만, SCF 분모에 넣는 수요 예측 방법도 데이터 조건에 따라 우열이 바뀐다는 뜻이다. https://doi.org/10.1016/j.ijpe.2010.12.020 ; https://doi.org/10.1016/j.ijpe.2018.03.001
 
-Gonçalves, Cortez, Carvalho & Frazão (2020)의 안전재고 문헌 리뷰는 95개 연구를 검토하면서, 대규모 다품목 공급망에 대한 실제 산업 적용·데이터 품질·현장 검증이 여전히 부족하다고 지적한다. 이 리뷰는 안전재고 방법의 검토이지 SCF와 KCF의 비교는 아니다. 그러나 수식이 있는 재고 정책을 자동차 현장에 그대로 옮기기 전에 실제 데이터에서 검증해야 한다는 근거다. https://doi.org/10.1016/j.orp.2020.100164
+Gonçalves, Carvalho & Cortez (2020)의 안전재고 문헌 리뷰는 1977~2019년 95개 연구를 검토했다. 그중 62개(65%)는 실제 사례나 산업 적용을 보고하지 않았고, 방법론의 88%는 분석/최적화, 6%는 시뮬레이션, 6%는 하이브리드였다. 자동차 산업의 실증 연구는 6편이었으며, 그중 60%가 다제품 모델을 사용했다. 이 리뷰는 안전재고 방법의 검토이지 SCF와 KCF의 비교는 아니다. 그러나 수식이 있는 재고 정책을 자동차 현장에 그대로 옮기기 전에 다제품 실제 데이터와 시뮬레이션으로 검증해야 한다는 근거다. https://doi.org/10.1016/j.orp.2020.100164
 
 ### 2.4 단기 수요를 쓰는 SCF 유사 규칙은 성공했지만, 문제 구조가 다르다
 
@@ -232,7 +232,7 @@ Huang (2014)은 다제품·다부품 periodic-review ATO에서 FCFS 이외의 �
 
 - 재고/단기 수요 비율을 사용하는 SNR은 한 창고 현장에서 0-pick을 낮췄다. https://doi.org/10.1016/j.ejor.2013.12.045
 - forward-coverage target은 비정상·계절 수요 전환에서 서비스 수준을 악화시킬 수 있다. https://doi.org/10.1111/poms.12283
-- forecast parameter uncertainty와 lead-time demand variance를 무시하면 안전재고·서비스 수준이 과소 산정될 수 있다. https://doi.org/10.1016/j.ejor.2016.06.035 ; https://doi.org/10.1016/j.ejor.2021.10.026
+- forecast parameter uncertainty와 lead-time demand variance를 무시하면 안전재고·서비스 수준이 과소 산정될 수 있다. https://doi.org/10.1016/j.ejor.2016.06.035 ; https://doi.org/10.1016/j.ejor.2021.04.017
 - 자동차 현장에서는 order-independent와 order-dependent 부품 공급 전략이 함께 쓰이며, 하나의 공급 규칙만으로 모든 부품을 처리하지 않는다. https://doi.org/10.1080/21693277.2023.2200808
 - 키트 준비 오류와 부품 부족은 실제 사례에서 발생하며, 공통 부족이 여러 키트에 영향을 줄 수 있다. https://doi.org/10.1080/00207543.2020.1785035
 
@@ -265,7 +265,7 @@ Huang (2014)은 다제품·다부품 periodic-review ATO에서 FCFS 이외의 �
 
 2. **공유 부품을 여러 오더에 중복 배정**: 같은 공통 부품 수량을 각 오더의 K_j 계산에 모두 포함하면 가상 키트 수가 실제보다 커진다. 실제 배분 문제는 모든 오더가 같은 재고를 경쟁하는 제약 문제다. https://doi.org/10.1016/j.ejor.2020.03.016
 
-3. **탐욕적 1단계 완성 점수의 교착**: 각 후보 운송이 개별적으로는 키트를 완성하지 못하지만 두 운송을 함께 수행하면 키트가 완성되는 상황에서, 단일 행동의 \u0394K가 모두 0이면 단순 greedy KCF는 첫 번째 부분 보충을 선택하지 못할 수 있다. 이는 문헌의 실측 결과가 아니라 점수 정의에서 발생하는 구조적 반례다. 후보 행동을 트럭 1대의 적재·경로 전체로 평가하거나 여러 의사결정 단계의 조합을 고려해야 한다.
+3. **탐욕적 1단계 완성 점수의 교착**: 각 후보 운송이 개별적으로는 키트를 완성하지 못하지만 두 운송을 함께 수행하면 키트가 완성되는 상황에서, 단일 행동의 ΔK가 모두 0이면 단순 greedy KCF는 첫 번째 부분 보충을 선택하지 못할 수 있다. 이는 문헌의 실측 결과가 아니라 점수 정의에서 발생하는 구조적 반례다. 후보 행동을 트럭 1대의 적재·경로 전체로 평가하거나 여러 의사결정 단계의 조합을 고려해야 한다.
 
 4. **수량보다 키트 개수만 세기**: 1개짜리 저우선순위 오더를 완성하는 행동과 다수의 긴급 오더를 준비시키는 행동을 동일하게 취급할 수 있다. Huang (2014)은 제품별 서비스 우선순위가 ATO 배분 결과를 바꿀 수 있음을 보였다. https://doi.org/10.1007/s10479-014-1629-z
 
@@ -413,43 +413,43 @@ d_s=C_{stop}(B1,s)-C_{stop}(B3,s)
 3. Prak, D., Teunter, R., & Syntetos, A. A. (2017). “On the calculation of safety stocks when demand is forecasted.” *European Journal of Operational Research*, 256(2), 454–461. https://doi.org/10.1016/j.ejor.2016.06.035  
    공개 accepted manuscript: https://orca.cardiff.ac.uk/id/eprint/92130/
 
-4. Babai, M. Z., Dai, Y., Li, Y., Syntetos, A. A., & Wang, J. (2022). “Forecasting of lead-time demand variance: Implications for safety stock calculations.” *European Journal of Operational Research*. https://doi.org/10.1016/j.ejor.2021.10.026
+4. Babai, M. Z., Dai, Y., Li, Y., Syntetos, A. A., & Wang, J. (2022). “Forecasting of lead-time demand variance: Implications for safety stock calculations.” *European Journal of Operational Research*. https://doi.org/10.1016/j.ejor.2021.04.017
 
 5. Hasni, M., Babai, M. Z., Aguir, M. S., & Jemai, Z. (2019). “An investigation on bootstrapping forecasting methods for intermittent demands.” *International Journal of Production Economics*, 209, 20–29. https://doi.org/10.1016/j.ijpe.2018.03.001
 
-6. Gonçalves, J. N. C., Cortez, P., Carvalho, M. S., & Frazão, N. M. (2020). “Operations research models and methods for safety stock determination: A review.” *Operations Research Perspectives*, 7, 100164. https://doi.org/10.1016/j.orp.2020.100164
+7. Gonçalves, J. N. C., Carvalho, M. S., & Cortez, P. (2020). “Operations research models and methods for safety stock determination: A review.” *Operations Research Perspectives*, 7, 100164. https://doi.org/10.1016/j.orp.2020.100164
 
-7. Ostermeier, F. F., Jaehnert, J., & Deuse, J. (2023). “Joint modelling of the order-dependent parts supply strategies sequencing, kitting and batch supply for assembly lines: insights from industrial practice.” *Production & Manufacturing Research*, 11(1), Article 2200808. https://doi.org/10.1080/21693277.2023.2200808  
+8. Ostermeier, F. F., Jaehnert, J., & Deuse, J. (2023). “Joint modelling of the order-dependent parts supply strategies sequencing, kitting and batch supply for assembly lines: insights from industrial practice.” *Production & Manufacturing Research*, 11(1), Article 2200808. https://doi.org/10.1080/21693277.2023.2200808  
    공개 저장소 PDF: https://opus.lib.uts.edu.au/bitstream/10453/173020/2/Joint%20modelling%20of%20the%20order-dependent%20parts%20supply%20strategies%20sequencing%20%20kitting%20and%20batch%20supply%20for%20assembly%20lines%20%20insights%20from%20industrial%20pract.pdf
 
-8. Hanson, R. (2012). “In-plant materials supply: Supporting the choice between kitting and continuous supply.” PhD thesis, Chalmers University of Technology. https://publications.lib.chalmers.se/records/fulltext/155418.pdf
+9. Hanson, R. (2012). “In-plant materials supply: Supporting the choice between kitting and continuous supply.” PhD thesis, Chalmers University of Technology. https://publications.lib.chalmers.se/records/fulltext/155418.pdf
 
-9. Fager, P., Johansson, M. I., & Medbo, L. (2021). “Links between kit quality and kit preparation design.” *International Journal of Production Research*, 59(18), 5525–5539. https://doi.org/10.1080/00207543.2020.1785035
+10. Fager, P., Johansson, M. I., & Medbo, L. (2021). “Links between kit quality and kit preparation design.” *International Journal of Production Research*, 59(18), 5525–5539. https://doi.org/10.1080/00207543.2020.1785035
 
-10. Caputo, A. C., Pelagagge, P. M., & Salini, P. (2017). “Modelling human errors and quality issues in kitting processes for assembly lines feeding.” *Computers & Industrial Engineering*, 111, 492–506. https://doi.org/10.1016/j.cie.2017.04.004
+11. Caputo, A. C., Pelagagge, P. M., & Salini, P. (2017). “Modelling human errors and quality issues in kitting processes for assembly lines feeding.” *Computers & Industrial Engineering*, 111, 492–506. https://doi.org/10.1016/j.cie.2017.04.004
 
-11. Fedtke, S., & Boysen, N. (2023). “In-line kitting for part feeding of assembly lines: workload balancing and storage assignment to reduce the workers’ walking effort.” *OR Spectrum*, 45, 923–952. https://doi.org/10.1007/s00291-022-00680-z
+12. Fedtke, S., & Boysen, N. (2023). “In-line kitting for part feeding of assembly lines: workload balancing and storage assignment to reduce the workers’ walking effort.” *OR Spectrum*, 45, 923–952. https://doi.org/10.1007/s00291-022-00680-z
 
-12. ElHafsi, M., Fang, J., & Hamouda, E. (2020). “A novel decomposition-based method for solving general-product structure assemble-to-order systems.” *European Journal of Operational Research*, 286(1), 233–249. https://doi.org/10.1016/j.ejor.2020.03.016
+13. ElHafsi, M., Fang, J., & Hamouda, E. (2020). “A novel decomposition-based method for solving general-product structure assemble-to-order systems.” *European Journal of Operational Research*, 286(1), 233–249. https://doi.org/10.1016/j.ejor.2020.03.016
 
-13. Huang, K. (2014). “Benchmarking non-first-come-first-served component allocation in an assemble-to-order system.” *Annals of Operations Research*, 223(1), 217–237. https://doi.org/10.1007/s10479-014-1629-z
+14. Huang, K. (2014). “Benchmarking non-first-come-first-served component allocation in an assemble-to-order system.” *Annals of Operations Research*, 223(1), 217–237. https://doi.org/10.1007/s10479-014-1629-z
 
-14. Huang, K., & de Kok, A. G. (2015). “Optimal FCFS allocation rules for periodic-review assemble-to-order systems.” *Naval Research Logistics*, 62(2), 158–169. https://doi.org/10.1002/nav.21620
+15. Huang, K., & de Kok, A. G. (2015). “Optimal FCFS allocation rules for periodic-review assemble-to-order systems.” *Naval Research Logistics*, 62(2), 158–169. https://doi.org/10.1002/nav.21620
 
-15. Graf, F., & Baller, R. (2016). Porsche Consulting practice case on dynamic material supply in component manufacturing, *Logistik für Unternehmen*, 1–2/2016. Online case article: https://newsroom.porsche.com/de/unternehmen/porsche-consulting/porsche-consulting-logistikprozesse-verbessern-12243.html
+16. Graf, F., & Baller, R. (2016). Porsche Consulting practice case on dynamic material supply in component manufacturing, *Logistik für Unternehmen*, 1–2/2016. Online case article: https://newsroom.porsche.com/de/unternehmen/porsche-consulting/porsche-consulting-logistikprozesse-verbessern-12243.html
 
-16. Schmid, J., Montreuil, B., & Limère, V. (2024). “Modeling and solving integrated assembly line balancing, assembly line feeding, and facility sizing problems.” *International Journal of Production Economics*, 277, 109354. https://doi.org/10.1016/j.ijpe.2024.109354
+17. Schmid, J., Montreuil, B., & Limère, V. (2024). “Modeling and solving integrated assembly line balancing, assembly line feeding, and facility sizing problems.” *International Journal of Production Economics*, 277, 109354. https://doi.org/10.1016/j.ijpe.2024.109354
 
-17. Schmid et al. (2024). “Generated assembly line balancing precedence graphs from automotive OEM.” *Mendeley Data*. CC BY 4.0. https://data.mendeley.com/datasets/tsp5gfd559/1
+18. Schmid et al. (2024). “Generated assembly line balancing precedence graphs from automotive OEM.” *Mendeley Data*. CC BY 4.0. https://data.mendeley.com/datasets/tsp5gfd559/1
 
-18. dmezzogori. (2026). “Simulatte.” Open-source discrete-event simulation framework, MIT License. Repository: https://github.com/dmezzogori/simulatte ; license: https://github.com/dmezzogori/simulatte/blob/main/LICENSE ; release-policy example: https://github.com/dmezzogori/simulatte/blob/main/examples/comparing_release_policies.py
+19. dmezzogori. (2026). “Simulatte.” Open-source discrete-event simulation framework, MIT License. Repository: https://github.com/dmezzogori/simulatte ; license: https://github.com/dmezzogori/simulatte/blob/main/LICENSE ; release-policy example: https://github.com/dmezzogori/simulatte/blob/main/examples/comparing_release_policies.py
 
 ## 9. 우리 케이스에 바뀌는 점 → 근거
 
 | 우리 케이스에 대한 권고 | 왜 바꾸는가 | 근거 URL |
 |---|---|---|
 | 모든 SKU에 SCF를 일괄 적용하지 말고 line-stock/JIT와 order-dependent JIS/kitting을 구분 | 자동차 산업에서 공급 전략별로 부품 요청·운송·생산 오더 의존성이 다름 | https://doi.org/10.1080/21693277.2023.2200808 |
-| 단순 \(I/\bar d\)를 확정적인 stockout 시각으로 취급하지 말고 시변 수요·ETA·예측 오차를 별도 검증 | 계절 전환, 예측 오차 상관, 확률적 리드타임이 coverage·안전재고 추정을 왜곡 | https://doi.org/10.1111/poms.12283 ; https://doi.org/10.1016/j.ejor.2016.06.035 ; https://doi.org/10.1016/j.ejor.2021.10.026 |
+| 단순 \(I/\bar d\)를 확정적인 stockout 시각으로 취급하지 말고 시변 수요·ETA·예측 오차를 별도 검증 | 계절 전환, 예측 오차 상관, 확률적 리드타임이 coverage·안전재고 추정을 왜곡 | https://doi.org/10.1111/poms.12283 ; https://doi.org/10.1016/j.ejor.2016.06.035 ; https://doi.org/10.1016/j.ejor.2021.04.017 |
 | SCF 대조군에 단기 order/wave 수요를 분모로 쓰는 SNR을 추가 | 단일 SKU 창고에서는 단기 수요 기반 보충 규칙이 실제 0-pick을 낮춘 사례가 있음. 다만 line-stop으로 일반화하지 않음 | https://doi.org/10.1016/j.ejor.2013.12.045 |
 | KCF는 공유 부품을 전체 오더 사이에서 한 번만 배정하고 release/due·도착 시각을 반영 | 일반 제품 ATO는 동시 부품 가용성·공통 부품 배분·리드타임 차이 때문에 계산이 어려움 | https://doi.org/10.1016/j.ejor.2020.03.016 ; https://doi.org/10.1007/s10479-014-1629-z |
 | 키트 오류·품질 보류·공통 원인 부족을 별도 상태로 계측 | 실제 키트 오류가 보고되며, 한 부품 부족이 여러 키트에 전파될 수 있음 | https://doi.org/10.1080/00207543.2020.1785035 ; https://doi.org/10.1016/j.cie.2017.04.004 |
