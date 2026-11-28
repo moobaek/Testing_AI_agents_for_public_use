@@ -787,7 +787,7 @@ https://doi.org/10.1016/S0009-2509(03)00008-3
 **[R13]** Pawanr, S., Garg, G. K., & Routroy, S. (2021). Development of a Transient Energy Prediction Model for Machine Tools. *Procedia CIRP*, 98, 678–683. 기계 공구의 transient energy를 무시할 때 생기는 모델링 문제.  
 https://doi.org/10.1016/j.procir.2021.01.174
 
-**[R14]** Ji, K., et al. (2026). A Delay-Aware Switching Framework for Binary Actuator Systems Under Sensing Delay and Measurement Noise. *Sensors*, 26(14), 4596. Hysteresis·고정 dwell·지연 인지형 전환의 trade-off.  
+**[R14]** Ji, K. (2026). A Delay-Aware Switching Framework for Binary Actuator Systems Under Sensing Delay and Measurement Noise. *Sensors*, 26(14), 4596. Hysteresis·고정 dwell·지연 인지형 전환의 trade-off.  
 https://doi.org/10.3390/s26144596
 
 **[R15]** Tian, Y., Safikhani, A., & Paynabar, K. (2026). Sequential Change Point Detection in Dynamic Non-Stationary Manufacturing Processes. *INFORMS Journal on Data Science*. 국소 동역학·교차상관을 반영한 제조 시계열 변화점 검출.  
@@ -808,13 +808,13 @@ https://doi.org/10.1017/CBO9780511790942
 **[R20]** Hastie, T., Tibshirani, R., & Friedman, J. (2009). *The Elements of Statistical Learning: Data Mining, Inference, and Prediction*, 2nd ed. Springer. Bias-variance decomposition과 예측 위험.  
 https://hastie.su.domains/ElemStatLearn/
 
-**[R21]** Zhao, X., Wang, Z., Li, C., Guo, S., Wu, J., & Xie, J. (2026). Robust simulation-to-reality transfer learning for gearbox fault diagnosis via independent adversarial reweighting partial domain adaptation. *Measurement*, 286, 122410. Digital-twin simulation과 실측 간 domain gap/label-space mismatch.  
+**[R21]** Zhao, X., Zhang, X., He, Y., Wang, W., Su, L., Li, K., & Li, F. (2026). Robust simulation-to-reality transfer learning for gearbox fault diagnosis via independent adversarial reweighting partial domain adaptation. *Measurement*, 286, 122410. Digital-twin simulation과 실측 간 domain gap/label-space mismatch.  
 https://doi.org/10.1016/j.measurement.2026.122410
 
 **[R22]** Hinder, F., Vaquet, V., & Hammer, B. (2024). One or two things we know about concept drift—a survey on monitoring evolving environments. Part A: detecting concept drift. *Frontiers in Artificial Intelligence*. 비지도 drift detection의 가정과 한계.  
 https://doi.org/10.3389/frai.2024.1330257
 
-**[R23]** Lukats, D., Zielinski, O., Hahn, A., & Stahl, F. (2024 online/2025 issue). A benchmark and survey of fully unsupervised concept drift detectors on real-world data streams. *International Journal of Data Science and Analytics*. 실제 스트림 기반 비지도 drift detector 비교.  
+**[R23]** Lukats, D., Zielinski, O., Hahn, A., & Stahl, F. (2024). A benchmark and survey of fully unsupervised concept drift detectors on real-world data streams. *International Journal of Data Science and Analytics*, 18(3), 1–31. 실제 스트림 기반 비지도 drift detector 비교.  
 https://doi.org/10.1007/s41060-024-00620-y
 
 **[R24]** Rousseeuw, P. J., & Croux, C. (1993). Alternatives to the Median Absolute Deviation. *Journal of the American Statistical Association*, 88(424), 1273–1283. Robust scale estimator.  
