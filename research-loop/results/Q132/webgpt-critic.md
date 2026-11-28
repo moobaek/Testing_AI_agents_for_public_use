@@ -167,7 +167,7 @@ Babai et al. (2022)는 리드타임 수요 분산을 추정하는 방법을 수�
 
 간헐 수요 품목은 0 수요 기간 사이에 불규칙한 양의 수요가 나타난다. 이 경우 평균 소비율이 낮다고 해서 가까운 미래에 소비가 없다는 뜻은 아니다. 한 번의 대형 오더가 도착하면 재고 coverage가 급격히 바뀐다.
 
-Zhou & Viswanathan (2011)은 service-parts 재고에서 bootstrap 방식이 긴 수요 이력의 생성 데이터에서 parametric 방식보다 나은 결과를 보일 수 있다고 보고했다. 그러나 Hasni et al. (2019)은 더 넓은 수요 분포·리드타임·파라미터 조건과 7,000 SKU의 경험 자료로 비교를 확장했고, 높은 간헐성과 짧은 리드타임에서는 SBA(parametric)가 VZ bootstrap보다 나은 결과를 보였다. 앞선 결과의 우위가 제한된 통제 변수·분포 가정에 의존할 수 있다는 복제·확장 결과다. 이것은 SCF 자체의 직접 복제 실패는 아니지만, SCF 분모에 넣는 수요 예측 방법도 데이터 조건에 따라 우열이 바뀐다는 뜻이다. https://doi.org/10.1016/j.ijpe.2010.12.020 ; https://doi.org/10.1016/j.ijpe.2018.03.001
+Zhou & Viswanathan (2011)은 service-parts 재고에서 bootstrap 방식이 긴 수요 이력의 생성 데이터에서 parametric 방식보다 나은 결과를 보일 수 있다고 보고했다. 그러나 Hasni et al. (2019)은 앞선 실증 비교가 50 SKU의 작은 표본에 의존했다고 지적하고, 더 넓은 수요 분포·리드타임·파라미터 조건과 7,000 SKU의 경험 자료로 비교를 확장했다. 높은 간헐성과 짧은 리드타임에서는 SBA(parametric)가 VZ bootstrap보다 나은 결과를 보였다. 앞선 결과의 우위가 제한된 통제 변수·분포 가정에 의존할 수 있다는 복제·확장 결과다. 이것은 SCF 자체의 직접 복제 실패는 아니지만, SCF 분모에 넣는 수요 예측 방법도 데이터 조건에 따라 우열이 바뀐다는 뜻이다. https://doi.org/10.1016/j.ijpe.2010.12.020 ; https://doi.org/10.1016/j.ijpe.2018.03.001
 
 Gonçalves, Carvalho & Cortez (2020)의 안전재고 문헌 리뷰는 1977~2019년 95개 연구를 검토했다. 그중 62개(65%)는 실제 사례나 산업 적용을 보고하지 않았고, 방법론의 88%는 분석/최적화, 6%는 시뮬레이션, 6%는 하이브리드였다. 자동차 산업의 실증 연구는 6편이었으며, 그중 60%가 다제품 모델을 사용했다. 이 리뷰는 안전재고 방법의 검토이지 SCF와 KCF의 비교는 아니다. 그러나 수식이 있는 재고 정책을 자동차 현장에 그대로 옮기기 전에 다제품 실제 데이터와 시뮬레이션으로 검증해야 한다는 근거다. https://doi.org/10.1016/j.orp.2020.100164
 
@@ -413,9 +413,11 @@ d_s=C_{stop}(B1,s)-C_{stop}(B3,s)
 3. Prak, D., Teunter, R., & Syntetos, A. A. (2017). “On the calculation of safety stocks when demand is forecasted.” *European Journal of Operational Research*, 256(2), 454–461. https://doi.org/10.1016/j.ejor.2016.06.035  
    공개 accepted manuscript: https://orca.cardiff.ac.uk/id/eprint/92130/
 
-4. Babai, M. Z., Dai, Y., Li, Y., Syntetos, A. A., & Wang, J. (2022). “Forecasting of lead-time demand variance: Implications for safety stock calculations.” *European Journal of Operational Research*. https://doi.org/10.1016/j.ejor.2021.04.017
+4. Babai, M. Z., Dai, Y., Li, Q., Syntetos, A. A., & Wang, X. (2022). “Forecasting of lead-time demand variance: Implications for safety stock calculations.” *European Journal of Operational Research*, 296(3), 846–861. https://doi.org/10.1016/j.ejor.2021.04.017
 
-5. Hasni, M., Babai, M. Z., Aguir, M. S., & Jemai, Z. (2019). “An investigation on bootstrapping forecasting methods for intermittent demands.” *International Journal of Production Economics*, 209, 20–29. https://doi.org/10.1016/j.ijpe.2018.03.001
+5. Zhou, C., & Viswanathan, S. (2011). “Comparison of a new bootstrapping method with parametric approaches for safety stock determination in service parts inventory systems.” *International Journal of Production Economics*, 133(1), 481–485. https://doi.org/10.1016/j.ijpe.2010.12.020
+
+6. Hasni, M., Babai, M. Z., Aguir, M. S., & Jemai, Z. (2019). “An investigation on bootstrapping forecasting methods for intermittent demands.” *International Journal of Production Economics*, 209, 20–29. https://doi.org/10.1016/j.ijpe.2018.03.001
 
 7. Gonçalves, J. N. C., Carvalho, M. S., & Cortez, P. (2020). “Operations research models and methods for safety stock determination: A review.” *Operations Research Perspectives*, 7, 100164. https://doi.org/10.1016/j.orp.2020.100164
 
