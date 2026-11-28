@@ -7,3 +7,5 @@
 | 2026-11-28 | H1 – H3(그록 · 웹 GPT) 출처 5개 + 표준 1개 | 원문 대조 | 일치. 그록 H1 의 서지 1건은 확인하지 못해 정리 문서에서 뺌([H-CROSSCHECK](results/H-CROSSCHECK.md)) |
 | 2026-11-28 | F01 · P01(astra) 출처 6개 | 그록 웹 검색으로 서지 대조 | 6/6 실재. NIST TN 2342 제목의 단 · 복수 표기만 다름(Elbows and Couplings) |
 | 2026-11-28 | L103 · Q107 · P104(astra) 출처 5개 | 그록 웹 검색으로 서지 대조 | 5/5 실재. 저자 · 제목 · 수록처 · 쪽수 일치(SAE 2002-01-3104 · GDV 2013 · ICORES 2022 · TU/e 2003 · CBM 22(11)) |
+| 2026-11-28 | T105 · C103(astra) 출처 5개 | 그록 웹 검색으로 서지 대조 | 5/5 실재. ASTM E2862-23 · NUREG/CR-7246(PNNL-27003) · KolektorSDD(Tabernik 외 2019) · NIST 회의 논문(Copeland 외 2017) · EPA 비용 편람 2021 |
+| 2026-11-28 | S110 · M109(astra) 출처 5개 | 그록 웹 검색으로 서지 대조 | 5/5 실재. J. Appl. Phys. 85(9) 1999 · J. Appl. Phys. 58(2) 1985 · ISIJ Int. 43(7) 2003 · Sensors 23(13) 2023 · Tecnol. Metal. Mater. Min. 9(2) 2012 |
