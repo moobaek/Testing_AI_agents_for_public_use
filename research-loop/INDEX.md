@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 11:43 KST)
+# 연구 대기열 현황 (2026-11-28 12:16 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -6,7 +6,7 @@
 | C102 | collected | 순환 냉각기의 부분 부하 성능과 전력 |  |  | astra.md |
 | C103 | collected | 배기 세정기의 제거율과 압력손실 |  |  | astra.md |
 | C104 | collected | 청정실 평균값을 국소 온습도 대신 쓸 수 있는 조건 |  |  | astra.md |
-| C105 | ready | 공장 맵의 공조 에너지와 청정도 절충 |  |  |  |
+| C105 | collected | 공장 맵의 공조 에너지와 청정도 절충 |  |  | astra.md |
 | D101 | collected | 유지보수 변경에서 다시 검토할 개발 단계 고르기 |  |  | astra.md |
 | D102 | collected | 시험 통과와 채택 결정이 분리된 기록의 감사 |  |  | astra.md |
 | D103 | collected | 지식 그래프 적재 영수증과 종단 질의의 검증력 |  |  | astra.md |
@@ -44,36 +44,36 @@
 | L102 | collected | 출발을 미루는 혼적 정책의 채움·납기 절충 |  |  | astra.md |
 | L103 | collected | 고박에 필요한 마찰·가속도 가정 |  |  | astra.md |
 | L104 | collected | 드롭 트레일러 교환에서 견인차와 트레일러 수의 균형 |  |  | astra.md |
-| M101 | ready | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  |  |
-| M102 | ready | 최종 조립의 체결 작업량과 재작업 |  |  |  |
-| M103 | ready | 구동계 탑재의 정렬 오차와 조립 시간 |  |  |  |
-| M104 | ready | 전극 슬러리 혼합 동력과 균질화 시간 |  |  |  |
-| M105 | ready | 전지 권취 장력과 층 정렬 오차 |  |  |  |
-| M106 | ready | 선삭의 절삭 동력과 재료 제거율 |  |  |  |
-| M107 | ready | 자용로의 정광 물질수지와 열수지 |  |  |  |
-| M108 | ready | 전극 코팅의 건조 부하와 잔류 용매 |  |  |  |
-| M109 | ready | 4단 압연의 패스별 하중과 두께 |  |  |  |
-| M110 | ready | 기어 호빙의 절삭 시간과 칩 부하 |  |  |  |
+| M101 | collected | 차체 패널 점용접의 너깃 크기와 접합 품질 |  |  | astra.md |
+| M102 | collected | 최종 조립의 체결 작업량과 재작업 |  |  | astra.md |
+| M103 | collected | 구동계 탑재의 정렬 오차와 조립 시간 |  |  | astra.md |
+| M104 | collected | 전극 슬러리 혼합 동력과 균질화 시간 |  |  | astra.md |
+| M105 | collected | 전지 권취 장력과 층 정렬 오차 |  |  | astra.md |
+| M106 | collected | 선삭의 절삭 동력과 재료 제거율 |  |  | astra.md |
+| M107 | collected | 자용로의 정광 물질수지와 열수지 |  |  | astra.md |
+| M108 | collected | 전극 코팅의 건조 부하와 잔류 용매 |  |  | astra.md |
+| M109 | collected | 4단 압연의 패스별 하중과 두께 |  |  | astra.md |
+| M110 | collected | 기어 호빙의 절삭 시간과 칩 부하 |  |  | astra.md |
 | M111 | collected | 부품 키트 누락과 조립 완료 시간 |  |  | astra.md |
-| M112 | ready | 금속 열처리의 냉각 곡선과 경도 |  |  |  |
-| M113 | ready | 프레스 스트로크의 성형력과 유압 에너지 |  |  |  |
-| M114 | ready | 사출 성형의 냉각 시간과 잔류 변형 |  |  |  |
-| M115 | ready | 고로 축소 모델의 쇳물·슬래그·가스 수지 |  |  |  |
-| M116 | ready | 레이저 절단 속도와 절폭·보조 가스 소모 |  |  |  |
-| M117 | ready | 정량 충전의 차단 지연과 충전량 분산 |  |  |  |
-| M118 | ready | 팔레트 직선 이송의 이동 시간과 정지 오차 |  |  |  |
-| M119 | ready | 갠트리 동시축 이동과 정착 시간 |  |  |  |
-| M120 | ready | 픽앤플레이스의 흡착 유지와 이송 성공률 |  |  |  |
-| M121 | ready | 로봇 아크 용접의 입열과 비드 단면 |  |  |  |
-| M122 | ready | 다단 신선의 단면 감소와 다이별 동력 |  |  |  |
-| M123 | ready | 스크루 압출의 토출량과 다이 압력 |  |  |  |
-| M124 | ready | 표면실장의 부품 위치 오차와 후속 공정 경계 |  |  |  |
-| M125 | ready | 분사 도장의 층별 전착 효율과 습도막 두께 |  |  |  |
-| M126 | ready | 부품 표면 세정 후 잔류 오염과 부착력 |  |  |  |
-| M127 | ready | 부품 제전의 전위 감쇠와 이온 균형 |  |  |  |
-| M128 | ready | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  |  |
-| M129 | ready | 임시 건조와 본 건조의 경화도 판정 |  |  |  |
-| M130 | ready | 도장품 냉각의 재도장·취급 가능 온도 |  |  |  |
+| M112 | collected | 금속 열처리의 냉각 곡선과 경도 |  |  | astra.md |
+| M113 | collected | 프레스 스트로크의 성형력과 유압 에너지 |  |  | astra.md |
+| M114 | collected | 사출 성형의 냉각 시간과 잔류 변형 |  |  | astra.md |
+| M115 | collected | 고로 축소 모델의 쇳물·슬래그·가스 수지 |  |  | astra.md |
+| M116 | collected | 레이저 절단 속도와 절폭·보조 가스 소모 |  |  | astra.md |
+| M117 | collected | 정량 충전의 차단 지연과 충전량 분산 |  |  | astra.md |
+| M118 | collected | 팔레트 직선 이송의 이동 시간과 정지 오차 |  |  | astra.md |
+| M119 | collected | 갠트리 동시축 이동과 정착 시간 |  |  | astra.md |
+| M120 | collected | 픽앤플레이스의 흡착 유지와 이송 성공률 |  |  | astra.md |
+| M121 | collected | 로봇 아크 용접의 입열과 비드 단면 |  |  | astra.md |
+| M122 | collected | 다단 신선의 단면 감소와 다이별 동력 |  |  | astra.md |
+| M123 | collected | 스크루 압출의 토출량과 다이 압력 |  |  | astra.md |
+| M124 | collected | 표면실장의 부품 위치 오차와 후속 공정 경계 |  |  | astra.md |
+| M125 | collected | 분사 도장의 층별 전착 효율과 습도막 두께 |  |  | astra.md |
+| M126 | collected | 부품 표면 세정 후 잔류 오염과 부착력 |  |  | astra.md |
+| M127 | collected | 부품 제전의 전위 감쇠와 이온 균형 |  |  | astra.md |
+| M128 | collected | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  | astra.md |
+| M129 | collected | 임시 건조와 본 건조의 경화도 판정 |  |  | astra.md |
+| M130 | collected | 도장품 냉각의 재도장·취급 가능 온도 |  |  | astra.md |
 | P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c57-3efc-83ec-9c29-267d7c269764 | astra.md |
 | P02 | collected | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c6d-b2f0-83ee-a4a9-27cba900891f | astra.md |
 | P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c7c-0f68-83ee-b6e4-9518df01f491 | astra.md |
@@ -96,27 +96,27 @@
 | Q105 | collected | 공용기 회수 실패와 순환 재고 |  |  | astra.md |
 | Q106 | collected | JIS 순서 변경에 대비한 라인사이드 버퍼 |  |  | astra.md |
 | Q107 | collected | 항만 야드 압력과 공장 소진 위험을 함께 보는 호출 규칙 |  |  | astra.md |
-| S101 | ready | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  |  |  |
-| S102 | ready | 회전 도포의 최종 막 두께와 감광액 손실 |  |  |  |
+| S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  |  | astra.md |
+| S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  |  | astra.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md |
-| S104 | ready | 현상 속도와 패턴 잔막 두께 |  |  |  |
+| S104 | collected | 현상 속도와 패턴 잔막 두께 |  |  | astra.md |
 | S105 | collected | 식각 깊이와 패턴 밀도에 따른 속도 변화 |  |  | astra.md |
 | S106 | collected | 기상 증착의 반응·수송 지배 영역과 전구체 수지 |  |  | astra.md |
 | S107 | collected | 스퍼터 증착의 막 두께 분포와 전력 소모 |  |  | astra.md |
-| S108 | ready | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  |  |
-| S109 | ready | 이온 주입의 누적 선량과 깊이 분포 |  |  |  |
-| S110 | ready | 열처리 이력에 따른 불순물 확산 깊이 |  |  |  |
+| S108 | collected | 원자층 증착의 사이클별 전구체·퍼지 가스 소모량 |  |  | astra.md |
+| S109 | collected | 이온 주입의 누적 선량과 깊이 분포 |  |  | astra.md |
+| S110 | collected | 열처리 이력에 따른 불순물 확산 깊이 |  |  | astra.md |
 | S111 | collected | 평탄화 제거율과 슬러리 소모량 |  |  | astra.md |
 | S112 | collected | 뒷면 연삭의 두께 편차와 냉각수 부하 |  |  | astra.md |
-| S113 | ready | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  |  |
-| S114 | ready | 다이 접착층의 두께와 빈 공간 |  |  |  |
-| S115 | ready | 와이어 본딩의 접합 강도와 공정창 |  |  |  |
-| S116 | ready | 봉지재 충전과 경화 중 유동 정지 |  |  |  |
-| S117 | ready | 패키지 개별 분리의 절단 손실과 박리 |  |  |  |
-| S118 | ready | 웨이퍼 면내 계측의 표본 위치와 결함 누락 |  |  |  |
-| S119 | ready | 웨이퍼 프로빙의 접촉 불량과 재검 판정 |  |  |  |
-| S120 | ready | 최종 전기검사의 온도·접촉 오차와 오분류 |  |  |  |
-| S121 | ready | 패키지 마킹 가독률과 트레이 추적 누락 |  |  |  |
+| S113 | collected | 웨이퍼 절단 조건과 가장자리 깨짐 |  |  | astra.md |
+| S114 | collected | 다이 접착층의 두께와 빈 공간 |  |  | astra.md |
+| S115 | collected | 와이어 본딩의 접합 강도와 공정창 |  |  | astra.md |
+| S116 | collected | 봉지재 충전과 경화 중 유동 정지 |  |  | astra.md |
+| S117 | collected | 패키지 개별 분리의 절단 손실과 박리 |  |  | astra.md |
+| S118 | collected | 웨이퍼 면내 계측의 표본 위치와 결함 누락 |  |  | astra.md |
+| S119 | collected | 웨이퍼 프로빙의 접촉 불량과 재검 판정 |  |  | astra.md |
+| S120 | collected | 최종 전기검사의 온도·접촉 오차와 오분류 |  |  | astra.md |
+| S121 | collected | 패키지 마킹 가독률과 트레이 추적 누락 |  |  | astra.md |
 | T101 | collected | 레이저 단차 측정의 표면 기울기 오차 |  |  | astra.md |
 | T102 | collected | 영상 치수 검사의 배율·왜곡 보정 |  |  | astra.md |
 | T103 | collected | 접촉식 길이 검사의 측정력과 변형 |  |  | astra.md |
