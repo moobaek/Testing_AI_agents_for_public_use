@@ -268,6 +268,14 @@ Port of Valencia의 실제 2019년 컨테이너 이벤트를 이용한 연구도
 B_k=(B_{k-1}\setminus D_k)\cup P_k
 \]
 
+요청 i가 픽업 노드 \(p_i\)와 배송 노드 \(d_i\)를 갖는 paired pickup-and-delivery 화물이라면, 같은 요청의 픽업 서비스가 배송 서비스보다 먼저 이루어져야 한다.
+
+\[
+t_{p_i}^{service}\le t_{d_i}^{service}
+\]
+
+픽업과 배송의 시간창은 각각 \([a_i^p,b_i^p]\), \([a_i^d,b_i^d]\)로 따로 기록한다. 이 precedence 제약은 backhaul 문제의 "배송을 마친 뒤 픽업" 규칙보다 일반적이며, 3L-PDP의 요청별 픽업-배송 쌍과 일치한다. https://doi.org/10.24352/UB.OVGU-2018-544 ; https://doi.org/10.1007/s00291-018-0506-6
+
 \[
 M_k=\sum_{i\in B_k}m_i,\qquad
 V_k=\sum_{i\in B_k}v_i
