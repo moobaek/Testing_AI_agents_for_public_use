@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-28 12:19 KST)
+# 연구 대기열 현황 (2026-11-28 12:56 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -15,12 +15,12 @@
 | E102 | collected | 같은 기준 시드를 공유한 효과 예측에서 평가 누출 막기 |  |  | astra.md |
 | E103 | collected | 지배 비용 항이 다른 시나리오로 정책 효과를 일반화하는 조건 |  |  | astra.md |
 | E104 | collected | 완화된 용량 제약의 역효과를 검증하는 메타모픽 시험 |  |  | astra.md |
-| F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bf8-cf84-83ee-8cc7-61f4c1e82a78 | astra.md |
-| F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c07-21c8-83ee-9766-3f9910e55ce3 | astra.md |
-| F03 | collected | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c15-79b0-83ee-bda6-1b913c79655f | astra.md |
-| F04 | collected | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c24-1d3c-83ee-93b8-b55121c8a9ad | astra.md |
-| F05 | collected | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c3a-62c8-83e8-90ef-b40e2016372b | astra.md |
-| F06 | collected | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c48-a6c8-83ee-ad11-1621f6a950d4 | astra.md |
+| F01 | collected | 설비 겨냥 — 진짜 문제 설비를 상위 몇 위 안에 넣기 · 후보를 빨리 거르기 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| F02 | collected | 「해소」를 어떻게 재나 — 물리로 꺼져도 해소로 안 잡히는 문제 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| F03 | collected | 소모품 — 진짜 수명은 숨어 있고 증상만 보일 때 교체 정책 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| F04 | collected | 짧게 끝나는 사건(사람 · 사고 · 차량 오염) — 무엇으로 줄이고 어떻게 재나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| F05 | collected | 전력으로 운전 상태 가르기 · 상태별 사전학습(데이터가 얇을 때) |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| F06 | collected | 정보량으로 샘플링 간격 · 계산 시계 정하기 · 다시 학습할 때 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
 | F101 | collected | 유사 공정 파형의 정렬과 패턴 구별 |  |  | astra.md |
 | F102 | collected | 대표 센서를 고른 뒤 고장 신호가 사라지는 조건 |  |  | astra.md |
 | F103 | collected | 피시본 가지에서 서로 바꿔 쓸 수 있는 레버의 검증 |  |  | astra.md |
@@ -74,11 +74,11 @@
 | M128 | collected | 도장 층간 플래시오프·세팅의 잔류 용매 |  |  | astra.md |
 | M129 | collected | 임시 건조와 본 건조의 경화도 판정 |  |  | astra.md |
 | M130 | collected | 도장품 냉각의 재도장·취급 가능 온도 |  |  | astra.md |
-| P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c57-3efc-83ec-9c29-267d7c269764 | astra.md |
-| P02 | collected | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c6d-b2f0-83ee-a4a9-27cba900891f | astra.md |
-| P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c7c-0f68-83ee-b6e4-9518df01f491 | astra.md |
-| P04 | collected | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c8a-3c70-83e8-9c86-57ac5a2ff6e3 | astra.md |
-| P05 | collected | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1c9e-b7f0-83ee-bb89-ac3676cda273 | astra.md |
+| P01 | collected | 독립 실측 검증 — 쓸 수 있는 공개 측정 자료와 허용오차를 미리 정하는 법 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| P02 | collected | 배관망 — 가까이 붙은 엘보의 상호작용 · 임의 3차원 배관 · 변하는 유체 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| P03 | collected | CAD 형상에서 물리 모델 고르기 · 복합물리 자동 구성 — 지금 어디까지 가능한가 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| P04 | collected | 좁은 통로의 표면 반응 · 흡착 — 노출 시간 모델과 독립 물성 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
+| P05 | collected | 불확실성을 넣은 조정값 제안 — 예상 범위와 검증 수준을 어떻게 보여 주나 |  | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | astra.md · webgpt.md |
 | P101 | collected | 진공 펌프의 유동 영역 전환과 배기 시간 |  |  | astra.md |
 | P102 | collected | 다중 열원에서 접촉 열저항을 식별할 수 있는 조건 |  |  | astra.md |
 | P103 | collected | 비대칭 경계에서 다공질 성형체의 내부 수분 구배 |  |  | astra.md |
@@ -87,8 +87,8 @@
 | P106 | collected | 재순환 건조의 시간 가변 급기 조건 시험 |  |  | astra.md |
 | Q01 | collected | 차가 하차지에 머물 때 상하차 자리 혼잡 — 빈 복귀를 없애도 가용 차가 안 느는 이유 | 20261128004828-3zo8 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1b78-0918-83ec-83c8-7a78f7f28ca1 | grok.md · webgpt.md |
 | Q02 | collected | 판 전체를 다시 돌리지 않고 확인하기 — 체크포인트 · 분기 · 갈라지는 지점 찾기 | 20261128004836-m1l4 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bac-66a8-83e8-b9b2-b3dcdc9fd59f | grok.md · webgpt.md |
-| Q03 | submitted | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bbb-537c-83ec-b33c-30bea7fdd892 | grok.md |
-| Q04 | submitted | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a1bca-9c78-83ec-af8c-fa72ffac2e56 | grok.md |
+| Q03 | collected | 섞이는 재고에서 흐름 잇기 — 어느 입고가 어느 완성으로 갔는지 배분하는 방법 | 20261128004842-zykz | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
+| Q04 | collected | 짝 비교를 몇 번 돌려야 하나 — 순차 중단 · 공통 난수 · 분산 줄이기 | 20261128004849-ygx0 | 커밋됨(웹 GPT 가 GitHub 플러그인으로 직접) | grok.md · webgpt.md |
 | Q101 | collected | 수요 사전 통보와 예측 오차의 분리 |  |  | astra.md |
 | Q102 | collected | 주문 배치가 상류 변동을 키우는 조건 |  |  | astra.md |
 | Q103 | collected | 이중 공급처의 리드타임과 주문 분할 |  |  | astra.md |
