@@ -246,7 +246,7 @@ x_{(1)}\le x_{(2)}\le\cdots\le x_{(G)}
 **접근·규모·라이선스**
 
 - 원본: https://github.com/google/cluster-data/blob/master/ClusterData2011_2.md
-- 2011년 5월 29일간의 Borg 클러스터 기록이며 약 12.5k 머신이다.
+- 2011년 5월의 Borg 클러스터 기록이다. 데이터 README는 29일·약 12.5k 머신으로 설명하지만, Tirmazi et al.의 비교 표는 30일·12.6k 머신으로 보고한다. 이 source-level 차이는 조용히 하나로 합치지 말고, 실제 내려받은 release의 행·시각 범위를 기준으로 기록한다.
 - 압축 데이터 크기는 약 41GB다.
 - 데이터와 문서는 CC BY 라이선스로 공개되어 있고, 다운로드 전에 Google의 관련 mailing list 가입과 사유 입력이 요구된다.
 - 원본 설명의 우선순위는 0~11이라고 쓰여 있고 큰 숫자가 더 중요하다고 설명하지만, 같은 문단에서 12를 monitoring priority라고도 적는다. 따라서 우선순위 값 범위에는 문서 내부 불일치가 있다. 원본을 내려받아 실제 값 분포를 확인해야 한다.
@@ -274,7 +274,7 @@ x_{(1)}\le x_{(2)}\le\cdots\le x_{(G)}
 
 - 데이터 설명: https://github.com/google/cluster-data/blob/master/ClusterData2019.md
 - 이벤트 스키마: https://github.com/google/cluster-data/blob/master/clusterdata_trace_format_v3.proto
-- Tirmazi, Barker, Deng, Haque, Qin, Hand, Harchol-Balter, Wilkes, 2020, “Borg: the next generation,” Proceedings of EuroSys ’20. https://doi.org/10.1145/3342195.3387517
+- Muhammad Tirmazi, Adam Barker, Nan Deng, Md E. Haque, Zhijing Gene Qin, Steven Hand, Mor Harchol-Balter, John Wilkes, 2020, “Borg: the next generation,” Proceedings of EuroSys ’20. https://doi.org/10.1145/3342195.3387517
 - 2019년 5월 31일간, 8개 Borg cell, 약 96.4k 머신, priority value 0~450을 포함한다. 작업 의존성, batch queueing, vertical scaling 등 2011 trace에 없던 기능도 기록한다.
 - 압축 크기는 약 2.4 TiB다. BigQuery 기반으로 접근한다.
 - 원본 데이터와 문서는 CC BY 4.0 조건을 명시한다. 접근에는 관련 mailing list 절차가 있다.
@@ -424,7 +424,7 @@ Feitelson et al.은 KTH SP2의 관리자가 작업의 우선순위를 높이기 
 ### 3.7 Grid Workloads Archive GWA-T-10 — 큐잉 부하와 실행시간 꼬리
 
 - 데이터셋: https://gwa.ewi.tudelft.nl/datasets/gwa-t-10
-- 논문: Alexandru Iosup, Hui Li, Mathieu Jan, Shahrzad Anoep, Catalin Dumitrescu, L.Wolters, Dick H.J. Epema, 2008, “The Grid Workloads Archive,” Future Generation Computer Systems 24(7), 672–686. 데이터셋/아카이브 설명: https://gwa.ewi.tudelft.nl/
+- 논문: Alexandru Iosup, Hui Li, Mathieu Jan, Shanny Anoep, Catalin Dumitrescu, Lex Wolters, Dick H.J. Epema, 2008, “The Grid Workloads Archive,” Future Generation Computer Systems 24(7), 672–686. 데이터셋/아카이브 설명: https://gwa.ewi.tudelft.nl/
 - GWA-T-10은 약 1년간 10개 사이트, 6,828 CPUs, 약 1.2 million jobs를 기록한 trace로 설명된다.
 - 평균 도착률은 약 127 jobs/hour이며, 평균 실행시간은 31,964초, 표준편차는 117,088초로 보고된다. 실행시간 분포의 긴 꼬리를 스트레스 테스트하는 데 유용하다.
 - GWF 형식 약 15MB, SQLite 버전 약 18MB로 공개된다. 데이터 사용 시 acknowledgment/citation이 요구된다.
@@ -461,6 +461,7 @@ MAWI는 네트워크 입력 부하 자료이지 스케줄러의 priority label, 
 ### 3.9 Solomon 및 Homberger–Gehring VRPTW 인스턴스
 
 - Solomon 원 논문: Marius M. Solomon, 1987, “Algorithms for the Vehicle Routing and Scheduling Problems with Time Window Constraints,” Operations Research 35(2), 254–265. https://doi.org/10.1287/opre.35.2.254
+- Homberger, Jörg, and Hermann Gehring, 1999, “Two Evolutionary Metaheuristics for the Vehicle Routing Problem with Time Windows,” INFOR 37(3), 297–318. https://doi.org/10.1080/03155986.1999.11732386. 이 논문은 문헌의 58개 문제(100~417 customers)를 실험했다고 보고한다. 따라서 이 논문의 58개 테스트 문제와 DIMACS에서 사용하는 356개 Solomon/Homberger–Gehring benchmark corpus를 동일한 파일 묶음으로 간주하면 안 된다.
 - SINTEF Solomon benchmark page: https://www.sintef.no/projectweb/top/vrptw/100-customers/
 - SINTEF 1000-customer page: https://www.sintef.no/projectweb/top/vrptw/1000-customers/
 - Solomon benchmark는 100 customers의 고전적 VRPTW instance 56개를 포함하며, C1/C2/R1/R2/RC1/RC2 계열의 시간창·좌표·수요·서비스시간을 사용한다.
@@ -542,7 +543,7 @@ WrrScheduler 예시는 weight 3:2:1을 사용한다. 문서는 패킷 크기가 
 - 라이선스: MIT. https://github.com/PyVRP/PyVRP/blob/main/LICENSE
 - benchmark 문서: https://pyvrp.org/setup/benchmarks.html
 - instance repository: https://github.com/PyVRP/Instances
-- 논문: Wouter Wouda, Lan, Kool, 2024, “PyVRP: a high-performance VRP solver package,” INFORMS Journal on Computing 36(4), 943–955. https://doi.org/10.1287/ijoc.2023.0055
+- 논문: Niels A. Wouda, Leon Lan, Wouter Kool, 2024, “PyVRP: a high-performance VRP solver package,” INFORMS Journal on Computing 36(4), 943–955. https://doi.org/10.1287/ijoc.2023.0055
 
 PyVRP는 vehicle capacity, time windows, heterogeneous fleet 등 정적 VRP/VRPTW 제약을 가진 route optimization 기준으로 사용할 수 있다. 다만 open-source core의 기능과 Enterprise 기능을 구분해야 한다. driver break/HOS 자동 계획과 fairness constraints는 Enterprise 기능으로 표시되어 있으므로, 오픈소스 버전만으로 TAKT의 운전자 휴식 법규와 저점수 요청 기아를 완전히 검증할 수 있다고 가정하면 안 된다. 기능 구분: https://pyvrp.org/
 
@@ -624,7 +625,7 @@ T\cdot BKS
 
 | 공개 근거 | 보고된 수치 | 무엇에 쓸 수 있나 | TAKT로 직접 옮길 수 없는 이유 |
 |---|---|---|---|
-| Google Borg 2011 | 29일, 약 12.5k machines, 41GB compressed, priority 0–11이라고 기재하면서 12 monitoring도 언급 | priority·대기 이벤트 분석 | priority range 문서 불일치, 트럭 제약 없음 |
+| Google Borg 2011 | 데이터 README 29일·약 12.5k machines, Borg 논문 표 30일·12.6k machines, 41GB compressed, priority 0–11이라고 기재하면서 12 monitoring도 언급 | priority·대기 이벤트 분석 | priority range 문서 불일치, 트럭 제약 없음 |
 | Google Borg 2019 | 31일, 8 cells, 96.4k machines, priority 0–450, 2.4TiB | 우선순위별 queue wait와 heavy-tail 부하 | 데이터센터 자원 배치와 트럭 운송은 서비스 단위가 다름 |
 | Alibaba GPU 2026 | 6개월, 155,410 GPUs, 37,707 servers, HP/LP/Other, 약 356.3GB 압축 파일 합계 | HP/LP 대기 차이와 자원 이질성 | hourly snapshot 중심, 정책 결정 로그가 아님 |
 | Alibaba trace 2018 | 4,000 machines, 8일, 약 48–49GB compressed, 약 280GB extracted | 의존성·자원 변동 | 명시적 priority label not found |
@@ -815,7 +816,7 @@ Ciw simulation practice 문서가 설명하는 종료 시점 미완료 고객 �
 - Feitelson, Tsafrir, Krakov, 2014, JPDC: https://dants.github.io/papers/pwaexp-jpdc-2014.pdf
 - Grid Workloads Archive: https://gwa.ewi.tudelft.nl/
 - GWA-T-10: https://gwa.ewi.tudelft.nl/datasets/gwa-t-10
-- Iosup et al., 2008, Future Generation Computer Systems: https://gwa.ewi.tudelft.nl/
+- Iosup, Alexandru; Li, Hui; Jan, Mathieu; Anoep, Shanny; Dumitrescu, Catalin; Wolters, Lex; Epema, Dick H. J., 2008, Future Generation Computer Systems 24(7), 672–686: https://doi.org/10.1016/j.future.2008.02.003
 - MAWI Traffic Archive: https://mawi.wide.ad.jp/mawi/
 - MAWI FAQ: https://mawi.wide.ad.jp/mawi/faq.html
 
@@ -841,6 +842,7 @@ Ciw simulation practice 문서가 설명하는 종료 시점 미완료 고객 �
 ### VRPTW benchmark, competition, solver
 
 - Solomon, 1987, Operations Research: https://doi.org/10.1287/opre.35.2.254
+- Homberger and Gehring, 1999, INFOR 37(3), 297–318: https://doi.org/10.1080/03155986.1999.11732386
 - SINTEF Solomon instances: https://www.sintef.no/projectweb/top/vrptw/100-customers/
 - SINTEF 1000-customer instances: https://www.sintef.no/projectweb/top/vrptw/1000-customers/
 - SINTEF VRPTW benchmark overview: https://www.sintef.no/projectweb/top/vrptw/
