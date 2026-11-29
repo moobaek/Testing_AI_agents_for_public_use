@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-29 08:41 KST)
+# 연구 대기열 현황 (2026-11-29 09:56 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -127,31 +127,31 @@
 | Q136 | collected | 보완성이 있는 온라인 자원 배분 — 원쌍대 알고리즘과 공정성 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | Q137 | collected | 매트릭스 · 유연 생산의 부품 공급 동기화(2019 – 2026) |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | Q138 | collected | 우선순위 스케줄링의 기아 방지 — 에이징 · 최대 대기 보장 |  |  | webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
-| R001 | ready | 대화에서 검증 가능한 요구사항 도출 |  |  |  |
-| R002 | ready | 암묵 요구와 빠진 질문 찾기 |  |  |  |
-| R003 | ready | 요구사항 문장 품질 규칙 |  |  |  |
-| R004 | ready | EARS 요구사항 문형과 조건 논리 |  |  |  |
-| R005 | ready | 요구사항 모호성·스멜 탐지 |  |  |  |
-| R006 | ready | 인수 기준과 예제로 명세하기 |  |  |  |
-| R007 | ready | 요구사항 검증 가능성과 타당성 확인 |  |  |  |
-| R008 | ready | 요구사항 리뷰와 독립 인스펙션 |  |  |  |
-| R009 | ready | 알려진 사실 기준 요구사항 완전성 |  |  |  |
-| R010 | ready | 요구사항 충돌과 일관성 판정 |  |  |  |
-| R011 | ready | 요구사항 추적 정보 모델 |  |  |  |
-| R012 | ready | 요구사항 추적 링크 복원 평가 |  |  |  |
-| R013 | ready | 공개 요구공학 데이터셋 적합성 |  |  |  |
-| R014 | ready | 요구사항 간 변경 영향 분석 |  |  |  |
-| R015 | ready | 요구사항 변동성과 범위 팽창 지표 |  |  |  |
-| R016 | ready | 요구사항 우선순위 결정 방법 |  |  |  |
-| R017 | ready | 비기능 요구사항 분류와 품질 모델 |  |  |  |
-| R018 | ready | 품질 속성 시나리오와 측정 기준 |  |  |  |
-| R019 | ready | KAOS 목표 분해와 장애물 분석 |  |  |  |
-| R020 | ready | i*·GRL 행위자 의존성과 목표 절충 |  |  |  |
-| R021 | ready | STPA 위험에서 안전 요구사항 도출 |  |  |  |
-| R022 | ready | 요구사항 변이와 재사용 |  |  |  |
-| R023 | ready | 유지보수 코드에서 요구사항 복원 |  |  |  |
-| R024 | ready | 요구사항 용어집과 통제 어휘 |  |  |  |
-| R025 | ready | ReqIF·OSLC RM·SysML v2 데이터 모델 |  |  |  |
+| R001 | collected | 대화에서 검증 가능한 요구사항 도출 |  |  | webgpt.md |
+| R002 | collected | 암묵 요구와 빠진 질문 찾기 |  |  | webgpt.md |
+| R003 | collected | 요구사항 문장 품질 규칙 |  |  | webgpt.md |
+| R004 | collected | EARS 요구사항 문형과 조건 논리 |  |  | webgpt.md |
+| R005 | collected | 요구사항 모호성·스멜 탐지 |  |  | webgpt.md |
+| R006 | collected | 인수 기준과 예제로 명세하기 |  |  | webgpt.md |
+| R007 | collected | 요구사항 검증 가능성과 타당성 확인 |  |  | webgpt.md |
+| R008 | collected | 요구사항 리뷰와 독립 인스펙션 |  |  | webgpt.md |
+| R009 | collected | 알려진 사실 기준 요구사항 완전성 |  |  | webgpt.md |
+| R010 | collected | 요구사항 충돌과 일관성 판정 |  |  | webgpt.md |
+| R011 | collected | 요구사항 추적 정보 모델 |  |  | webgpt.md |
+| R012 | collected | 요구사항 추적 링크 복원 평가 |  |  | webgpt.md |
+| R013 | collected | 공개 요구공학 데이터셋 적합성 |  |  | webgpt.md |
+| R014 | collected | 요구사항 간 변경 영향 분석 |  |  | webgpt.md |
+| R015 | collected | 요구사항 변동성과 범위 팽창 지표 |  |  | webgpt.md |
+| R016 | collected | 요구사항 우선순위 결정 방법 |  |  | webgpt.md |
+| R017 | collected | 비기능 요구사항 분류와 품질 모델 |  |  | webgpt.md |
+| R018 | collected | 품질 속성 시나리오와 측정 기준 |  |  | webgpt.md |
+| R019 | collected | KAOS 목표 분해와 장애물 분석 |  |  | webgpt.md |
+| R020 | collected | i*·GRL 행위자 의존성과 목표 절충 |  |  | webgpt.md |
+| R021 | collected | STPA 위험에서 안전 요구사항 도출 |  |  | webgpt.md |
+| R022 | collected | 요구사항 변이와 재사용 |  |  | webgpt.md |
+| R023 | collected | 유지보수 코드에서 요구사항 복원 |  |  | webgpt.md |
+| R024 | collected | 요구사항 용어집과 통제 어휘 |  |  | webgpt.md |
+| R025 | collected | ReqIF·OSLC RM·SysML v2 데이터 모델 |  |  | webgpt.md |
 | R026 | ready | 문서형 요구관리 도구 비교 |  |  |  |
 | R027 | ready | 요구사항 결함 분류와 원인 |  |  |  |
 | R028 | ready | 요구사항 오류 비용의 근거와 반론 |  |  |  |
