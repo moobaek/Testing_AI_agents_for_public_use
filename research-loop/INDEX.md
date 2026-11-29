@@ -1,4 +1,4 @@
-# 연구 대기열 현황 (2026-11-29 09:56 KST)
+# 연구 대기열 현황 (2026-11-29 15:24 KST)
 
 | id | 상태 | 제목 | 그록 | 웹 GPT | 결과 |
 |---|---|---|---|---|---|
@@ -152,41 +152,41 @@
 | R023 | collected | 유지보수 코드에서 요구사항 복원 |  |  | webgpt.md |
 | R024 | collected | 요구사항 용어집과 통제 어휘 |  |  | webgpt.md |
 | R025 | collected | ReqIF·OSLC RM·SysML v2 데이터 모델 |  |  | webgpt.md |
-| R026 | ready | 문서형 요구관리 도구 비교 |  |  |  |
-| R027 | ready | 요구사항 결함 분류와 원인 |  |  |  |
-| R028 | ready | 요구사항 오류 비용의 근거와 반론 |  |  |  |
-| R029 | ready | 요구사항 부채와 상환 판단 |  |  |  |
-| R030 | ready | 요구사항 승인과 기준선 관리 |  |  |  |
-| R031 | ready | 대화 발화에서 요구사항 추출 |  |  |  |
-| R032 | ready | 다중 대화의 의도 변경과 확정 |  |  |  |
-| R033 | ready | 요구사항 도출 면담과 후속 질문 |  |  |  |
-| R034 | ready | 질문할지 가정할지 결정하는 기준 |  |  |  |
-| R035 | ready | 요구사항 유형 자동 분류 |  |  |  |
-| R036 | ready | 검증 가능한 명세 문장 작성 |  |  |  |
-| R037 | ready | 모호성과 요구사항 악취 검출 |  |  |  |
-| R038 | ready | LLM 요구사항 품질 심사의 신뢰도 |  |  |  |
-| R039 | ready | 환각 요구사항과 근거 검증 |  |  |  |
-| R040 | ready | 명세 주도 개발 도구의 산출물 비교 |  |  |  |
-| R041 | ready | 명세가 코딩 에이전트 성과를 개선하는 조건 |  |  |  |
-| R042 | ready | 저장소 지시와 작업 명세의 경계 |  |  |  |
-| R043 | ready | 요구사항에서 실행 가능한 인수시험 생성 |  |  |  |
-| R044 | ready | 요구사항 시험의 결함 검출력 |  |  |  |
-| R045 | ready | FRET 기반 시간 요구사항 명세 |  |  |  |
-| R046 | ready | 자연어에서 형식 명세로의 번역 검증 |  |  |  |
-| R047 | ready | 요구사항 온톨로지와 추적 관계 설계 |  |  |  |
-| R048 | ready | 역량 질문으로 요구사항 범위 정의 |  |  |  |
-| R049 | ready | 요구사항 집합의 누락과 논리 충돌 |  |  |  |
-| R050 | ready | 누락된 요구사항 추적 링크 복원 |  |  |  |
-| R051 | ready | 요구사항·설계·코드의 의미 불일치 |  |  |  |
-| R052 | ready | 요구사항에 연결된 설계 근거와 대안 |  |  |  |
-| R053 | ready | 다중 에이전트 요구사항 분업 |  |  |  |
-| R054 | ready | 작성자와 심사자의 실질적 독립성 |  |  |  |
-| R055 | ready | 사람의 최종 승인 부담과 위험 기반 위임 |  |  |  |
-| R056 | ready | 기계가 검사하는 착수·완료 조건 |  |  |  |
-| R057 | ready | 요구사항 충족의 보증 사례 |  |  |  |
-| R058 | ready | 규제 산업의 추적 규율 경량 적용 |  |  |  |
-| R059 | ready | 요구사항 커버리지 지표의 분모와 단계 |  |  |  |
-| R060 | ready | 설계 문서의 알려진 사실 충족률 |  |  |  |
+| R026 | collected | 문서형 요구관리 도구 비교 |  |  | astra.md |
+| R027 | collected | 요구사항 결함 분류와 원인 |  |  | astra.md |
+| R028 | collected | 요구사항 오류 비용의 근거와 반론 |  |  | astra.md |
+| R029 | collected | 요구사항 부채와 상환 판단 |  |  | astra.md |
+| R030 | collected | 요구사항 승인과 기준선 관리 |  |  | astra.md |
+| R031 | collected | 대화 발화에서 요구사항 추출 |  |  | astra.md |
+| R032 | collected | 다중 대화의 의도 변경과 확정 |  |  | astra.md |
+| R033 | collected | 요구사항 도출 면담과 후속 질문 |  |  | astra.md |
+| R034 | collected | 질문할지 가정할지 결정하는 기준 |  |  | astra.md |
+| R035 | collected | 요구사항 유형 자동 분류 |  |  | astra.md |
+| R036 | collected | 검증 가능한 명세 문장 작성 |  |  | astra.md |
+| R037 | collected | 모호성과 요구사항 악취 검출 |  |  | astra.md |
+| R038 | collected | LLM 요구사항 품질 심사의 신뢰도 |  |  | astra.md |
+| R039 | collected | 환각 요구사항과 근거 검증 |  |  | astra.md |
+| R040 | collected | 명세 주도 개발 도구의 산출물 비교 |  |  | astra.md |
+| R041 | collected | 명세가 코딩 에이전트 성과를 개선하는 조건 |  |  | astra.md |
+| R042 | collected | 저장소 지시와 작업 명세의 경계 |  |  | astra.md |
+| R043 | collected | 요구사항에서 실행 가능한 인수시험 생성 |  |  | astra.md |
+| R044 | collected | 요구사항 시험의 결함 검출력 |  |  | astra.md |
+| R045 | collected | FRET 기반 시간 요구사항 명세 |  |  | astra.md |
+| R046 | collected | 자연어에서 형식 명세로의 번역 검증 |  |  | astra.md |
+| R047 | collected | 요구사항 온톨로지와 추적 관계 설계 |  |  | astra.md |
+| R048 | collected | 역량 질문으로 요구사항 범위 정의 |  |  | astra.md |
+| R049 | collected | 요구사항 집합의 누락과 논리 충돌 |  |  | astra.md |
+| R050 | collected | 누락된 요구사항 추적 링크 복원 |  |  | astra.md |
+| R051 | collected | 요구사항·설계·코드의 의미 불일치 |  |  | astra.md |
+| R052 | collected | 요구사항에 연결된 설계 근거와 대안 |  |  | astra.md |
+| R053 | collected | 다중 에이전트 요구사항 분업 |  |  | astra.md |
+| R054 | collected | 작성자와 심사자의 실질적 독립성 |  |  | astra.md |
+| R055 | collected | 사람의 최종 승인 부담과 위험 기반 위임 |  |  | astra.md |
+| R056 | collected | 기계가 검사하는 착수·완료 조건 |  |  | astra.md |
+| R057 | collected | 요구사항 충족의 보증 사례 |  |  | astra.md |
+| R058 | collected | 규제 산업의 추적 규율 경량 적용 |  |  | astra.md |
+| R059 | collected | 요구사항 커버리지 지표의 분모와 단계 |  |  | astra.md |
+| R060 | collected | 설계 문서의 알려진 사실 충족률 |  |  | astra.md |
 | S101 | collected | 웨이퍼 세정에서 입자 제거율과 초순수 소모량 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5891-4b10-83ec-b6c6-4b50bac153eb | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | S102 | collected | 회전 도포의 최종 막 두께와 감광액 손실 |  | https://chatgpt.com/g/g-p-6b0a1a2673f88191b0f851db43fa6a13-yeongu-rupeu-takt-mulryu-gongjang-gongtong-mulri/c/6b0a5c1b-2b04-83e8-b7e1-f0671c6a0a40 | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
 | S103 | collected | 노광량과 초점 오차에 따른 선폭 허용창 |  |  | astra.md · webgpt-adjacent.md · webgpt-critic.md · webgpt-data.md · webgpt-practice.md · webgpt.md |
